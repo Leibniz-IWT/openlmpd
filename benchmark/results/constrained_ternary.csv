@@ -1,0 +1,49 @@
+system,rank,rmse,mape,combination
+Al-Fe-Si,1,0.0801,10.04,Al-Fe=IDEAL + Al-Si=IDEAL + Fe-Si=COST507
+Al-Fe-Si,2,0.0880,11.03,Al-Fe=AlFe-18Zie + Al-Si=IDEAL + Fe-Si=COST507
+Al-Fe-Si,3,0.0885,11.09,Al-Fe=AlFe-15Mie + Al-Si=IDEAL + Fe-Si=COST507
+Al-Fe-Si,4,0.0887,11.11,Al-Fe=COST507 + Al-Si=IDEAL + Fe-Si=COST507
+Al-Fe-Si,5,0.0890,11.15,Al-Fe=AlFe-09Sun-no-option-F + Al-Si=IDEAL + Fe-Si=COST507
+Al-Fe-Si,6,0.0891,11.17,Al-Fe=AlFe-17Zhe + Al-Si=IDEAL + Fe-Si=COST507
+Al-Fe-Si,7,0.0899,11.26,Al-Fe=AlFe-19Ran + Al-Si=IDEAL + Fe-Si=COST507
+Al-Fe-Si,unconstrained best,0.0796,9.97,Al-Fe=IDEAL + Al-Si=IDEAL + Fe-Si=FeSi-17Cui
+Al-Nb-Ti,1,0.0669,5.64,Al-Nb=AlNb-09Wit + Al-Ti=AlTi-24Lia + Nb-Ti=COST507
+Al-Nb-Ti,2,0.0673,5.67,Al-Nb=AlNb-09Wit + Al-Ti=AlTi-24Lia + Nb-Ti=NbTi-01Zha-LB
+Al-Nb-Ti,3,0.0678,5.72,Al-Nb=AlNb-15He + Al-Ti=AlTi-24Lia + Nb-Ti=COST507
+Al-Nb-Ti,4,0.0682,5.75,Al-Nb=AlNb-15He + Al-Ti=AlTi-24Lia + Nb-Ti=NbTi-01Zha-LB
+Al-Nb-Ti,5,0.0688,5.81,Al-Nb=AlNb-09Wit + Al-Ti=AlTi-24Lia + Nb-Ti=mc_ni_v2036
+Al-Nb-Ti,6,0.0697,5.89,Al-Nb=AlNb-15He + Al-Ti=AlTi-24Lia + Nb-Ti=mc_ni_v2036
+Al-Nb-Ti,7,0.0698,5.90,Al-Nb=AlNb-09Wit + Al-Ti=AlTi-24Lia + Nb-Ti=IDEAL
+Al-Nb-Ti,8,0.0702,5.94,Al-Nb=mc_ni_v2036 + Al-Ti=AlTi-24Lia + Nb-Ti=COST507
+Al-Nb-Ti,9,0.0706,5.97,Al-Nb=mc_ni_v2036 + Al-Ti=AlTi-24Lia + Nb-Ti=NbTi-01Zha-LB
+Al-Nb-Ti,10,0.0707,5.98,Al-Nb=AlNb-15He + Al-Ti=AlTi-24Lia + Nb-Ti=IDEAL
+Al-Nb-Ti,11,0.0721,6.12,Al-Nb=mc_ni_v2036 + Al-Ti=AlTi-24Lia + Nb-Ti=mc_ni_v2036
+Al-Nb-Ti,12,0.0724,6.14,Al-Nb=AlNb-08Zhu + Al-Ti=AlTi-24Lia + Nb-Ti=COST507
+Al-Nb-Ti,13,0.0728,6.17,Al-Nb=AlNb-08Zhu + Al-Ti=AlTi-24Lia + Nb-Ti=NbTi-01Zha-LB
+Al-Nb-Ti,14,0.0732,6.21,Al-Nb=mc_ni_v2036 + Al-Ti=AlTi-24Lia + Nb-Ti=IDEAL
+Al-Nb-Ti,15,0.0737,6.26,Al-Nb=COST507 + Al-Ti=AlTi-24Lia + Nb-Ti=COST507
+Al-Nb-Ti,16,0.0741,6.29,Al-Nb=COST507 + Al-Ti=AlTi-24Lia + Nb-Ti=NbTi-01Zha-LB
+Al-Nb-Ti,17,0.0744,6.32,Al-Nb=AlNb-08Zhu + Al-Ti=AlTi-24Lia + Nb-Ti=mc_ni_v2036
+Al-Nb-Ti,18,0.0755,6.41,Al-Nb=AlNb-08Zhu + Al-Ti=AlTi-24Lia + Nb-Ti=IDEAL
+Al-Nb-Ti,19,0.0757,6.44,Al-Nb=COST507 + Al-Ti=AlTi-24Lia + Nb-Ti=mc_ni_v2036
+Al-Nb-Ti,20,0.0768,6.54,Al-Nb=COST507 + Al-Ti=AlTi-24Lia + Nb-Ti=IDEAL
+Al-Nb-Ti,21,0.0784,6.67,Al-Nb=AlNb-97Ser-LB + Al-Ti=AlTi-24Lia + Nb-Ti=COST507
+Al-Nb-Ti,22,0.0788,6.71,Al-Nb=AlNb-97Ser-LB + Al-Ti=AlTi-24Lia + Nb-Ti=NbTi-01Zha-LB
+Al-Nb-Ti,23,0.0804,6.86,Al-Nb=AlNb-97Ser-LB + Al-Ti=AlTi-24Lia + Nb-Ti=mc_ni_v2036
+Al-Nb-Ti,24,0.0816,6.96,Al-Nb=AlNb-97Ser-LB + Al-Ti=AlTi-24Lia + Nb-Ti=IDEAL
+Al-Nb-Ti,25,0.0888,7.60,Al-Nb=IDEAL + Al-Ti=AlTi-24Lia + Nb-Ti=COST507
+Al-Nb-Ti,26,0.0892,7.64,Al-Nb=IDEAL + Al-Ti=AlTi-24Lia + Nb-Ti=NbTi-01Zha-LB
+Al-Nb-Ti,27,0.0910,7.79,Al-Nb=IDEAL + Al-Ti=AlTi-24Lia + Nb-Ti=mc_ni_v2036
+Al-Nb-Ti,28,0.0922,7.90,Al-Nb=IDEAL + Al-Ti=AlTi-24Lia + Nb-Ti=IDEAL
+Al-Nb-Ti,unconstrained best,0.0591,4.86,Al-Nb=AlNb-09Wit + Al-Ti=COST507 + Nb-Ti=COST507
+Al-Ta-Ti,1,0.1226,10.47,Al-Ta=AlTa-90Kat + Al-Ti=AlTi-24Lia + Ta-Ti=COST507
+Al-Ta-Ti,2,0.1249,10.67,Al-Ta=AlTa-90Kat + Al-Ti=AlTi-24Lia + Ta-Ti=IDEAL
+Al-Ta-Ti,3,0.1357,11.59,Al-Ta=COST507 + Al-Ti=AlTi-24Lia + Ta-Ti=COST507
+Al-Ta-Ti,4,0.1381,11.80,Al-Ta=COST507 + Al-Ti=AlTi-24Lia + Ta-Ti=IDEAL
+Al-Ta-Ti,5,0.1394,11.90,Al-Ta=AlTa-96Du-LB + Al-Ti=AlTi-24Lia + Ta-Ti=COST507
+Al-Ta-Ti,6,0.1419,12.12,Al-Ta=AlTa-96Du-LB + Al-Ti=AlTi-24Lia + Ta-Ti=IDEAL
+Al-Ta-Ti,7,0.1425,12.17,Al-Ta=AlTa-10Wit + Al-Ti=AlTi-24Lia + Ta-Ti=COST507
+Al-Ta-Ti,8,0.1451,12.39,Al-Ta=AlTa-10Wit + Al-Ti=AlTi-24Lia + Ta-Ti=IDEAL
+Al-Ta-Ti,9,0.1540,13.16,Al-Ta=IDEAL + Al-Ti=AlTi-24Lia + Ta-Ti=COST507
+Al-Ta-Ti,10,0.1567,13.39,Al-Ta=IDEAL + Al-Ti=AlTi-24Lia + Ta-Ti=IDEAL
+Al-Ta-Ti,unconstrained best,0.1155,9.87,Al-Ta=AlTa-90Kat + Al-Ti=COST507 + Ta-Ti=COST507

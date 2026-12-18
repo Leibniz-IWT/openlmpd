@@ -1,0 +1,173 @@
+pair,tdb_file,reference_from_file_header,doi,"use (B binary screening, T ternary combinations, M multicomponent set)",liquid_description_group,selected_for_binary_system,in_selected_set,rmse_binary_N_per_m
+Ag-Al,AgAl-04Wit.tdb,"V.T. Witusiewicz, U. Hecht, S.G. Fries, S. Rex, J. Alloys Compd. 385, 133-43(2004).",10.1016/j.jallcom.2004.04.126,BT,AgAl-04Wit,,,0.0539
+Ag-Al,AgAl-20Ter.tdb,"S. Terlicka, A. Debski, W. Gierlotka, A. Wierzbicka-Miernik, A. Budziak, A. Sypien, M. Zabrocki, W. Gasior, Calphad, 68, 101739(2020).",10.1016/j.calphad.2020.101739,BT,AgAl-20Ter,,,0.0548
+Ag-Al,AgAl-80Spe.tdb,"P.J. Spencer, O. Kubaschewski, unpublished, 1980.",,BT,AgAl-80Spe,,,0.0545
+Ag-Al,AgAl-87Spe.tdb,"P.J. Spencer, O. Kubaschewski, Monatshefte Chem., 118, 155-67(1987).",10.1007/bf00810049,BT,AgAl-87Spe,,,0.0545
+Ag-Al,AgAl-95Lim-LB.tdb,"S.S. Lim, P.L. Rossiter, J.E. Tibballs, Calphad, 19, 131-41(1995).",10.1016/0364-5916(95)00014-6,BT,AgAl-95Lim-LB,yes,yes,0.0536
+Ag-Cu,AgCu-00Moo.tdb,"K.-W. Moon, W.J. Boettinger, U.R. Kattner, F.S. Biancaniello, C.A. Handwerker, J. Electron. Mater., 29, 1122-36(2000).",10.1007/s11664-000-0003-x,BT,AgCu-00Moo,,,0.0322
+Ag-Cu,AgCu-04Wit-LB.tdb,"V.T. Witusiewicz, U. Hecht, S.G. Fries, S. Rex, J. Alloys Compd. 385, 133-43(2004).",10.1016/j.jallcom.2004.04.126,BT,AgCu-04Wit-LB,yes,yes,0.0305
+Ag-Cu,AgCu-06He.tdb,"X.C. He, H. Wang, H.S. Liu, Z.P. Jin, Calphad, 30, 367-74(2006).",10.1016/j.calphad.2006.09.001,BT,AgCu-06He,,,0.0317
+Ag-Cu,AgCu-86Hay.tdb,"F.H. Hayes, H.L. Lukas, G. Effenberg, G. Petzow, Z. Metallkd., 77, 749-54(1986).",10.1515/ijmr-1986-771108,BT,AgCu-86Hay,,,0.0310
+Ag-Cu,AgCu-88Joe.tdb,"B. Joensson, J. Agren, J. Less-Common Met., 145, 153-66(1988).",10.1016/0022-5088(88)90272-x,BT,AgCu-88Joe,,,0.0311
+Ag-Cu,AgCu-98Luk.tdb,"H.L. Lukas, unpublished, 1998.",,BT,AgCu-98Luk,,,0.0320
+Al-Au,AlAu-04Li.tdb,"M. Li, C. Li, F. Wang, D. Luo, W. Zhang, J. Alloys Compd., 385, 199-206(2004).",10.1016/j.jallcom.2004.05.007,B,AlAu-04Li,,,0.0424
+Al-Au,AlAu-04Liu.tdb,"H.S. Liu, J. Wang, Y. Du, Z.P. Jin, Z. Metallkd., 95, 45-49(2004).",10.3139/146.017910,B,AlAu-04Liu,,,0.1063
+Al-Au,AlAu-87Mur-LB.tdb,"J.L. Murray, H. Okamoto, T.B. Massalski, Bull. Alloy Phase Diag., 8, 20-30(1987).",10.1007/bf02868887,B,AlAu-87Mur-LB,yes,yes,0.0275
+Al-Cu,AlCu-02Mie.tdb,"J. Miettinen, Metall. Mater. Trans. A, 33A, 1639-48(2002).",10.1007/s11661-002-0173-7,BT,COST507,,,0.0485
+Al-Cu,AlCu-04Wit.tdb,"V. Witusiewicz, U. Hecht, S.G. Fries, S. Rex, J. Alloys Compd., 385, 133-43(2004).",10.1016/j.jallcom.2004.04.126,BT,AlCu-04Wit,yes,,0.0483
+Al-Cu,AlCu-15Lia.tdb,"S.-M. Liang, R. Schmid-Fetzer, Calphad, 51, 252-60(2015).",10.1016/j.calphad.2015.10.004,BT,AlCu-15Lia,,,0.0483
+Al-Cu,AlCu-21Kro.tdb,"A. Kroupa, O. Zobac, K.W. Richter, J. Mater. Sci., 56, 3430-43(2021).",10.1007/s10853-020-05423-7,BT,AlCu-21Kro,,,0.0487
+Al-Cu,AlCu-98Sau-LB.tdb,"N. Saunders, COST 507, Final report round 2, 1998",,BT,COST507,,,0.0485
+Al-Fe,AlFe-07Zha.tdb,"L. Zhang, Y. Du, Calphad, 31, 529-40(2007).",10.1016/j.calphad.2007.03.003,T,COST507,,,
+Al-Fe,AlFe-09Jac.tdb,"M.H.G. Jacobs, R. Schmid-Fetzer, Calphad, 33, 170-78(2009).",10.1016/j.calphad.2008.07.010,T,COST507,,,
+Al-Fe,AlFe-09Sun.tdb,"B. Sundman, I. Ohnuma, N. Dupin, U.R. Kattner, S.G. Fries, Acta Mater., 57, 2896-2908(2009).",10.1016/j.actamat.2009.02.046,T,AlFe-09Sun-no-option-F,,,
+Al-Fe,AlFe-09Sun-no-option-F.tdb,"B. Sundman, I. Ohnuma, N. Dupin, U.R. Kattner, S.G. Fries, Acta Mater., 57, 2896-2908(2009).",10.1016/j.actamat.2009.02.046,T,AlFe-09Sun-no-option-F,,,
+Al-Fe,AlFe-15Mie.tdb,"J. Miettinen, S. Louhenkilpi, G. Vassilev, J. Phase Equilib. Diffus., 36, 317-26(2015).",10.1007/s11669-015-0383-5,T,AlFe-15Mie,,,
+Al-Fe,AlFe-17Zhe.tdb,"W. Zheng, S. He, M. Selleby, Y. He, L. Li, X.-G. Lu, J. Agren, Calphad, 58, 34-49(2017).",10.1016/j.calphad.2017.05.003,T,AlFe-17Zhe,,,
+Al-Fe,AlFe-18Zie.tdb,"T. Zienert, O. Fabrichnaya, J. Alloys Compd., 743, 795-811(2018).",10.1016/j.jallcom.2018.01.316,T,AlFe-18Zie,,,
+Al-Fe,AlFe-19Ran.tdb,"M. Rank, P. Franke, H.J. Seifert, Int. J. Mater. Res., 110, 406-21(2019).",10.3139/146.111765,T,AlFe-19Ran,,,
+Al-Fe,AlFe-21Mur.tdb,"H. Murdoch, A. Giri, D. Field, E. Hernandez-Rivera, M. Guziewski, Calphad, 75, 102360(2021).",10.1016/j.calphad.2021.102360,T,AlFe-09Sun-no-option-F,,,
+Al-Fe,AlFe-23Ila.tdb,"M. Ilatovskaia, H. Becker, O. Fabrichnaya, A. Leineweber, J. Alloys Compd., 936, 168361(2023).",10.1016/j.jallcom.2022.168361,T,AlFe-18Zie,,,
+Al-Fe,AlFe-93Sei-LB.tdb,"M. Seiersten, SINTEF Report STF-28F93051, Oslo, 1993 and COST 507, Final report round 2, 1998",,T,COST507,,,
+Al-Nb,AlNb-08Zhu.tdb,"Z. Zhu, Y. Du, L. Zhang, H. Chen, H. Xu, C. Tang, J. Alloys Compd., 460, 632-38(2008).",10.1016/j.jallcom.2007.06.033,T,AlNb-08Zhu,,,
+Al-Nb,AlNb-09Wit.tdb,"V.T. Witusiewicz, A.A. Bondar, U. Hecht, T.Ya. Velikanova, J. Alloys Compd., 472, 133-61(2009).",10.1016/j.jallcom.2008.05.008,T,AlNb-09Wit,,,
+Al-Nb,AlNb-15He.tdb,"C. He, F. Stein, M. Palm, J. Alloys Compd., 637, 361-75(2015).",10.1016/j.jallcom.2015.02.182,TM,AlNb-15He,,yes,
+Al-Nb,AlNb-97Ser-LB.tdb,"C. Servant, I. Ansara, J. Chim. Phys., 94, 869-88(1997).",10.1051/jcp/1997940869,T,AlNb-97Ser-LB,,,
+Al-Nb,AlNb-98Sau.tdb,"N. Saunders, COST 507, Final report round 2, 1998.",,T,COST507,,,
+Al-Ni,AlNi-01Dup-4sl.tdb,"N. Dupin, I. Ansara, B. Sundman, Calphad, 25, 279-98(2001).",,M,mc_ni_v2036,,yes,
+Al-Ni,AlNi-01Dup-4sl-old.tdb,"N. Dupin, I. Ansara, B. Sundman, Calphad, 25, 279-98(2001).",,M,mc_ni_v2036,,yes,
+Al-Ni,AlNi-01Dup-LB.tdb,"N. Dupin, I. Ansara, B. Sundman, Calphad, 25, 279-98(2001).",,M,mc_ni_v2036,,yes,
+Al-Ni,AlNi-01Dup-orig.tdb,"N. Dupin, I. Ansara, B. Sundman, Calphad, 25, 279-98(2001).",,M,mc_ni_v2036,,yes,
+Al-Ni,AlNi-03Sun.tdb,"B. Sundman, N. Dupin, JEEP 2003 Lyon.",,M,mc_ni_v2036,,yes,
+Al-Ni,AlNi-05Mie.tdb,"J. Miettinen, Calphad, 29, 40-48(2005).",,M,mc_ni_v2036,,yes,
+Al-Ni,AlNi-97Ans.tdb,"I. Ansara, N. Dupin, H.L. Lukas, B. Sundman, J. Alloys Compd., 247, 20-30(1997).",,M,mc_ni_v2036,,yes,
+Al-Si,AlSi-12Tan.tdb,"Y. Tang, Y. Du, L. Zhang, X. Yuan, G. Kaptay, Thermochim. Acta, 527, 131-42(2012).",10.1016/j.tca.2011.10.017,BT,AlSi-12Tan,,,0.0339
+Al-Si,AlSi-14Lia.tdb,"S.-M. Liang, R. Schmid-Fetzer, Acta Mater., 72, 41-56(2014).",10.1016/j.actamat.2014.02.042,BT,COST507,,,0.0339
+Al-Si,AlSi-86Mey.tdb,"S. an Mey, K. Hack, Z. Metallkd., 77, 454-59(1986).",10.1515/ijmr-1986-770707,BT,AlSi-86Mey,,,0.0340
+Al-Si,AlSi-96Jac.tdb,"M.H.G. Jacobs, P.J. Spencer, Calphad, 20, 307-20(1996).",10.1016/s0364-5916(96)00033-8,BT,AlSi-96Jac,,,0.0340
+Al-Si,AlSi-97Feu-LB.tdb,"H. Feufel, T. Goedecke, H.L. Lukas, F. Aldinger, J. Alloys Compd., 247, 31-42(1997).",10.1016/s0925-8388(96)02655-2,BT,COST507,,,0.0339
+Al-Ta,AlTa-10Wit.tdb,"V.T. Witusiewicz, A.A. Bondar, U. Hecht, J. Zollinger, V.M. Petyukh, O.S. Fomichov, V.M. Voblikov, S. Rex, Intermetallics, 18, 92-106(2010).",10.1016/j.intermet.2009.06.015,T,AlTa-10Wit,,,
+Al-Ta,AlTa-90Kat.tdb,"U. Kattner, unpublished, 1990",,T,AlTa-90Kat,,yes,
+Al-Ta,AlTa-96Du-LB.tdb,"Y. Du, R. Schmid-Fetzer, J. Phase Equilib., 17, 311-324(1996).",10.1007/bf02665557,T,AlTa-96Du-LB,,,
+Al-Ta,AlTa-98Sau.tdb,"N. Saunders, COST 507, Final report round 2, 1998.",,T,COST507,,,
+Al-Ti,AlTi-00Ohn.tdb,"I. Ohnuma, Y. Fujita, H. Mitsui, K. Ishikawa, R. Kainuma, K. Ishida, Acta Mater., 48, 3113-23(2000).",10.1016/s1359-6454(00)00118-x,BT,AlTi-00Ohn,,,0.1249
+Al-Ti,AlTi-08Wit.tdb,"V.T. Witusiewicz, A.A. Bondar, U. Hecht, S. Rex, T.Ya. Velikanova, J. Alloys Compd., 465, 64-77(2008).",10.1016/j.jallcom.2007.10.061,BT,mc_ni_v2036,,,0.0767
+Al-Ti,AlTi-24Lia.tdb,"Z. Liang, U. Kattner, K. Choudharry, F. Tavazza, C. Campbell, J. Phase Equilib. Diffus., 45, 732-56(2024).",10.1007/s11669-024-01124-9,BT,AlTi-24Lia,yes,,0.0767
+Al-Ti,AlTi-98Sau-LB.tdb,"N. Saunders, COST 507, Final report round 2, 1998.",,BT,COST507,,yes,0.0814
+Al-V,AlV-04Gon.tdb,"W. Gong, Y. Du, B. Huang, R. Schmid-Fetzer, C. Zhang, H. Xu, Z. Metallkd., 95, 978-86(2004).",10.3139/146.018057,BT,AlV-04Gon,,,0.1653
+Al-V,AlV-15Lin.tdb,"B. Lindahl, X.L. Liu, Z.-K. Liu, M. Selleby, Calphad, 51, 75-88(2015).",10.1016/j.calphad.2015.07.002,BT,AlV-15Lin-mod,,,0.1144
+Al-V,AlV-15Lin-mod.tdb,"B. Lindahl, X.L. Liu, Z.-K. Liu, M. Selleby, Calphad, 51, 75-88(2015).",10.1016/j.calphad.2015.07.002,BT,AlV-15Lin-mod,,,0.1144
+Al-V,AlV-17Kro.tdb,"A. Kroupa, M. Mazalova, K.W. Richter, Calphad, 59, 47-60(2017).",10.1016/j.calphad.2017.08.001,BT,AlV-17Kro,yes,yes,0.0869
+Al-V,AlV-18Ber.tdb,"A. Berche, P. Jund, Comput. Mater. Sci., 149, 28-36(2018).",10.1016/j.commatsci.2018.03.008,BT,AlV-17Kro,yes,yes,0.0869
+Al-V,AlV-23Wan.tdb,"C. Wang, K. Chen, H. Ren, X. Chen, Y. Huang, Y. Lu, Y. Guo, X. Liu, Calphad, 82, 102579(2023).",10.1016/j.calphad.2023.102579,BT,AlV-17Kro,yes,yes,0.0869
+Al-V,AlV-24Li.tdb,"K. Li, G. Fan, W. Zheng, J. Wang, Calphad, 85, 102683(2024).",10.1016/j.calphad.2024.102683,BT,AlV-17Kro,yes,yes,0.0869
+Al-V,AlV-98Sau-LB.tdb,"N. Saunders, COST 507, Final report round 2, 1998.",,BT,COST507,,,0.0936
+Al-Zr,AlZr-98Sau-LB.tdb,"N. Saunders, COST 507, Final report round 2, 1998.",,M,COST507,,yes,
+Au-Cu,AuCu-98Sun-LB.tdb,"B. Sundman, S.G. Fries, A. Oates, Calphad, 22, 335-54(1998).",10.1016/s0364-5916(98)00034-0,B,AuCu-98Sun-LB,,,0.0556
+Co-Cu,CoCu-00Kub-LB.tdb,"J. Kubista, J. Vrestal, J. Phase Equilib., 21, 125-29(2000).",10.1361/105497100770340165,BT,mc_ni_v2036,,,0.0312
+Co-Cu,CoCu-06Pal.tdb,"M. Palumbo, S. Curiotto, L. Battezzati, Calphad, 30, 171-78(2006).",10.1016/j.calphad.2005.10.007,BT,CoCu-06Pal,,,0.0576
+Co-Cu,CoCu-80Has.tdb,"M. Haseba, T. Nishizawa, Calphad, 4, 83-100(1980).",10.1016/0364-5916(80)90026-7,BT,CoCu-80Has,yes,yes,0.0306
+Co-Cu,CoCu-97Oht.tdb,"H. Ohtani, H. Suda, K. Ishida, ISIJ Int., 37, 207-16(1997).",10.2355/isijinternational.37.207,BT,CoCu-80Has,yes,yes,0.0306
+Co-Fe,CoFe-02Ohn.tdb,"I. Ohnuma, H. Enoki, O. Ikeda, R. Kainuma, H. Ohtani, B. Sundman, K. Ishida, Acta Mater., 50, 379-93(2002).",10.1016/s1359-6454(01)00337-8,BT,mc_ni_v2036,,,0.1109
+Co-Fe,CoFe-15Rod.tdb,"J.E. Rodriguez, D.M. Matson, Calphad, 49, 87-100(2015).",10.1016/j.calphad.2015.03.001,BT,CoFe-15Rod,,,0.1093
+Co-Fe,CoFe-17Wan.tdb,"J. Wang, X.-G. Lu, N. Zhu, W. Zheng, Calphad, 58, 82-100(2017).",10.1016/j.calphad.2017.06.001,BT,CoFe-17Wan,,,0.1039
+Co-Fe,CoFe-87Fer-LB.tdb,"A. Fernandez Guillermet, High Temp. High Press., 19, 477-99(1987).",,BT,CoFe-87Fer-LB,,,0.1104
+Co-Mo,CoMo-03Dav-LB.tdb,"A.V. Davydov, U.R. Kattner, J. Phase Equilib., 24, 209-11(2003).",10.1361/105497103770330505,B,mc_ni_v2036,,,0.0510
+Co-Mo,CoMo-03Dav-alt.tdb,"A.V. Davydov, U.R. Kattner, J. Phase Equilib., 24, 209-11(2003).",10.1361/105497103770330505,B,mc_ni_v2036,,,0.0510
+Co-Mo,CoMo-99Dav.tdb,"A.V. Davydov, U.R. Kattner, J. Phase Equilib., 20, 5-16(1999).",10.1361/105497199770335893,B,CoMo-99Dav-alt,yes,yes,0.0430
+Co-Mo,CoMo-99Dav-alt.tdb,"A.V. Davydov, U.R. Kattner, J. Phase Equilib., 20, 5-16(1999).",10.1361/105497199770335893,B,CoMo-99Dav-alt,yes,yes,0.0430
+Co-Ni,CoNi-87Fer-LB.tdb,"A. Fernandez Guillermet, Z. Metallkd., 78, 639-47(1987).",10.1515/ijmr-1987-780905,B,mc_ni_v2036,,,0.0391
+Co-Si,CoSi-06Zha.tdb,"Zhang, L. and Du, Y. and Xu, H. and Pan, Z., Calphad, 30, 470-81(2006).",,B,CoSi-06Zha,yes,yes,0.0576
+Co-Si,CoSi-92Cho-LB.tdb,"Choi, S.-D., Calphad, 16, 151-59(1992).",,B,CoSi-92Cho-LB,,,0.0600
+Cu-Fe,CuFe-03Tur.tdb,"M.A. Turchanin, P.G. Agraval, I.V. Nikolaenko, J. Phase Equilib., 24, 307-19(2003).",10.1361/105497103770330280,BT,mc_ni_v2036,,,0.0700
+Cu-Fe,CuFe-15Ste.tdb,"G. Stechauner, E. Kozeschnik, Acta Mater., 100, 135-46(2015).",10.1016/j.actamat.2015.08.042,BT,mc_fe_pycalphad,,,0.0717
+Cu-Fe,CuFe-87Jan.tdb,"A. Jansson, TRITA-MAC 340, Stockholm 1987.",,BT,CuFe-87Jan,yes,,0.0633
+Cu-Fe,CuFe-93Ans-LB.tdb,"I. Ansara, A. Jansson, TRITA-MAC 533, Stockholm 1993.",,BT,COST507,,,0.0660
+Cu-Fe,CuFe-93Swa.tdb,"L.J. Swartzendruber, Phase Diagrams of Binary Iron Alloys, ASM, 1993.",,BTM,CuFe-93Swa,,yes,0.0651
+Cu-Fe,CuFe-95Che.tdb,"Q. Chen, Z.P. Jin, Metall. Mater. Trans. A, 26A, 417-26(1995).",10.1007/bf02664678,BT,CuFe-95Che,,,0.0659
+Cu-Mo,CuMo-00Wan.tdb,"C.P. Wang, X.J. Liu, I. Ohnuma, R. Kainuma, S.M. Hao, K. Ishida, J. Phase Equilib., 21, 54-62(2000).",10.1361/105497100770340426,T,CuMo-00Wan,,yes,
+Cu-Ni,CuNi-07Tur.tdb,"M.A. Turchanin, P.G. Agraval, A.R. Abdulov, Powder Metall. Met. Ceram., 46, 467-77(2007).",10.1007/s11106-007-0073-x,BT,CuNi-07Tur,,,0.0272
+Cu-Ni,CuNi-87Jan.tdb,"A. Jansson, TRITA-MAC 340, KTH, Stockholm 1987.",,BT,mc_ni_v2036,,,0.0242
+Cu-Ni,CuNi-89Sri.tdb,"S. Srikanth, K.T. Jacob, Mater. Sci. Technol., 5, 427-34(1989).",10.1179/mst.1989.5.5.427,BTM,CuNi-89Sri,yes,yes,0.0234
+Cu-Ni,CuNi-92Mey-LB.tdb,"S. an Mey, Calphad 16, 255-60(1992).",10.1016/0364-5916(92)90022-p,BT,COST507,,,0.0242
+Cu-Sn,CuSn-02Mie.tdb,"J. Miettinen, Metall. Mater. Trans. A, 33A, 1639-48(2002).",10.1007/s11661-002-0173-7,B,CuSn-02Mie,,,0.0350
+Cu-Sn,CuSn-04Liu.tdb,"X.J. Liu, C.P. Wang, I. Ohnuma, R. Kainuma, K. Ishida, Metall. Mater. Trans. A, 35A, 1641-54(2004).",10.1007/s11661-004-0073-0,B,CuSn-04Liu,,,0.0155
+Cu-Sn,CuSn-11Wan.tdb,"J. Wang, C. Liu, C. Leinenbach, U.E. Klotz, P.J. Uggowitzer, J.F. Loeffler, Calphad, 35, 82-94(2011).",10.1016/j.calphad.2010.12.006,B,CuSn-11Wan,,,0.0138
+Cu-Sn,CuSn-12Gie.tdb,"W. Gierlotka, J. Electron. Mater., 41, 86-108(2012).",10.1007/s11664-011-1757-z,B,CuSn-12Gie,,,0.0141
+Cu-Sn,CuSn-13Li.tdb,"D. Li, P. Franke, S. Fuertauer, D. Cupid, H. Flandorfer, Intermetallics, 34, 148-58(2013).",10.1016/j.intermet.2012.10.010,BM,CuSn-13Li,yes,yes,0.0106
+Cu-Sn,CuSn-14Don.tdb,"H.Q. Dong, V. Vuorinen, X.M. Tao, T. Laurila, M. Paulasto-Krockel, J. Alloys Compd., 588, 449-60(2014).",10.1016/j.jallcom.2013.11.041,BM,CuSn-13Li,yes,yes,0.0106
+Cu-Sn,CuSn-96Shi-LB.tdb,"J.-H. Shim, C.-S. Oh, B.-J. Lee, D.N. Lee, Z. Metallkd., 87, 205-12(1996).",10.1515/ijmr-1996-870310,B,CuSn-11Wan,,,0.0138
+Cu-Sn,CuSn-96Shi-SGSOL.tdb,"J.-H. Shim, C.-S. Oh, B.-J. Lee, D.N. Lee, Z. Metallkd., 87, 205-12(1996).",10.1515/ijmr-1996-870310,B,CuSn-96Shi-SGSOL,,,0.0112
+Cu-Zr,CuZr-06He.tdb,"X.C. He, H. Wang, H.S. Liu, Z.P. Jin, Calphad, 30, 367-74(2006).",10.1016/j.calphad.2006.09.001,B,COST507,,,0.0414
+Cu-Zr,CuZr-06Wan.tdb,"N. Wang, C. Li, Z. Du, F. Wang, W. Zhang, Calphad, 30, 461-69(2006).",10.1016/j.calphad.2006.06.002,BM,CuZr-06Wan,yes,yes,0.0271
+Cu-Zr,CuZr-11Gie.tdb,"W. Gierlotka, K.-C. Zhang, Y.-P. Chang, J. Alloys Compd., 509, 8313-18(2011).",10.1016/j.jallcom.2011.04.141,B,CuZr-11Gie,,,0.0472
+Cu-Zr,CuZr-16Hsi.tdb,"H.-S. Hsiao, S.-M. Liang, R. Schmid-Fetzer, Y. Yen, Calphad, 55, 77-87(2016).",10.1016/j.calphad.2016.08.001,B,CuZr-16Hsi,,,0.0445
+Cu-Zr,CuZr-17Liu.tdb,"Y. Liu, S. Liu, C. Zhang, Y. Du, J. Wang, Y. Li, J. Phase Equilib. Diffus., 38, 121-34(2017).",10.1007/s11669-017-0522-2,B,CuZr-17Liu,,,0.0483
+Cu-Zr,CuZr-22Zho.tdb,"C. Zhou, H. Jin, H. Yang, J. Liu, H. Wang, B. Yang, J. Non-Cryst. Solids, 588, 121615(2022).",10.1016/j.jnoncrysol.2022.121615,B,CuZr-17Liu,,,0.0483
+Cu-Zr,CuZr-85Sau.tdb,"N. Saunders, Calphad, 9, 297-309(1985).",10.1016/0364-5916(85)90001-x,B,CuZr-85Sau,,,0.0286
+Cu-Zr,CuZr-94Zen-LB.tdb,"K.-J. Zeng, M. Hamalainen, H.L. Lukas, J. Phase Equilib., 15, 577-83(1994).",10.1007/bf02647618,B,COST507,,,0.0414
+Fe-Mo,FeMo-14Raj.tdb,"V.B. Rajkumar, K.C. Hari Kumar, J. Alloys Compd., 611, 303-12(2014).",10.1016/j.jallcom.2014.05.030,T,FeMo-14Raj,,,
+Fe-Mo,FeMo-20Tak.tdb,"K. Takahashi, K. Ishikawa, M. Fujioka, M. Enoki, H. Ohtani, Tetsu-to-Hagane, 106, 310-20(2020).",10.2355/tetsutohagane.tetsu-2019-097,T,mc_ni_v2036,,,
+Fe-Mo,FeMo-82Fer.tdb,"A. Fernandez Guillermet, Calphad, 6, 127-40 (1982).",10.1016/0364-5916(82)90008-6,T,FeMo-82Fer,,,
+Fe-Mo,FeMo-88And-LB.tdb,"J.-O. Andersson, Calphad, 12, 9-23(1988). Completely revised from the original Fernandez Guillermet 1982 version.",10.1016/0364-5916(88)90025-9,T,mc_ni_v2036,,,
+Fe-Ni,FeNi-00Ans-2SL.tdb,"I. Ansara, unpublished, 2000.",,BT,mc_al_v2036-utf,,,0.1551
+Fe-Ni,FeNi-00Ans-4SL.tdb,"I. Ansara, unpublished, 2000.",,BT,mc_al_v2036-utf,,,0.1551
+Fe-Ni,FeNi-03Dup-LB.tdb,"N. Dupin, B. Sundman, March 2003 at JEEP.",,BT,mc_ni_v2036,,,0.1551
+Fe-Ni,FeNi-03Dup-mod.tdb,"N. Dupin, B. Sundman, March 2003 at JEEP.",,BT,mc_ni_v2036,,,0.1551
+Fe-Ni,FeNi-10Cac.tdb,"G. Cacciamani, A. Dinsdale, M. Palumbo, A. Pasturel, Intermetallics, 18, 1148-62(2010).",10.1016/j.intermet.2010.02.026,BT,FeNi-10Cac,,,0.1545
+Fe-Ni,FeNi-11Xio.tdb,"W. Xiong, H. Zhang, L. Vitos, M. Selleby, Acta Mater., 59, 521-30(2011).",10.1016/j.actamat.2010.09.055,BT,mc_ni_v2036,,,0.1551
+Fe-Ni,FeNi-19Ohn.tdb,"I. Ohnuma, S. Shimenouchi, T. Omori, K. Ishida, R. Kainuma, Calphad, 67, 101677, 2019.",10.1016/j.calphad.2019.101677,BT,FeNi-19Ohn,yes,,0.1543
+Fe-Ni,FeNi-23Jac.tdb,"A. Jacob, E. Povoden-Karadeniz, P. Retzl, E. Kozeschnik, Calphad, 81, 102531(2023).",10.1016/j.calphad.2023.102531,BT,mc_al_v2036-utf,,,0.1551
+Fe-Ni,FeNi-23Wit.tdb,"V.T. Witusiewicz, O. Stryzhyboroda, S. Vinke, K. Bobzin, U. Hecht, J. Alloys Compd., 935, 168118(2023).",10.1016/j.jallcom.2022.168118,BT,FeNi-10Cac,,,0.1545
+Fe-Ni,FeNi-23Zha.tdb,"Z.-T. Zhang, J.-J. Wang, W. Liu, X.-G. Lu, J. Iron Steel Res. Int., 30, 660-76(2023).",10.1007/s42243-022-00846-9,BT,FeNi-23Zha,,,0.1545
+Fe-Ni,FeNi-85Xin.tdb,"Z.S. Xing, D.D. Gohil, A.T. Dinsdale, T. Chart, DMA(A) 103, National Physical Laboratory, London, 1985.",,BT,mc_al_v2036-utf,,,0.1551
+Fe-Ni,FeNi-95Ans.tdb,"I. Ansara, unpublished, 1995.",,BT,mc_al_v2036-utf,,,0.1551
+Fe-Si,FeSi-12Ohn.tdb,"I. Ohnuma, S. Abe, S. Shimenouchi, T. Omori, R. Kainuma, K. Ishida, ISIJ Int., 52, 540-48(2012).",10.2355/isijinternational.52.540,BT,FeSi-12Ohn,,,0.2098
+Fe-Si,FeSi-14Yua.tdb,"Y. Yuan, F. Pan, D. Li, A. Watson, Calphad, 44, 54-61(2014).",10.1016/j.calphad.2013.07.007,BT,FeSi-14Yua,,,0.1999
+Fe-Si,FeSi-17Cui.tdb,"S. Cui, I.-H. Jung, Calphad, 56, 108-25(2017).",10.1016/j.calphad.2016.11.003,BT,FeSi-17Cui,,,0.2107
+Fe-Si,FeSi-23Wit.tdb,"V.T. Witusiewicz, O. Stryzhyboroda, S. Vinke, K. Bobzin, U. Hecht, J. Alloys Compd., 935, 168118(2023).",10.1016/j.jallcom.2022.168118,BT,FeSi-23Wit,,,0.2146
+Fe-Si,FeSi-91Lac-LB.tdb,"J. Lacaze, B. Sundman, Metall. Mater. Trans. A, 22A, 2211-23(1991). Liquid modified by J. Miettinen 1998.",10.1007/bf02664987,BT,mc_ni_v2036,,,0.1959
+Fe-Sn,FeSn-10Hua.tdb,"Y.-C. Huang, W. Gierlotka, S.-W. Chen, Intermetallics, 18, 984-91(2010).",,M,FeSn-10Hua,,yes,
+Nb-Ti,NbTi-01Zha-LB.tdb,"Y. Zhang, H. Liu, Z. Jin, Calphad, 25, 305-17(2001).",10.1016/s0364-5916(01)00051-7,T,NbTi-01Zha-LB,,,
+Nb-Ti,NbTi-16Yan.tdb,"J.-Y. Yan, G.B. Olson, J. Alloys Compd., 673, 441-54(2016).",10.1016/j.jallcom.2016.02.251,T,COST507,,,
+Nb-Ti,NbTi-18Hu.tdb,"B. Hu, Y. Jiang, J. Wang, B. Yao, F. Min, Y. Du, Calphad, 62, 75-82(2018).",10.1016/j.calphad.2018.05.007,T,NbTi-01Zha-LB,,,
+Nb-Ti,NbTi-94Har.tdb,"K.C. Hari Kumar, P. Wollants, L. Delaey, Calphad, 18, 71-79(1994).",10.1016/0364-5916(94)90008-6,T,mc_ni_v2036,,,
+Nb-Ti,NbTi-98Sau.tdb,"N. Saunders, COST 507, Final report round 2, 1998.",,T,COST507,,,
+Nb-Zr,NbZr-91Fer-LB.tdb,"A. Fernandez Guillermet, Z. Metallkd., 82, 478-87(1991).",,M,mc_ni_v2036,,yes,
+Ni-Si,NiSi-01Tok.tdb,"T. Tokunaga, K. Nishio, M. Hasebe, J. Phase Equilib., 22, 291-99(2001).",10.1361/105497101770338798,B,NiSi-01Tok,,,0.0493
+Ni-Si,NiSi-03Tok.tdb,"T. Tokunaga, K. Nishio, H. Ohtani, M. Hasebe, Calphad, 27, 161-68(2003).",10.1016/s0364-5916(03)00049-x,B,mc_ni_v2036,,,0.0510
+Ni-Si,NiSi-04Tok.tdb,"T. Tokunaga, K. Hashima, H. Ohtani, M. Hasebe, Mater. Trans. JIM, 45, 1507-14(2004).",10.2320/matertrans.45.1507,B,mc_ni_v2036,,,0.0510
+Ni-Si,NiSi-05Mie.tdb,"J. Miettinen, Calphad, 29, 212-21(2005).",10.1016/j.calphad.2005.08.001,B,NiSi-05Mie,,,0.0494
+Ni-Si,NiSi-12Yua.tdb,"X. Yuan, L. Zhang, Y. Du, W. Xiong, Y. Tang, A. Wang, S. Liu, Mater. Chem. Phys., 135, 94-105(2012).",10.1016/j.matchemphys.2012.04.028,B,NiSi-12Yua-condensed,,,0.0488
+Ni-Si,NiSi-12Yua-condensed.tdb,"X. Yuan, L. Zhang, Y. Du, W. Xiong, Y. Tang, A. Wang, S. Liu, Mater. Chem. Phys., 135, 94-105(2012).",10.1016/j.matchemphys.2012.04.028,B,NiSi-12Yua-condensed,,,0.0488
+Ni-Si,NiSi-19Tan.tdb,"Y. Tang, J. Wang, L. Zhang, Calphad, 66, 101622(2019).",10.1016/j.calphad.2019.04.007,B,NiSi-19Tan,yes,yes,0.0486
+Ni-Si,NiSi-23Wit.tdb,"V.T. Witusiewicz, O. Stryzhyboroda, S. Vinke, K. Bobzin, U. Hecht, J. Alloys Compd., 935, 168118(2023).",10.1016/j.jallcom.2022.168118,B,NiSi-23Wit,,,0.0633
+Ni-Si,NiSi-96Lin-LB.tdb,"M. Lindholm, B. Sundman, Metall. Mater. Trans. A, 26A, 2897-2903(1996).",10.1007/bf02663838,B,NiSi-01Tok,,,0.0493
+Ni-Si,NiSi-99Du.tdb,"Y. Du, J.C. Schuster, Metall. Mater. Trans. A, 30A, 2409-18(1999).",10.1007/s11661-999-0249-8,B,NiSi-99Du,,,0.0493
+Ni-Sn,NiSn-03Mie.tdb,"J. Miettinen, Calphad, 27, 309-18(2003).",,M,NiSn-03Mie,,yes,
+Ni-Sn,NiSn-05Liu.tdb,"X.J. Liu, M. Kinaka, Y. Takaku, I. Ohnuma, R. Kainuma, K. Ishida, J. Electron. Mater., 34, 670-79(2005).",,M,NiSn-03Mie,,yes,
+Ni-Sn,NiSn-99Gho.tdb,"G. Ghosh, Metall. Mater. Trans. A, 30A, 1481-94(1999).",,M,NiSn-03Mie,,yes,
+Ni-W,NiW-08Pop.tdb,"J. Popovic, P. Broz, J. Bursik, Intermetallics, 16, 884-88(2008).",10.1016/j.intermet.2008.04.003,B,mc_ni_v2036,,,0.0344
+Ni-W,NiW-17Iso.tdb,"I. Isomaki, M. Hamalainien, M.H. Braga, M. Gasik, Int. J. Mater. Res., 108, 1025-35(2017).",10.3139/146.111557,B,NiW-17Iso,,,0.0346
+Ni-W,NiW-86Fer-LB.tdb,"A. Fernandez Guillermet, L. Ostlund, Metall. Trans. A, 17A, 1809-23(1986).",10.1007/bf02817278,B,mc_ni_v2036,,,0.0344
+Ni-Zr,NiZr-07Tok.tdb,"T. Tokunaga, S. Matsumoto, H. Ohtani, M. Hasebe, Mater. Trans. JIM, 48, 2263-71(2007).",10.2320/matertrans.mb200713,B,NiZr-07Tok,,,0.3024
+Ni-Zr,NiZr-07Wan.tdb,"N. Wang, C. Li, Z. Du, F. Wang, Calphad, 31, 413-21(2007).",10.1016/j.calphad.2007.07.001,B,mc_ni_v2036,,,0.2765
+Ni-Zr,NiZr-11Cac.tdb,"G. Cacciamani, P. Riani, F. Valenza, Calphad, 35, 601-19(2011).",10.1016/j.calphad.2011.10.003,B,NiZr-07Tok,,,0.3024
+Ni-Zr,NiZr-20Jan.tdb,"A. Jana, S. Sridar, S.G. Fries, T. Hammerschmidt, K.C. Hari Kumar, Intermetallics, 116, 106640(2020).",10.1016/j.intermet.2019.106640,B,NiZr-20Jan,,,0.2767
+Ni-Zr,NiZr-85Sau.tdb,"N. Saunders, Calphad, 9, 297-309(1985).",10.1016/0364-5916(85)90001-x,B,NiZr-85Sau,,,0.2975
+Ni-Zr,NiZr-94Gho-LB.tdb,"G. Ghosh, J. Mater. Res., 9, 598-616(1994).",10.1557/jmr.1994.0598,B,NiZr-07Tok,,,0.3024
+Pt-Zr,PtZr-10Gao.tdb,"Gao, Y. and Guo, C. and Li, C. and Du, Z., Int. J. Mater. Res., 101, 819-26(2010).",,B,PtZr-10Gao,yes,yes,0.0142
+Sn-Zr,SnZr-08Jer.tdb,"R. Jerlerud Perez, C. Toffolon-Masclet, J.-M. Joubert, B. Sundman, Calphad, 32, 593-601(2008).",,B,SnZr-08Jer,,,0.0206
+Sn-Zr,SnZr-19Laf.tdb,"P. Lafaye, C. Toffolon-Masclet, J.-C. Crivello, J.-M. Joubert, Calphad, 64, 43-54(2019).",,B,SnZr-19Laf,yes,yes,0.0160
+Sn-Zr,SnZr-24Pen.tdb,"J. Peng, J. Shen, X. Feng, Z. Cheng, Calphad, 85, 102672(2024).",,B,SnZr-24Pen,,,0.0198
+Sn-Zr,SnZr-98Kor.tdb,"J. Korb, K. Hack, COST 507, Final report round 2, 1998.",,B,COST507,,,0.0327
+Sn-Zr,SnZr-98Sub-LB.tdb,"N. Subasic, Calphad, 22, 157-65(1998).",,B,SnZr-98Sub-LB,,,0.0310
+Sn-Zr,SnZr-98Sub-orig.tdb,"N. Subasic, Calphad, 22, 157-65(1998).",,B,SnZr-98Sub-LB,,,0.0310
+Sn-Zr,SnZr-99Dup.tdb,"N. Dupin, I. Ansara, C. Servant, C. Toffolon, C. Lemaignan, J.C. Brachet, J. Nucl. Mater., 275, 287-95(1999).",,B,SnZr-99Dup,,,0.0176
+Ta-Ti,TaTi-98Sau-LB.tdb,"N. Saunders, COST 507, Final report round 2, 1998.",,T,COST507,,yes,
+Ti-V,TiV-02Gho-LB.tdb,"G. Ghosh, J. Phase Equilib., 23, 310-28(2002).",10.1361/105497102770331569,BT,TiV-02Gho-LB,,,0.0901
+Ti-V,TiV-16Yan.tdb,"J.-Y. Yan, G.B. Olson, J. Alloys Compd., 673, 441-54(2016).",10.1016/j.jallcom.2016.02.251,BT,COST507,,,0.0889
+Ti-V,TiV-18Hu.tdb,"B. Hu, Y. Jiang, J. Wang, B. Yao, F. Min, Y. Du, Calphad, 62, 75-82(2018).",10.1016/j.calphad.2018.05.007,BT,TiV-02Gho-LB,,,0.0901
+Ti-V,TiV-90Sau.tdb,"N. Saunders, Report to NPL contract No. 022805/10B, 1990. Cited from K.C. Hari Kumar, P. Wollants, L. Delaey, Calphad, 18, 71-79(1994).",,BT,TiV-90Sau,yes,yes,0.0789
+Ti-V,TiV-98Sau.tdb,"N. Saunders, COST 507, Final report round 2, 1998.",,BT,COST507,,,0.0889
+Ti-V,TiV-99Lee.tdb,"J.Y. Lee, J.H. Kim, S.I. Park, H.M. Lee, J. Alloys Compd., 291, 229-38(1999).",10.1016/s0925-8388(99)00144-9,BT,TiV-99Lee,,,0.0923

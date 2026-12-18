@@ -1,0 +1,960 @@
+$**************************************************************************
+$
+$ openlmpd_liquid_v1.0.tdb
+$
+$ OpenLMPD liquid set, version 1.0, 2026-12-06
+$
+$ LIQUID phase only, 17 elements, 37 binary pairs. Selected binary
+$ descriptions of the liquid phase for surface tension calculations with
+$ the Butler equation. NOT suitable for phase diagram calculations (no solid
+$ phases; pairs come from different, mutually not optimized assessments).
+$
+$ Related publication: N. Ellendt, From Open Data to Predictive Surface
+$ Tension of Liquid Alloys: Benchmarking CALPHAD Descriptions with the
+$ Butler Equation (submitted 2026/12/21).
+$ Data and code: https://github.com/Leibniz-IWT/openlmpd
+$
+$ Editor: N. Ellendt
+$
+$ This database is made available under the Open Database License:
+$ http://opendatacommons.org/licenses/odbl/1.0/. Any rights in individual
+$ contents of the database are licensed under the Database Contents License:
+$ http://opendatacommons.org/licenses/dbcl/1.0/.
+$ The parameters are taken unchanged from the sources listed at the end of
+$ this file; please cite these sources together with this database.
+$
+$##########################################################################
+$
+$ Use:
+$ - Ternary and higher interactions: none (Muggianu extrapolation of the binaries).
+$ - The ideal solution is never selected. A missing pair is NOT ideal: check that
+$   every pair of an alloy is contained in this file before use.
+$ - Cu-Fe-Mo (liquid miscibility gap): use MatCalc mc_fe instead of this file.
+$ - The excess Gibbs energy of every pair is identical to its source.
+$ - Pure liquids: SGTE unary data (REF:SGTE-unary). Element reference data (SER):
+$   Dinsdale 1991, table of pure element transition data.
+$
+$ Elements: Ag, Al, Au, Co, Cu, Fe, Mo, Nb, Ni, Pt, Si, Sn, Ta, Ti, V, W, Zr
+$
+$ Pair      Reference code              Selected on
+$ Ag-Al     REF:AgAl-95Lim-LB           binary data
+$ Ag-Cu     REF:AgCu-04Wit-LB           binary data
+$ Al-Au     REF:AlAu-87Mur-LB           binary data
+$ Al-Cu     REF:AlCu-04Wit              binary data
+$ Al-Fe     REF:AlFe-18Zie              ternary data: Al-Fe-Si
+$ Al-Nb     REF:AlNb-09Wit              ternary data: Al-Nb-Ti
+$ Al-Ni     REF:AlNi-04Oht              multicomponent alloy: Vit106a
+$ Al-Si     REF:COST507                 binary data
+$ Al-Ta     REF:AlTa-90Kat              ternary data: Al-Ta-Ti
+$ Al-Ti     REF:AlTi-24Lia              binary data
+$ Al-V      REF:AlV-17Kro               binary data
+$ Al-Zr     REF:AlZr-01Wan              multicomponent alloy: Vit106a
+$ Au-Cu     REF:AuCu-98Sun-LB           binary data
+$ Co-Cu     REF:CoCu-80Has              binary data
+$ Co-Fe     REF:CoFe-17Wan              binary data
+$ Co-Mo     REF:CoMo-99Dav-alt          binary data
+$ Co-Ni     REF:mc_ni_v2036             binary data
+$ Co-Si     REF:CoSi-06Zha              binary data
+$ Cu-Fe     REF:CuFe-87Jan              binary data
+$ Cu-Nb     REF:mc_ni_v2036             multicomponent alloy: Vit106a
+$ Cu-Ni     REF:CuNi-89Sri              binary data
+$ Cu-Sn     REF:CuSn-96Shi-SGSOL        binary data
+$ Cu-Zr     REF:CuZr-06Wan              binary data
+$ Fe-Ni     REF:FeNi-19Ohn              binary data
+$ Fe-Si     REF:COST507                 binary data
+$ Fe-Sn     REF:FeSn-10Hua              multicomponent alloy: Ni85Cu5Fe5Sn5
+$ Nb-Ni     REF:NbNi-04Jou              multicomponent alloy: Vit106a
+$ Nb-Ti     REF:COST507                 ternary data: Al-Nb-Ti
+$ Nb-Zr     REF:mc_ni_v2036             multicomponent alloy: Vit106a
+$ Ni-Si     REF:NiSi-19Tan              binary data
+$ Ni-Sn     REF:NiSn-03Mie              multicomponent alloy: Ni85Cu5Fe5Sn5
+$ Ni-W      REF:mc_ni_v2036             binary data
+$ Ni-Zr     REF:mc_ni_v2036             binary data
+$ Pt-Zr     REF:PtZr-10Gao              binary data
+$ Sn-Zr     REF:SnZr-19Laf              binary data
+$ Ta-Ti     REF:COST507                 ternary data: Al-Ta-Ti
+$ Ti-V      REF:TiV-90Sau               binary data
+$
+$ ... see list of references at the end of this file ...
+$
+$ Written by benchmark/build_selected_tdb.py and finalize_selected_tdb.py
+$ (https://github.com/Leibniz-IWT/openlmpd).
+$**************************************************************************
+
+ELEMENT /- BLANK 0.0 0.0 0.0 !
+ELEMENT AG FCC_A1 107.8682 5745.0 42.55 !
+ELEMENT AL FCC_A1 26.98154 4540.0 28.30 !
+ELEMENT AU FCC_A1 196.9665 6016.592 47.4884 !
+ELEMENT CO HCP_A3 58.9332 4765.567 30.0400 !
+ELEMENT CU FCC_A1 63.546 5004.0 33.15 !
+ELEMENT FE BCC_A2 55.847 4489.0 27.2797 !
+ELEMENT MO BCC_A2 95.94 4589.0 28.56 !
+ELEMENT NB BCC_A2 92.9064 5220.0 36.27 !
+ELEMENT NI FCC_A1 58.69 4787.0 29.7955 !
+ELEMENT PT FCC_A1 195.08 5723.712 41.6308 !
+ELEMENT SI DIAMOND_A4 28.0855 3217.0 18.81 !
+ELEMENT SN BCT_A5 118.69 6323.0 51.18 !
+ELEMENT TA BCC_A2 180.9479 5681.872 41.4718 !
+ELEMENT TI HCP_A3 47.88 4824.0 30.72 !
+ELEMENT V BCC_A2 50.9415 4507.0 30.89 !
+ELEMENT VA BLANK 0.0 0.0 0.0 !
+ELEMENT W BCC_A2 183.85 4970.0 32.6176 !
+ELEMENT ZR HCP_A3 91.22 5566.27 39.1809 !
+
+
+FUNCTION GHSERAG 298.15 -3.98587E-7*T**3 - 0.001790585*T**2 -
+   23.8463314*T*LN(T) + 118.202013*T - 7209.512 - 12011*T**(-1); 1234.93 Y
+   -33.472*T*LN(T) + 190.266404*T - 15095.252 + 1.411773E+29*T**(-9); 3000.0
+   N !
+FUNCTION GHSERAL 298.15 -8.77664E-7*T**3 - 0.001884662*T**2 -
+   24.3671976*T*LN(T) + 137.093038*T - 7976.15 + 74092*T**(-1); 700.0 Y
+   -5.764227E-6*T**3 + 0.018531982*T**2 - 38.5844296*T*LN(T) + 223.048446*T -
+   11276.24 + 74092*T**(-1); 933.47 Y -31.748192*T*LN(T) + 188.684153*T -
+   11278.378 - 1.230524E+28*T**(-9); 2900.0 N !
+FUNCTION GHSERAU 298.15 3.79625E-7*T**3 - 0.00385924*T**2 - 22.75455*T*LN(T)
+   + 106.830098*T - 6938.856 - 25097*T**(-1); 929.4 Y -1.1518713E-5*T**3 +
+   0.08756015*T**2 - 155.706745*T*LN(T) + 1021.69543*T - 93586.481 +
+   10637210*T**(-1); 1337.33 Y 8.923844E-6*T**3 - 0.118216828*T**2 +
+   263.252259*T*LN(T) - 2016.37825*T + 314067.829 - 67999832*T**(-1); 1735.8
+   Y -30.9616*T*LN(T) + 165.272524*T - 12133.783; 3200.0 N !
+FUNCTION GHSERCO 273.0 -1.7348E-7*T**3 - 0.0026547387*T**2 - 25.0861*T*LN(T)
+   + 133.36601*T + 310.241 + 72526.9*T**(-1); 1768.0 Y -40.5*T*LN(T) +
+   253.28374*T - 17197.666 + 9.3488E+30*T**(-9); 6000.0 N !
+FUNCTION GHSERFE 298.15 -5.8927E-8*T**3 - 0.00439752*T**2 - 23.5143*T*LN(T) +
+   124.134*T + 1225.7 + 77359*T**(-1); 1811.0 Y -46*T*LN(T) + 299.31255*T -
+   25383.581 + 2.29603E+31*T**(-9); 6000.0 N !
+FUNCTION GHSERNB 298.15 -3.5012E-7*T**3 + 0.000203475*T**2 - 26.4711*T*LN(T)
+   + 142.045475*T - 8519.353 + 93399*T**(-1); 2750.0 Y -41.77*T*LN(T) +
+   271.720843*T - 37669.3 + 1.528238E+32*T**(-9); 6000.0 N !
+FUNCTION GHSERNI 298.15 -0.0048407*T**2 - 22.096*T*LN(T) + 117.854*T -
+   5179.159; 1728.0 Y -43.1*T*LN(T) + 279.135*T - 27840.655 +
+   1.12754E+31*T**(-9); 6000.0 N !
+FUNCTION GHSERPT 298.15 -2.0138E-8*T**3 - 0.00248297*T**2 - 24.5526*T*LN(T) +
+   124.388275*T - 7595.631 + 7974*T**(-1); 1300.0 Y -6.56946E-7*T**3 +
+   0.002321665*T**2 - 30.2527*T*LN(T) + 161.529615*T - 9253.174 -
+   272106*T**(-1); 2041.5 Y -7.59259E-7*T**3 + 0.020454938*T**2 -
+   136.192996*T*LN(T) + 1019.35892*T - 222048.216 + 71539020*T**(-1); 4000.0
+   N !
+FUNCTION GHSERSI 298.15 -3.552E-9*T**3 - 0.001912904*T**2 -
+   22.8317533*T*LN(T) + 137.236859*T - 8162.609 + 176667*T**(-1); 1687.0 Y
+   -27.196*T*LN(T) + 167.281367*T - 9457.642 - 4.20369E+30*T**(-9); 3600.0 N !
+FUNCTION GHSERTA 298.15 1.70109E-7*T**3 - 0.002623033*T**2 -
+   23.7592624*T*LN(T) + 119.139858*T - 7285.889 - 3293*T**(-1); 1300.0 Y
+   -6.55136E-7*T**3 + 0.006167572*T**2 - 41.137088*T*LN(T) + 243.88676*T -
+   22389.955 + 2429586*T**(-1); 2500.0 Y 1.95033E-7*T**3 - 0.017983376*T**2 +
+   78.5244752*T*LN(T) - 722.59722*T + 229382.886 - 93813648*T**(-1); 3258.0 Y
+   -9.74251E-7*T**3 + 0.039791303*T**2 - 337.227976*T*LN(T) + 2773.7774*T -
+   963392.734 + 509949511.0*T**(-1); 6000.0 N !
+FUNCTION GHSERTI 298.15 1.06716E-7*T**3 - 0.004777975*T**2 - 23.9933*T*LN(T)
+   + 133.615208*T - 8059.921 + 72636*T**(-1); 900.0 Y -9.0876E-8*T**3 -
+   0.0042033*T**2 - 23.9887*T*LN(T) + 132.988068*T - 7811.815 +
+   42680*T**(-1); 1155.0 Y 2.02715E-7*T**3 - 0.0081465*T**2 - 14.9466*T*LN(T)
+   + 66.976538*T + 908.837 - 1477660*T**(-1); 1941.0 Y -3.04747E-7*T**3 +
+   0.008204849*T**2 - 87.2182461*T*LN(T) + 638.806871*T - 124526.786 +
+   36699805*T**(-1); 4000.0 N !
+FUNCTION GHSERV 298.15 1.2175E-7*T**3 - 0.003098*T**2 - 24.134*T*LN(T) +
+   133.346053*T - 7930.43 + 69460*T**(-1); 790.0 Y -6.8E-7*T**3 +
+   6.25E-5*T**2 - 25.9*T*LN(T) + 143.291093*T - 7967.842; 2183.0 Y
+   -47.43*T*LN(T) + 321.140783*T - 41689.864 + 6.44389E+31*T**(-9); 6000.0 N !
+FUNCTION GHSERZR 130.0 -0.00437791*T**2 - 24.1618*T*LN(T) + 125.64905*T -
+   7827.595 + 34971*T**(-1); 2128.0 Y -42.144*T*LN(T) + 262.724183*T -
+   26085.921 - 1.342895E+31*T**(-9); 6000.0 N !
+FUNCTION GLIQAG 298.15 -1.033905E-20*T**7 - 8.89102*T + GHSERAG# + 11025.076;
+   1234.93 Y -33.472*T*LN(T) + 180.964656*T - 3587.111; 3000.0 N !
+FUNCTION GLIQAL 298.15 7.934E-20*T**7 - 11.841867*T + GHSERAL# + 11005.029;
+   933.47 Y -11.253974*T + GHSERAL# + 10482.382 + 1.231E+28*T**(-9); 6000.0 N
+   !
+FUNCTION GLIQPT 298.15 -9.275183*T + GHSERPT# + 20114.016; 600.0 Y
+   9.31516E-7*T**3 - 0.011551507*T**2 - 12.3403769*T*LN(T) + 32.94182*T +
+   19023.491 - 601426*T**(-1); 2041.5 Y -36.5*T*LN(T) + 205.858962*T +
+   1404.468; 4000.0 N !
+FUNCTION GLIQSN 100.0 1.47031E-18*T**7 - 3.192767E-6*T**3 + 0.00051185*T**2 -
+   25.858*T*LN(T) + 108.677684*T - 855.425 + 18440*T**(-1); 250.0 Y
+   1.47031E-18*T**7 + 3.121167E-6*T**3 - 0.0188702*T**2 - 15.961*T*LN(T) +
+   51.355548*T + 1247.957 - 61960*T**(-1); 505.08 Y 2.623131E-6*T**3 -
+   0.016814429*T**2 - 8.2590486*T*LN(T) - 9.809114*T + 9496.31 -
+   1081244*T**(-1); 800.0 Y -28.4512*T*LN(T) + 125.182498*T - 1285.372;
+   3000.0 N !
+FUNCTION GLIQTA 298.15 -7.578729*T + GHSERTA# + 29160.975; 1000.0 Y
+   4.4449E-7*T**3 - 0.009707033*T**2 + 23.7872147*T*LN(T) - 181.121652*T +
+   GHSERTA# + 51170.228 - 3520045*T**(-1); 1300.0 Y 1.269735E-6*T**3 -
+   0.018497638*T**2 + 41.1650403*T*LN(T) - 305.868555*T + GHSERTA# +
+   66274.294 - 5952924*T**(-1); 2500.0 Y 4.19566E-7*T**3 + 0.00565331*T**2 -
+   78.4965229*T*LN(T) + 660.615425*T + GHSERTA# - 185498.547 +
+   90290310*T**(-1); 3290.0 Y 1.055148E-6*T**3 - 0.043117795*T**2 +
+   320.319132*T*LN(T) - 2727.38037*T + GHSERTA# + 1036069.47 -
+   554714342.0*T**(-1); 6000.0 N !
+FUNCTION GLIQTI 298.15 -6.980938*T + GHSERTI# + 12194.415; 1300.0 Y
+   1.2254402E-5*T**3 - 0.155262855*T**2 + 357.005867*T*LN(T) - 2620.999038*T
+   + GHSERTI# + 368610.36 - 65556856*T**(-1); 1941.0 Y 3.04747E-7*T**3 -
+   0.008204849*T**2 + 40.9282461*T*LN(T) - 340.070171*T + GHSERTI# +
+   104639.72 - 36699805*T**(-1); 6000.0 N !
+FUNCTION GLIQV 298.15 -5.19136E-22*T**7 - 9.455552*T + GHSERV# + 20764.117;
+   2183.0 Y -10.0848*T + GHSERV# + 22072.354 - 6.44389E+31*T**(-9); 6000.0 N !
+FUNCTION GLIQZR 130.0 1.6275E-22*T**7 - 9.080762*T + GHSERZR# + 18147.703;
+   2128.0 Y -8.91153*T + GHSERZR# + 17804.649 + 1.343E+31*T**(-9); 6000.0 N !
+
+TYPE_DEFINITION % SEQ * !
+DEFINE_SYSTEM_DEFAULT ELEMENT 2 !
+DEFAULT_COMMAND DEFINE_SYSTEM_ELEMENT /- VA !
+
+PHASE LIQUID %  1 1.0 !
+CONSTITUENT LIQUID :AG,AL,AU,CO,CU,FE,MO,NB,NI,PT,SI,SN,TA,TI,V,W,ZR: !
+
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                     AG                                     $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER G(LIQUID,AG;0) 0.01 GLIQAG#; 3000.0 N REF:SGTE-unary !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                     AL                                     $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER G(LIQUID,AL;0) 298.15 GLIQAL#; 6000.0 N REF:SGTE-unary !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                     AU                                     $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER G(LIQUID,AU;0) 0.01 -9.385866*T + GHSERAU# + 12552; 3200.0 N REF:SGTE-unary !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                     CO                                     $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER G(LIQUID,CO;0) 273.0 -2.19801E-21*T**7 - 8.931932*T + GHSERCO# +
+   15085.037; 1768.0 Y -9.683796*T + GHSERCO# + 16351.056 -
+   9.3488E+30*T**(-9); 6000.0 N REF:SGTE-unary !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                     CU                                     $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER G(LIQUID,CU;0) 298.15 -5.8489E-21*T**7 + 1.29223E-7*T**3 -
+   0.00265684*T**2 - 24.112392*T*LN(T) + 120.973331*T + 5194.277 +
+   52478*T**(-1); 1357.77 Y -31.38*T*LN(T) + 173.881484*T - 46.545; 3200.0 N REF:SGTE-unary !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                     FE                                     $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER G(LIQUID,FE;0) 298.15 -3.67516E-21*T**7 - 6.55843*T + GHSERFE# +
+   12040.17; 1811.0 Y -8.01055*T + GHSERFE# + 14544.751 -
+   2.29603E+31*T**(-9); 6000.0 N REF:SGTE-unary !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                     MO                                     $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER G(LIQUID,MO;0) 298.15 4.24519E-22*T**7 - 1.30927E-10*T**4 +
+   5.66283E-7*T**3 - 0.003443396*T**2 - 23.56414*T*LN(T) + 117.224788*T +
+   34085.045 + 65812*T**(-1); 2896.0 Y -42.63829*T*LN(T) + 271.6697*T +
+   3538.963; 5000.0 N REF:SGTE-unary !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                     NB                                     $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER G(LIQUID,NB;0) 298.15 -3.06098E-23*T**7 - 10.816417*T + GHSERNB# +
+   29781.555; 2750.0 Y -10.9647*T + GHSERNB# + 30169.9 - 1.52824E+32*T**(-9);
+   6000.0 N REF:SGTE-unary !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                     NI                                     $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER G(LIQUID,NI;0) 298.15 -3.82318E-21*T**7 - 9.397*T + GHSERNI# +
+   16414.686; 1728.0 Y -10.537*T + GHSERNI# + 18290.88 - 1.12754E+31*T**(-9);
+   6000.0 N REF:SGTE-unary !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                     PT                                     $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER G(LIQUID,PT;0) 0.01 GLIQPT#; 4000.0 N REF:SGTE-unary !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                     SI                                     $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER G(LIQUID,SI;0) 298.15 2.09307E-21*T**7 - 30.0994*T + GHSERSI# +
+   50696.4; 1687.0 Y -29.5591*T + GHSERSI# + 49828.2 + 4.20369E+30*T**(-9);
+   6000.0 N REF:SGTE-unary !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                     SN                                     $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER G(LIQUID,SN;0) 100.0 GLIQSN#; 3000.0 N REF:SGTE-unary !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                     TA                                     $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER G(LIQUID,TA;0) 298.15 GLIQTA#; 6000.0 N REF:SGTE-unary !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                     TI                                     $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER G(LIQUID,TI;0) 298.15 GLIQTI#; 6000.0 N REF:SGTE-unary !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                     V                                      $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER G(LIQUID,V;0) 298.15 GLIQV#; 6000.0 N REF:SGTE-unary !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                     W                                      $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER G(LIQUID,W;0) 298.15 -2.713468E-24*T**7 - 5.33E-11*T**4 +
+   2.07E-7*T**3 - 0.001936*T**2 - 24.1*T*LN(T) + 116.29001*T + 44514.273 +
+   44500*T**(-1); 3695.0 Y -54*T*LN(T) + 375.175*T - 30436.051; 6000.0 N REF:SGTE-unary !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                     ZR                                     $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER G(LIQUID,ZR;0) 130.0 GLIQZR#; 6000.0 N REF:SGTE-unary !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                   AG-AL                                    $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER L(LIQUID,AG,AL;0) 0.01 -8.8*T - 15300; 6000.0 N REF:AgAl-95Lim-LB !
+PARAMETER L(LIQUID,AG,AL;1) 0.01 4.3*T - 25400; 6000.0 N REF:AgAl-95Lim-LB !
+PARAMETER L(LIQUID,AG,AL;2) 0.01 0.2*T + 910; 6000.0 N REF:AgAl-95Lim-LB !
+PARAMETER L(LIQUID,AG,AL;3) 0.01 8500; 6000.0 N REF:AgAl-95Lim-LB !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                   AG-CU                                    $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER L(LIQUID,AG,CU;0) 0.01 14463 - 1.516*T; 6000.0 N REF:AgCu-04Wit-LB !
+PARAMETER L(LIQUID,AG,CU;1) 0.01 0.319*T - 934; 6000.0 N REF:AgCu-04Wit-LB !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                   AL-AU                                    $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER L(LIQUID,AL,AU;0) 0.01 41.299*T - 105252; 6000.0 N REF:AlAu-87Mur-LB !
+PARAMETER L(LIQUID,AL,AU;1) 0.01 34184; 6000.0 N REF:AlAu-87Mur-LB !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                   AL-CU                                    $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER L(LIQUID,AL,CU;0) 0.01 8.555*T - 67094; 6000.0 N REF:AlCu-04Wit !
+PARAMETER L(LIQUID,AL,CU;1) 0.01 32148 - 7.118*T; 6000.0 N REF:AlCu-04Wit !
+PARAMETER L(LIQUID,AL,CU;2) 0.01 5915 - 5.889*T; 6000.0 N REF:AlCu-04Wit !
+PARAMETER L(LIQUID,AL,CU;3) 0.01 6.049*T - 8175; 6000.0 N REF:AlCu-04Wit !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                   AL-FE                                    $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER L(LIQUID,AL,FE;0) 0.01 20.4808*T - 89119.1; 6000.0 N REF:AlFe-18Zie !
+PARAMETER L(LIQUID,AL,FE;1) 0.01 8.8022*T - 10752.5; 6000.0 N REF:AlFe-18Zie !
+PARAMETER L(LIQUID,AL,FE;2) 0.01 0.3221*T + 3103.2; 6000.0 N REF:AlFe-18Zie !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                   AL-NB                                    $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER L(LIQUID,AL,NB;0) 0.01 28.263*T - 106943; 6000.0 N REF:AlNb-09Wit !
+PARAMETER L(LIQUID,AL,NB;1) 0.01 8552; 6000.0 N REF:AlNb-09Wit !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                   AL-NI                                    $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER L(LIQUID,AL,NI;0) 0.01 -39.4*T - 119800; 6000.0 N REF:AlNi-04Oht !
+PARAMETER L(LIQUID,AL,NI;1) 0.01 50000 - 53.44*T; 6000.0 N REF:AlNi-04Oht !
+PARAMETER L(LIQUID,AL,NI;2) 0.01 -31400; 6000.0 N REF:AlNi-04Oht !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                   AL-SI                                    $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER G(LIQUID,AL,SI;0) 298.15 -1.23394*T - 11340.1; 6000.0 N REF:COST507 !
+PARAMETER G(LIQUID,AL,SI;1) 298.15 1.35993*T - 3530.93; 6000.0 N REF:COST507 !
+PARAMETER G(LIQUID,AL,SI;2) 298.15 2265.39; 6000.0 N REF:COST507 !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                   AL-TA                                    $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER L(LIQUID,AL,TA;0) 0.01 5.52942*T - 57563.6; 6000.0 N REF:AlTa-90Kat !
+PARAMETER L(LIQUID,AL,TA;1) 0.01 12.37195*T - 55494.3; 6000.0 N REF:AlTa-90Kat !
+PARAMETER L(LIQUID,AL,TA;2) 0.01 30277.4; 6000.0 N REF:AlTa-90Kat !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                   AL-TI                                    $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER L(LIQUID,AL,TI;0) 0.01 31.62*T - 98122.23; 6000.0 N REF:AlTi-24Lia !
+PARAMETER L(LIQUID,AL,TI;1) 0.01 10620.23 - 1.01*T; 6000.0 N REF:AlTi-24Lia !
+PARAMETER L(LIQUID,AL,TI;2) 0.01 7.89*T - 10766.98; 6000.0 N REF:AlTi-24Lia !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                    AL-V                                    $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER L(LIQUID,AL,V;0) 0.01 9*T - 57725; 6000.0 N REF:AlV-17Kro !
+PARAMETER L(LIQUID,AL,V;1) 0.01 8*T - 18000; 6000.0 N REF:AlV-17Kro !
+PARAMETER L(LIQUID,AL,V;2) 0.01 34300 - 13.92*T; 6000.0 N REF:AlV-17Kro !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                   AL-ZR                                    $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER L(LIQUID,AL,ZR;0) 0.01 42.911*T - 207140; 6000.0 N REF:AlZr-01Wan !
+PARAMETER L(LIQUID,AL,ZR;1) 0.01 11.442*T - 22643; 6000.0 N REF:AlZr-01Wan !
+PARAMETER L(LIQUID,AL,ZR;2) 0.01 56610 - 7.807*T; 6000.0 N REF:AlZr-01Wan !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                   AU-CU                                    $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER L(LIQUID,AU,CU;0) 0.01 -T - 27900; 6000.0 N REF:AuCu-98Sun-LB !
+PARAMETER L(LIQUID,AU,CU;1) 0.01 4730; 6000.0 N REF:AuCu-98Sun-LB !
+PARAMETER L(LIQUID,AU,CU;2) 0.01 3.5*T + 3500; 6000.0 N REF:AuCu-98Sun-LB !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                   CO-CU                                    $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER L(LIQUID,CO,CU;0) 0.01 38810 - 6.782*T; 6000.0 N REF:CoCu-80Has !
+PARAMETER L(LIQUID,CO,CU;1) 0.01 3183 - 3.355*T; 6000.0 N REF:CoCu-80Has !
+PARAMETER L(LIQUID,CO,CU;2) 0.01 17100 - 9.66*T; 6000.0 N REF:CoCu-80Has !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                   CO-FE                                    $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER L(LIQUID,CO,FE;0) 0.01 3.29*T - 9939; 6000.0 N REF:CoFe-17Wan !
+PARAMETER L(LIQUID,CO,FE;1) 0.01 0.91*T - 1713; 6000.0 N REF:CoFe-17Wan !
+PARAMETER L(LIQUID,CO,FE;2) 0.01 1271; 6000.0 N REF:CoFe-17Wan !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                   CO-MO                                    $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER L(LIQUID,CO,MO;0) 0.01 43.036*T - 87020.2; 6000.0 N REF:CoMo-99Dav-alt !
+PARAMETER L(LIQUID,CO,MO;1) 0.01 2.012*T + 6523.4; 6000.0 N REF:CoMo-99Dav-alt !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                   CO-NI                                    $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER L(LIQUID,CO,NI;0) 273.0 1331; 6000.0 N REF:mc_ni_v2036 !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                   CO-SI                                    $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER L(LIQUID,CO,SI;0) 0.01 34.80023*T - 183483.8; 6000.0 N REF:CoSi-06Zha !
+PARAMETER L(LIQUID,CO,SI;1) 0.01 -15.28341*T - 3219.5; 6000.0 N REF:CoSi-06Zha !
+PARAMETER L(LIQUID,CO,SI;2) 0.01 34241.7; 6000.0 N REF:CoSi-06Zha !
+PARAMETER L(LIQUID,CO,SI;3) 0.01 15579.7; 6000.0 N REF:CoSi-06Zha !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                   CU-FE                                    $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER L(LIQUID,CU,FE;0) 0.01 36270 - 2.78*T; 6000.0 N REF:CuFe-87Jan !
+PARAMETER L(LIQUID,CU,FE;1) 0.01 5.223*T - 8181; 6000.0 N REF:CuFe-87Jan !
+PARAMETER L(LIQUID,CU,FE;2) 0.01 16635 - 7.434*T; 6000.0 N REF:CuFe-87Jan !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                   CU-NB                                    $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER L(LIQUID,CU,NB;0) 273.0 204361.19 - 89.93141*T; 6000.0 N REF:mc_ni_v2036 !
+PARAMETER L(LIQUID,CU,NB;1) 273.0 57.81653*T - 105148.17; 6000.0 N REF:mc_ni_v2036 !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                   CU-NI                                    $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER L(LIQUID,CU,NI;0) 0.01 1.189*T + 11577; 6000.0 N REF:CuNi-89Sri !
+PARAMETER L(LIQUID,CU,NI;1) 0.01 -0.445*T - 523; 6000.0 N REF:CuNi-89Sri !
+PARAMETER L(LIQUID,CU,NI;2) 0.01 0.838*T; 6000.0 N REF:CuNi-89Sri !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                   CU-SN                                    $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER L(LIQUID,CU,SN;0) 0.01 -5.8381*T - 9002.8; 6000.0 N REF:CuSn-96Shi-SGSOL !
+PARAMETER L(LIQUID,CU,SN;1) 0.01 2.339*T - 18936.316; 6000.0 N REF:CuSn-96Shi-SGSOL !
+PARAMETER L(LIQUID,CU,SN;2) 0.01 -7.057*T*LN(T) + 52.942*T - 14122.6; 6000.0 N REF:CuSn-96Shi-SGSOL !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                   CU-ZR                                    $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER L(LIQUID,CU,ZR;0) 0.01 3.26855*T - 63786.02; 6000.0 N REF:CuZr-06Wan !
+PARAMETER L(LIQUID,CU,ZR;1) 0.01 6.20028*T - 9859.53; 6000.0 N REF:CuZr-06Wan !
+PARAMETER L(LIQUID,CU,ZR;2) 0.01 4.88735*T + 12511; 6000.0 N REF:CuZr-06Wan !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                   FE-NI                                    $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER L(LIQUID,FE,NI;0) 0.01 1.5478*T - 16098.3; 6000.0 N REF:FeNi-19Ohn !
+PARAMETER L(LIQUID,FE,NI;1) 0.01 7802.92; 6000.0 N REF:FeNi-19Ohn !
+PARAMETER L(LIQUID,FE,NI;2) 0.01 -1057.57; 6000.0 N REF:FeNi-19Ohn !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                   FE-SI                                    $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER G(LIQUID,FE,SI;0) 298.15 41.9773*T - 164434.6; 6000.0 N REF:COST507 !
+PARAMETER G(LIQUID,FE,SI;1) 298.15 -21.523*T; 6000.0 N REF:COST507 !
+PARAMETER G(LIQUID,FE,SI;2) 298.15 22.07*T - 18821.542; 6000.0 N REF:COST507 !
+PARAMETER G(LIQUID,FE,SI;3) 298.15 9695.8; 6000.0 N REF:COST507 !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                   FE-SN                                    $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER L(LIQUID,FE,SN;0) 0.01 52.181*T*LN(T) - 441.227*T + 108744.39; 6000.0 N REF:FeSn-10Hua !
+PARAMETER L(LIQUID,FE,SN;1) 0.01 2.027*T - 8992.657; 6000.0 N REF:FeSn-10Hua !
+PARAMETER L(LIQUID,FE,SN;2) 0.01 0.984*T - 9855.251; 6000.0 N REF:FeSn-10Hua !
+PARAMETER L(LIQUID,FE,SN;3) 0.01 2552.588; 6000.0 N REF:FeSn-10Hua !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                   NB-NI                                    $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER L(LIQUID,NB,NI;0) 0.01 22*T - 96160; 6000.0 N REF:NbNi-04Jou !
+PARAMETER L(LIQUID,NB,NI;1) 0.01 104000 - 45*T; 6000.0 N REF:NbNi-04Jou !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                   NB-TI                                    $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER L(LIQUID,NB,TI;0) 298.15 8500; 6000.0 N REF:COST507 !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                   NB-ZR                                    $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER L(LIQUID,NB,ZR;0) 273.0 10311; 6000.0 N REF:mc_ni_v2036 !
+PARAMETER L(LIQUID,NB,ZR;1) 273.0 6709; 6000.0 N REF:mc_ni_v2036 !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                   NI-SI                                    $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER L(LIQUID,NI,SI;0) 0.01 17.453*T - 202681.5; 6000.0 N REF:NiSi-19Tan !
+PARAMETER L(LIQUID,NI,SI;1) 0.01 11.787*T - 94926.7; 6000.0 N REF:NiSi-19Tan !
+PARAMETER L(LIQUID,NI,SI;2) 0.01 31881 - 8.489*T; 6000.0 N REF:NiSi-19Tan !
+PARAMETER L(LIQUID,NI,SI;3) 0.01 19895; 6000.0 N REF:NiSi-19Tan !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                   NI-SN                                    $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER L(LIQUID,NI,SN;0) 0.01 -44.6662*T*LN(T) + 386.8963*T - 140308.4825; 6000.0 N REF:NiSn-03Mie !
+PARAMETER L(LIQUID,NI,SN;1) 0.01 -18.8184*T*LN(T) + 155.5473*T - 60955.5766; 6000.0 N REF:NiSn-03Mie !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                    NI-W                                    $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER L(LIQUID,NI,W;0) 273.0 16290 - 10.25*T; 6000.0 N REF:mc_ni_v2036 !
+PARAMETER L(LIQUID,NI,W;1) 273.0 -22450; 6000.0 N REF:mc_ni_v2036 !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                   NI-ZR                                    $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER L(LIQUID,NI,ZR;0) 273.0 -0.01384*T**2 + 74.1438*T - 232280.21;
+   6000.0 N REF:mc_ni_v2036 !
+PARAMETER L(LIQUID,NI,ZR;1) 273.0 -0.003548*T**2 + 47.3991*T - 88738.49;
+   6000.0 N REF:mc_ni_v2036 !
+PARAMETER L(LIQUID,NI,ZR;2) 273.0 23758 - 14.9104*T; 6000.0 N REF:mc_ni_v2036 !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                   PT-ZR                                    $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER L(LIQUID,PT,ZR;0) 0.01 82.4086*T - 381696.4; 6000.0 N REF:PtZr-10Gao !
+PARAMETER L(LIQUID,PT,ZR;1) 0.01 37.841*T - 201685.7; 6000.0 N REF:PtZr-10Gao !
+PARAMETER L(LIQUID,PT,ZR;2) 0.01 19.1476*T - 107963.4; 6000.0 N REF:PtZr-10Gao !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                   SN-ZR                                    $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER L(LIQUID,SN,ZR;0) 0.01 -19.31*T - 104316; 6000.0 N REF:SnZr-19Laf !
+PARAMETER L(LIQUID,SN,ZR;1) 0.01 12554; 6000.0 N REF:SnZr-19Laf !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                   TA-TI                                    $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER L(LIQUID,TA,TI;0) 298.15 1000; 6000.0 N REF:COST507 !
+PARAMETER L(LIQUID,TA,TI;1) 298.15 -7000; 6000.0 N REF:COST507 !
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$                                    TI-V                                    $
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+PARAMETER L(LIQUID,TI,V;0) 0.01 7600; 6000.0 N REF:TiV-90Sau !
+PARAMETER L(LIQUID,TI,V;1) 0.01 2200; 6000.0 N REF:TiV-90Sau !
+
+
+$**************************************************************************
+$
+$ List of references
+$
+$**************************************************************************
+$
+$ REF:SGTE-unary           unary   A.T. Dinsdale, SGTE data for pure elements,
+$                                  Calphad 15 (1991) 317-425,
+$                                  doi:10.1016/0364-5916(91)90030-N.
+$ REF:AgAl-95Lim-LB        Ag-Al   S.S. Lim, P.L. Rossiter, J.E. Tibballs,
+$                                  Assessment of the Al-Ag binary phase
+$                                  diagram, Calphad 19 (1995) 131-141,
+$                                  doi:10.1016/0364-5916(95)00014-6. Dataset
+$                                  AgAl-95Lim-LB from the SGTE collection of
+$                                  binary datasets: B. Hallstedt, The SGTE
+$                                  collection of binary datasets, Calphad 89
+$                                  (2025) 102833,
+$                                  doi:10.1016/j.calphad.2025.102833.
+$ REF:AgCu-04Wit-LB        Ag-Cu   V.T. Witusiewicz, U. Hecht, S.G. Fries, S.
+$                                  Rex, The Ag-Al-Cu system, Journal of Alloys
+$                                  and Compounds 385 (2004) 133-143,
+$                                  doi:10.1016/j.jallcom.2004.04.126. Dataset
+$                                  AgCu-04Wit-LB from the SGTE collection of
+$                                  binary datasets: B. Hallstedt, The SGTE
+$                                  collection of binary datasets, Calphad 89
+$                                  (2025) 102833,
+$                                  doi:10.1016/j.calphad.2025.102833.
+$ REF:AlAu-87Mur-LB        Al-Au   J. L. Murray, H. Okamoto, T. B. Massalski,
+$                                  The AlAu (Aluminum-gold) system, Bulletin
+$                                  of Alloy Phase Diagrams 8 (1987) 20-30,
+$                                  doi:10.1007/bf02868887. Dataset
+$                                  AlAu-87Mur-LB from the SGTE collection of
+$                                  binary datasets: B. Hallstedt, The SGTE
+$                                  collection of binary datasets, Calphad 89
+$                                  (2025) 102833,
+$                                  doi:10.1016/j.calphad.2025.102833.
+$ REF:AlCu-04Wit           Al-Cu   V.T. Witusiewicz, U. Hecht, S.G. Fries, S.
+$                                  Rex, The Ag-Al-Cu system, Journal of Alloys
+$                                  and Compounds 385 (2004) 133-143,
+$                                  doi:10.1016/j.jallcom.2004.04.126. Dataset
+$                                  AlCu-04Wit from the SGTE collection of
+$                                  binary datasets: B. Hallstedt, The SGTE
+$                                  collection of binary datasets, Calphad 89
+$                                  (2025) 102833,
+$                                  doi:10.1016/j.calphad.2025.102833.
+$ REF:AlFe-18Zie           Al-Fe   Tilo Zienert, Olga Fabrichnaya,
+$                                  Experimental investigation and
+$                                  thermodynamic assessment of the Al-Fe
+$                                  system, Journal of Alloys and Compounds 743
+$                                  (2018) 795-811,
+$                                  doi:10.1016/j.jallcom.2018.01.316. Dataset
+$                                  AlFe-18Zie from the SGTE collection of
+$                                  binary datasets: B. Hallstedt, The SGTE
+$                                  collection of binary datasets, Calphad 89
+$                                  (2025) 102833,
+$                                  doi:10.1016/j.calphad.2025.102833.
+$ REF:AlNb-09Wit           Al-Nb   V.T. Witusiewicz, A.A. Bondar, U. Hecht,
+$                                  T.Ya. Velikanova, The Al-B-Nb-Ti system,
+$                                  Journal of Alloys and Compounds 472 (2009)
+$                                  133-161, doi:10.1016/j.jallcom.2008.05.008.
+$                                  Dataset AlNb-09Wit from the SGTE collection
+$                                  of binary datasets: B. Hallstedt, The SGTE
+$                                  collection of binary datasets, Calphad 89
+$                                  (2025) 102833,
+$                                  doi:10.1016/j.calphad.2025.102833.
+$ REF:AlNi-04Oht           Al-Ni   Hiroshi Ohtani, Ying Chen, Mitsuhiro
+$                                  Hasebe, Phase Separation of the B2
+$                                  Structure Accompanied by an Ordering in
+$                                  Co-Al and Ni-Al Binary Systems, Materials
+$                                  Transactions 45 (2004) 1489-1498,
+$                                  doi:10.2320/matertrans.45.1489. Dataset
+$                                  AlNi-04Oht from the SGTE collection of
+$                                  binary datasets: B. Hallstedt, The SGTE
+$                                  collection of binary datasets, Calphad 89
+$                                  (2025) 102833,
+$                                  doi:10.1016/j.calphad.2025.102833.
+$ REF:COST507              several I. Ansara, A. T. Dinsdale, M. H. Rand
+$                                  (eds.), COST 507: Thermochemical Database
+$                                  for Light Metal Alloys, Vol. 2, Office for
+$                                  Official Publications of the European
+$                                  Communities, Luxembourg, 1998. Used for the
+$                                  pairs Al-Si, Fe-Si, Nb-Ti, Ta-Ti.
+$ REF:AlTa-90Kat           Al-Ta   U.R. Kattner, Al-Ta, unpublished work,
+$                                  1990. Dataset AlTa-90Kat from the SGTE
+$                                  collection of binary datasets: B.
+$                                  Hallstedt, The SGTE collection of binary
+$                                  datasets, Calphad 89 (2025) 102833,
+$                                  doi:10.1016/j.calphad.2025.102833.
+$ REF:AlTi-24Lia           Al-Ti   Zhi Liang, Ursula Kattner, Kamal
+$                                  Choudharry, Francesca Tavazza, Carelyn
+$                                  Campbell, Thermodynamic Assessments of
+$                                  Ti-Al, Ti-Fe, and Ti-Al-Fe Systems with
+$                                  Four-Sublattice Description of Ordered
+$                                  Body-Centered Cubic Phase and Density
+$                                  Functional Theory Data, Journal of Phase
+$                                  Equilibria and Diffusion 45 (2024) 732-756,
+$                                  doi:10.1007/s11669-024-01124-9. Dataset
+$                                  AlTi-24Lia from the SGTE collection of
+$                                  binary datasets: B. Hallstedt, The SGTE
+$                                  collection of binary datasets, Calphad 89
+$                                  (2025) 102833,
+$                                  doi:10.1016/j.calphad.2025.102833.
+$ REF:AlV-17Kro            Al-V    A. Kroupa, M. Mazalova, K.W. Richter, The
+$                                  reassessment of the Al-V system and new
+$                                  assessment of the Al-Si-V system, Calphad
+$                                  59 (2017) 47-60,
+$                                  doi:10.1016/j.calphad.2017.08.001. Dataset
+$                                  AlV-17Kro from the SGTE collection of
+$                                  binary datasets: B. Hallstedt, The SGTE
+$                                  collection of binary datasets, Calphad 89
+$                                  (2025) 102833,
+$                                  doi:10.1016/j.calphad.2025.102833.
+$ REF:AlZr-01Wan           Al-Zr   Tao Wang, Zhanpeng Jin, Ji-Cheng Zhao,
+$                                  Thermodynamic Assessment of the Al-Zr
+$                                  Binary System, Journal of Phase Equilibria
+$                                  22 (2001) 544-551,
+$                                  doi:10.1361/105497101770332695. Dataset
+$                                  AlZr-01Wan from the SGTE collection of
+$                                  binary datasets: B. Hallstedt, The SGTE
+$                                  collection of binary datasets, Calphad 89
+$                                  (2025) 102833,
+$                                  doi:10.1016/j.calphad.2025.102833.
+$ REF:AuCu-98Sun-LB        Au-Cu   Bo Sundman, Suzana G. Fries, W.Alan Oates,
+$                                  A thermodynamic assessment of the Au-Cu
+$                                  system, Calphad 22 (1998) 335-354,
+$                                  doi:10.1016/s0364-5916(98)00034-0. Dataset
+$                                  AuCu-98Sun-LB from the SGTE collection of
+$                                  binary datasets: B. Hallstedt, The SGTE
+$                                  collection of binary datasets, Calphad 89
+$                                  (2025) 102833,
+$                                  doi:10.1016/j.calphad.2025.102833.
+$ REF:CoCu-80Has           Co-Cu   Mitsuhiro Hasebe, Taiji Nishizawa,
+$                                  Calculation of phase diagrams of the
+$                                  iron-copper and cobalt-copper systems,
+$                                  Calphad 4 (1980) 83-100,
+$                                  doi:10.1016/0364-5916(80)90026-7. Dataset
+$                                  CoCu-80Has from the SGTE collection of
+$                                  binary datasets: B. Hallstedt, The SGTE
+$                                  collection of binary datasets, Calphad 89
+$                                  (2025) 102833,
+$                                  doi:10.1016/j.calphad.2025.102833.
+$ REF:CoFe-17Wan           Co-Fe   Jingjing Wang, Xiao-Gang Lu, Naqiong Zhu,
+$                                  Weisen Zheng, Thermodynamic and diffusion
+$                                  kinetic studies of the Fe-Co system,
+$                                  Calphad 58 (2017) 82-100,
+$                                  doi:10.1016/j.calphad.2017.06.001. Dataset
+$                                  CoFe-17Wan from the SGTE collection of
+$                                  binary datasets: B. Hallstedt, The SGTE
+$                                  collection of binary datasets, Calphad 89
+$                                  (2025) 102833,
+$                                  doi:10.1016/j.calphad.2025.102833.
+$ REF:CoMo-99Dav-alt       Co-Mo   A. Davydov, U. R. Kattner, Thermodynamic
+$                                  assessment of the Co-Mo system, Journal of
+$                                  Phase Equilibria 20 (1999) 5-16,
+$                                  doi:10.1361/105497199770335893. Dataset
+$                                  CoMo-99Dav-alt from the SGTE collection of
+$                                  binary datasets: B. Hallstedt, The SGTE
+$                                  collection of binary datasets, Calphad 89
+$                                  (2025) 102833,
+$                                  doi:10.1016/j.calphad.2025.102833.
+$ REF:mc_ni_v2036          several E. Povoden-Karadeniz, Open thermodynamic
+$                                  databases for MatCalc: mc_al v2.036, mc_fe
+$                                  v2.062, mc_ni v2.036, TU Wien; Open
+$                                  Database License (ODbL) 1.0,
+$                                  https://www.matcalc.at/index.php/databases/open-databases.
+$                                  Used for the pairs Co-Ni, Cu-Nb, Nb-Zr,
+$                                  Ni-W, Ni-Zr.
+$ REF:CoSi-06Zha           Co-Si   Lijun Zhang, Yong Du, Honghui Xu, Zhu Pan,
+$                                  Experimental investigation and
+$                                  thermodynamic description of the Co-Si
+$                                  system, Calphad 30 (2006) 470-481,
+$                                  doi:10.1016/j.calphad.2006.06.001. Dataset
+$                                  CoSi-06Zha from the SGTE collection of
+$                                  binary datasets: B. Hallstedt, The SGTE
+$                                  collection of binary datasets, Calphad 89
+$                                  (2025) 102833,
+$                                  doi:10.1016/j.calphad.2025.102833.
+$ REF:CuFe-87Jan           Cu-Fe   A. Jansson, Report TRITA-MAC 340, Royal
+$                                  Institute of Technology (KTH), Stockholm,
+$                                  1987. Dataset CuFe-87Jan from the SGTE
+$                                  collection of binary datasets: B.
+$                                  Hallstedt, The SGTE collection of binary
+$                                  datasets, Calphad 89 (2025) 102833,
+$                                  doi:10.1016/j.calphad.2025.102833.
+$ REF:CuNi-89Sri           Cu-Ni   S. Srikanth, K. T. Jacob, Thermodynamic
+$                                  properties of Cu-Ni alloys: measurements
+$                                  and assessment, Materials Science and
+$                                  Technology 5 (1989) 427-434,
+$                                  doi:10.1179/mst.1989.5.5.427. Dataset
+$                                  CuNi-89Sri from the SGTE collection of
+$                                  binary datasets: B. Hallstedt, The SGTE
+$                                  collection of binary datasets, Calphad 89
+$                                  (2025) 102833,
+$                                  doi:10.1016/j.calphad.2025.102833.
+$ REF:CuSn-96Shi-SGSOL     Cu-Sn   J.-H. Shim, Ch.-S. Oh, B.-J Lee, D. N. Lee,
+$                                  Thermodynamic Assessment of the Cu-Sn
+$                                  System, International Journal of Materials
+$                                  Research 87 (1996) 205-212,
+$                                  doi:10.1515/ijmr-1996-870310. Dataset
+$                                  CuSn-96Shi-SGSOL from the SGTE collection
+$                                  of binary datasets: B. Hallstedt, The SGTE
+$                                  collection of binary datasets, Calphad 89
+$                                  (2025) 102833,
+$                                  doi:10.1016/j.calphad.2025.102833.
+$ REF:CuZr-06Wan           Cu-Zr   Na Wang, Changrong Li, Zhenmin Du, Fuming
+$                                  Wang, Weijing Zhang, The thermodynamic
+$                                  re-assessment of the Cu-Zr system, Calphad
+$                                  30 (2006) 461-469,
+$                                  doi:10.1016/j.calphad.2006.06.002. Dataset
+$                                  CuZr-06Wan from the SGTE collection of
+$                                  binary datasets: B. Hallstedt, The SGTE
+$                                  collection of binary datasets, Calphad 89
+$                                  (2025) 102833,
+$                                  doi:10.1016/j.calphad.2025.102833.
+$ REF:FeNi-19Ohn           Fe-Ni   Ikuo Ohnuma, Shota Shimenouchi, Toshihiro
+$                                  Omori, Kiyohito Ishida, Ryosuke Kainuma,
+$                                  Experimental determination and
+$                                  thermodynamic evaluation of low-temperature
+$                                  phase equilibria in the Fe-Ni binary
+$                                  system, Calphad 67 (2019) 101677,
+$                                  doi:10.1016/j.calphad.2019.101677. Dataset
+$                                  FeNi-19Ohn from the SGTE collection of
+$                                  binary datasets: B. Hallstedt, The SGTE
+$                                  collection of binary datasets, Calphad 89
+$                                  (2025) 102833,
+$                                  doi:10.1016/j.calphad.2025.102833.
+$ REF:FeSn-10Hua           Fe-Sn   Yu-Chih Huang, Wojciech Gierlotka, Sinn-Wen
+$                                  Chen, Sn-Bi-Fe thermodynamic modeling and
+$                                  Sn-Bi/Fe interfacial reactions,
+$                                  Intermetallics 18 (2010) 984-991,
+$                                  doi:10.1016/j.intermet.2010.01.026. Dataset
+$                                  FeSn-10Hua from the SGTE collection of
+$                                  binary datasets: B. Hallstedt, The SGTE
+$                                  collection of binary datasets, Calphad 89
+$                                  (2025) 102833,
+$                                  doi:10.1016/j.calphad.2025.102833.
+$ REF:NbNi-04Jou           Nb-Ni   J.-M. Joubert, B. Sundman, N. Dupin,
+$                                  Assessment of the niobium-nickel system,
+$                                  Calphad 28 (2004) 299-306,
+$                                  doi:10.1016/j.calphad.2004.09.004. Dataset
+$                                  NbNi-04Jou from the SGTE collection of
+$                                  binary datasets: B. Hallstedt, The SGTE
+$                                  collection of binary datasets, Calphad 89
+$                                  (2025) 102833,
+$                                  doi:10.1016/j.calphad.2025.102833.
+$ REF:NiSi-19Tan           Ni-Si   Ying Tang, Jiong Wang, Lijun Zhang,
+$                                  Critical review of phase equilibria in the
+$                                  Ni-Si-Zn ternary system and its
+$                                  thermodynamic description supported by
+$                                  first-principles calculations, Calphad 66
+$                                  (2019) 101622,
+$                                  doi:10.1016/j.calphad.2019.04.007. Dataset
+$                                  NiSi-19Tan from the SGTE collection of
+$                                  binary datasets: B. Hallstedt, The SGTE
+$                                  collection of binary datasets, Calphad 89
+$                                  (2025) 102833,
+$                                  doi:10.1016/j.calphad.2025.102833.
+$ REF:NiSn-03Mie           Ni-Sn   Jyrki Miettinen, Thermodynamic description
+$                                  of the Cu-Ni-Sn system at the Cu-Ni side,
+$                                  Calphad 27 (2003) 309-318,
+$                                  doi:10.1016/j.calphad.2003.10.001. Dataset
+$                                  NiSn-03Mie from the SGTE collection of
+$                                  binary datasets: B. Hallstedt, The SGTE
+$                                  collection of binary datasets, Calphad 89
+$                                  (2025) 102833,
+$                                  doi:10.1016/j.calphad.2025.102833.
+$ REF:PtZr-10Gao           Pt-Zr   Yongliang Gao, Cuiping Guo, Changrong Li,
+$                                  Zhenmin Du, Thermodynamic modeling of the
+$                                  Pt-Zr system, International Journal of
+$                                  Materials Research 101 (2010) 819-826,
+$                                  doi:10.3139/146.110351. Dataset PtZr-10Gao
+$                                  from the SGTE collection of binary
+$                                  datasets: B. Hallstedt, The SGTE collection
+$                                  of binary datasets, Calphad 89 (2025)
+$                                  102833, doi:10.1016/j.calphad.2025.102833.
+$ REF:SnZr-19Laf           Sn-Zr   Paul Lafaye, Caroline Toffolon-Masclet,
+$                                  Jean-Claude Crivello, Jean-Marc Joubert,
+$                                  Experimental investigations and
+$                                  thermodynamic modelling of the Cr-Nb-Sn-Zr
+$                                  system, Calphad 64 (2019) 43-54,
+$                                  doi:10.1016/j.calphad.2018.11.002. Dataset
+$                                  SnZr-19Laf from the SGTE collection of
+$                                  binary datasets: B. Hallstedt, The SGTE
+$                                  collection of binary datasets, Calphad 89
+$                                  (2025) 102833,
+$                                  doi:10.1016/j.calphad.2025.102833.
+$ REF:TiV-90Sau            Ti-V    N. Saunders, Report to NPL, contract No.
+$                                  022805/10B, National Physical Laboratory,
+$                                  1990. Dataset TiV-90Sau from the SGTE
+$                                  collection of binary datasets: B.
+$                                  Hallstedt, The SGTE collection of binary
+$                                  datasets, Calphad 89 (2025) 102833,
+$                                  doi:10.1016/j.calphad.2025.102833.
+$

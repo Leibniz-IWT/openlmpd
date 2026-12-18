@@ -1,0 +1,17 @@
+# Conda environment for the OpenLMPD benchmark.
+#   conda env create -f environment.yml
+#   conda activate openlmpd
+# pycalphad must stay at 0.9.2: newer versions changed the symbolic model
+# interface used in openlmpd/analytical_mu.py.
+name: openlmpd
+channels:
+  - conda-forge
+dependencies:
+  - python=3.9
+  - pycalphad=0.9.2
+  - numpy<2
+  - sympy
+  - scipy
+  - pandas
+  - matplotlib
+  - jsonschema

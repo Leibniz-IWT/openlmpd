@@ -1,0 +1,9 @@
+system,points,bestof_desc,bestof_rmse,bestof_mape,B_desc,B_rmse,B_mape,B_n_combinations,COST507,mc_al_v2036-utf,mc_fe_pycalphad,mc_ni_v2036,used
+Ag-Al-Cu,21,Ag-Al=AgAl-95Lim-LB + Ag-Cu=AgCu-04Wit-LB + Al-Cu=AlCu-04Wit,0.0494,4.21,Ag-Al=AgAl-95Lim-LB + Ag-Cu=AgCu-00Moo + Al-Cu=mc_al_v2036-utf,0.0483,4.10,150,elements missing,elements missing,elements missing,elements missing,best-of
+Al-Fe-Si,3,Al-Fe=AlFe-18Zie + Al-Si=COST507 + Fe-Si=COST507,0.0992,12.43,Al-Fe=AlFe-18Zie + Al-Si=AlSi-12Tan + Fe-Si=FeSi-17Cui,0.0982,12.31,180,pycalphad error: AttributeError,0.0998 (12.51 %) T,0.1017 (12.75 %) T,0.1017 (12.75 %) T,best-of
+Al-Nb-Ti,9,Al-Nb=AlNb-09Wit + Al-Ti=AlTi-24Lia + Nb-Ti=COST507,0.0669,5.64,Al-Nb=AlNb-09Wit + Al-Ti=COST507 + Nb-Ti=COST507,0.0591,4.86,90,0.0877 (6.99 %),elements missing,0.1542 (13.51 %),0.0812 (6.35 %) T,best-of
+Al-Ta-Ti,3,Al-Ta=AlTa-90Kat + Al-Ti=AlTi-24Lia + Ta-Ti=COST507,0.1226,10.47,Al-Ta=AlTa-90Kat + Al-Ti=COST507 + Ta-Ti=COST507,0.1155,9.87,20,0.1280 (10.93 %),elements missing,0.2372 (20.25 %),elements missing,best-of
+Al-Ti-V,9,Al-Ti=AlTi-24Lia + Al-V=AlV-17Kro + Ti-V=TiV-90Sau,0.1366,9.86,Al-Ti=COST507 + Al-V=COST507 + Ti-V=TiV-02Gho-LB,0.1295,8.88,80,0.1295 (8.89 %) T,elements missing,0.1584 (11.08 %),0.1389 (10.01 %),best-of
+Co-Cu-Fe,18,Co-Cu=CoCu-80Has + Co-Fe=CoFe-17Wan + Cu-Fe=CuFe-87Jan,0.0553,4.10,Co-Cu=CoCu-06Pal + Co-Fe=mc_ni_v2036 + Cu-Fe=CuFe-95Che,0.0438,3.23,72,elements missing,elements missing,0.0730 (5.41 %) T,0.0596 (4.46 %),best-of
+Cu-Fe-Mo,9,"pairs missing: Cu-Mo, Fe-Mo",,,Cu-Fe=CuFe-93Swa + Cu-Mo=CuMo-00Wan + Fe-Mo=FeMo-82Fer,0.2131,12.22,18,0.1812 (11.05 %),elements missing,0.1728 (10.51 %),0.1732 (10.52 %),mc_fe_pycalphad
+Cu-Fe-Ni,33,Cu-Fe=CuFe-87Jan + Cu-Ni=CuNi-89Sri + Fe-Ni=FeNi-19Ohn,0.0523,3.05,Cu-Fe=CuFe-95Che + Cu-Ni=CuNi-07Tur + Fe-Ni=FeNi-23Zha,0.0500,2.93,120,0.0567 (3.58 %),0.0604 (3.77 %),0.0687 (4.70 %) T,0.0675 (4.61 %) T,best-of

@@ -1,0 +1,5785 @@
+{
+ "Ag-Al": [
+  {
+   "representative": "AgAl-04Wit",
+   "members": [
+    "AgAl-04Wit"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AgAl-20Ter",
+   "members": [
+    "AgAl-20Ter"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AgAl-80Spe",
+   "members": [
+    "AgAl-80Spe"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AgAl-87Spe",
+   "members": [
+    "AgAl-87Spe"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AgAl-95Lim-LB",
+   "members": [
+    "AgAl-95Lim-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Ag-Cu": [
+  {
+   "representative": "AgCu-00Moo",
+   "members": [
+    "AgCu-00Moo"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AgCu-04Wit-LB",
+   "members": [
+    "AgCu-04Wit-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AgCu-06He",
+   "members": [
+    "AgCu-06He"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AgCu-86Hay",
+   "members": [
+    "AgCu-86Hay"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AgCu-88Joe",
+   "members": [
+    "AgCu-88Joe"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AgCu-98Luk",
+   "members": [
+    "AgCu-98Luk"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Al-Au": [
+  {
+   "representative": "AlAu-04Li",
+   "members": [
+    "AlAu-04Li"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlAu-04Liu",
+   "members": [
+    "AlAu-04Liu"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlAu-87Mur-LB",
+   "members": [
+    "AlAu-87Mur-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Al-B": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "AlB-98Luk"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "AlB-01Luk-LB",
+    "AlB-04Mir",
+    "AlB-15Wan"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "mc_fe_pycalphad"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "AlB-99Cam",
+   "members": [
+    "AlB-99Cam"
+   ],
+   "ideal": false
+  }
+ ],
+ "Al-C": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "mc_fe_pycalphad",
+    "AlC-95Gro-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "AlC-91Har"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlC-04Oht",
+   "members": [
+    "AlC-04Oht"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlC-19Def",
+   "members": [
+    "AlC-19Def"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlC-21He-3g",
+   "members": [
+    "AlC-21He-3g"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlC-94Qiu",
+   "members": [
+    "AlC-94Qiu"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Al-Co": [
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "mc_fe_pycalphad"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "AlCo-13Ste",
+   "members": [
+    "AlCo-13Ste",
+    "AlCo-18Wan"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlCo-15Liu",
+   "members": [
+    "AlCo-15Liu",
+    "AlCo-16Liu-old",
+    "AlCo-16Liu",
+    "AlCo-98Dup-LB",
+    "AlCo-98Dup-orig"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlCo-17Wan",
+   "members": [
+    "AlCo-17Wan",
+    "AlCo-19Ost",
+    "AlCo-20Noo"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlCo-18Wan2",
+   "members": [
+    "AlCo-18Wan2",
+    "AlCo-22Wan"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlCo-95Dup",
+   "members": [
+    "AlCo-95Dup"
+   ],
+   "ideal": false
+  }
+ ],
+ "Al-Cr": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "AlCr-98Sau-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_al_v2036-utf",
+   "members": [
+    "mc_al_v2036-utf",
+    "AlCr-08Lia"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlCr-07Tok",
+   "members": [
+    "AlCr-07Tok"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlCr-13Hu",
+   "members": [
+    "AlCr-13Hu",
+    "AlCr-17Cui-incomplete"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlCr-15Wit",
+   "members": [
+    "AlCr-15Wit"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlCr-17Wan-mod",
+   "members": [
+    "AlCr-17Wan-mod",
+    "AlCr-17Wan"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlCr-86Sau",
+   "members": [
+    "AlCr-86Sau"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlCr-87Sau",
+   "members": [
+    "AlCr-87Sau"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlCr-98Mur",
+   "members": [
+    "AlCr-98Mur"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Al-Cu": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "AlCu-02Mie",
+    "AlCu-98Sau-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_al_v2036-utf",
+   "members": [
+    "mc_al_v2036-utf"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlCu-04Wit",
+   "members": [
+    "AlCu-04Wit"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlCu-15Lia",
+   "members": [
+    "AlCu-15Lia"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlCu-21Kro",
+   "members": [
+    "AlCu-21Kro"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Al-Fe": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "mc_ni_v2036",
+    "mc_al_v2036-utf",
+    "mc_fe_pycalphad",
+    "AlFe-07Zha",
+    "AlFe-09Jac",
+    "AlFe-93Sei-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlFe-09Sun-no-option-F",
+   "members": [
+    "AlFe-09Sun-no-option-F",
+    "AlFe-09Sun",
+    "AlFe-21Mur"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlFe-15Mie",
+   "members": [
+    "AlFe-15Mie"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlFe-17Zhe",
+   "members": [
+    "AlFe-17Zhe"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlFe-18Zie",
+   "members": [
+    "AlFe-18Zie",
+    "AlFe-23Ila"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlFe-19Ran",
+   "members": [
+    "AlFe-19Ran"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Al-Mn": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "mc_fe_pycalphad",
+    "AlMn-19Mie",
+    "AlMn-92Jan",
+    "AlMn-98Jan",
+    "AlMn-99Liu-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_al_v2036-utf",
+    "AlMn-07Du",
+    "AlMn-12Dju",
+    "AlMn-17Cui",
+    "AlMn-18Zhe-mod",
+    "AlMn-18Zhe"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Al-Mo": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "AlMo-98Sau-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlMo-09Du",
+   "members": [
+    "AlMo-09Du"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlMo-10Cup",
+   "members": [
+    "AlMo-10Cup"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlMo-16Pen",
+   "members": [
+    "AlMo-16Pen"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlMo-97Cos",
+   "members": [
+    "AlMo-97Cos"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlMo-97Sau",
+   "members": [
+    "AlMo-97Sau"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Al-Nb": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "mc_fe_pycalphad",
+    "AlNb-98Sau"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlNb-08Zhu",
+   "members": [
+    "AlNb-08Zhu"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlNb-09Wit",
+   "members": [
+    "AlNb-09Wit"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlNb-15He",
+   "members": [
+    "AlNb-15He"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlNb-97Ser-LB",
+   "members": [
+    "AlNb-97Ser-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Al-Ni": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "AlNi-01Dup-4sl-old",
+    "AlNi-01Dup-4sl",
+    "AlNi-01Dup-LB",
+    "AlNi-01Dup-orig",
+    "AlNi-03Sun",
+    "AlNi-05Mie",
+    "AlNi-97Ans"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_al_v2036-utf",
+   "members": [
+    "mc_al_v2036-utf"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlNi-04Oht",
+   "members": [
+    "AlNi-04Oht"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlNi-11Che",
+   "members": [
+    "AlNi-11Che"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlNi-14Zhu",
+   "members": [
+    "AlNi-14Zhu"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlNi-22Yan",
+   "members": [
+    "AlNi-22Yan"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlNi-88Ans",
+   "members": [
+    "AlNi-88Ans"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlNi-98Hua",
+   "members": [
+    "AlNi-98Hua"
+   ],
+   "ideal": false
+  }
+ ],
+ "Al-Re": [
+  {
+   "representative": "AlRe-18Guo",
+   "members": [
+    "AlRe-18Guo"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlRe-20Tam",
+   "members": [
+    "AlRe-20Tam"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlRe-98Hua",
+   "members": [
+    "AlRe-98Hua"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Al-Si": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "mc_al_v2036-utf",
+    "AlSi-14Lia",
+    "AlSi-97Feu-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlSi-12Tan",
+   "members": [
+    "AlSi-12Tan"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlSi-86Mey",
+   "members": [
+    "AlSi-86Mey"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlSi-96Jac",
+   "members": [
+    "AlSi-96Jac"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Al-Ta": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "AlTa-98Sau"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "mc_fe_pycalphad"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "AlTa-10Wit",
+   "members": [
+    "AlTa-10Wit"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlTa-90Kat",
+   "members": [
+    "AlTa-90Kat"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlTa-96Du-LB",
+   "members": [
+    "AlTa-96Du-LB"
+   ],
+   "ideal": false
+  }
+ ],
+ "Al-Ti": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "AlTi-98Sau-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_al_v2036-utf",
+    "AlTi-08Wit"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_fe_pycalphad",
+   "members": [
+    "mc_fe_pycalphad"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlTi-00Ohn",
+   "members": [
+    "AlTi-00Ohn"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlTi-24Lia",
+   "members": [
+    "AlTi-24Lia"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Al-V": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "AlV-98Sau-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlV-04Gon",
+   "members": [
+    "AlV-04Gon"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlV-15Lin-mod",
+   "members": [
+    "AlV-15Lin-mod",
+    "AlV-15Lin"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlV-17Kro",
+   "members": [
+    "AlV-17Kro",
+    "AlV-18Ber",
+    "AlV-23Wan",
+    "AlV-24Li"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Al-W": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "mc_ni_v2036",
+    "AlW-98Sau-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "mc_fe_pycalphad"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "AlW-17Wan",
+   "members": [
+    "AlW-17Wan"
+   ],
+   "ideal": false
+  }
+ ],
+ "Al-Zr": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "AlZr-98Sau-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "mc_ni_v2036"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_al_v2036-utf",
+   "members": [
+    "mc_al_v2036-utf",
+    "AlZr-10Hir"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlZr-01Wan",
+   "members": [
+    "AlZr-01Wan"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlZr-15Fis",
+   "members": [
+    "AlZr-15Fis",
+    "AlZr-18Khv"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlZr-18Tam",
+   "members": [
+    "AlZr-18Tam"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlZr-20Lon",
+   "members": [
+    "AlZr-20Lon"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "AlZr-86Sau",
+   "members": [
+    "AlZr-86Sau"
+   ],
+   "ideal": false
+  }
+ ],
+ "Au-Cu": [
+  {
+   "representative": "AuCu-98Sun-LB",
+   "members": [
+    "AuCu-98Sun-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "B-C": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "BC-94Kas",
+    "BC-98Kas-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_fe_pycalphad",
+   "members": [
+    "mc_fe_pycalphad"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "BC-12Sae",
+   "members": [
+    "BC-12Sae"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "BC-14Rog",
+   "members": [
+    "BC-14Rog"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "BC-24Eno",
+   "members": [
+    "BC-24Eno"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "B-Co": [
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "CoB-02Du-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "mc_fe_pycalphad"
+   ],
+   "ideal": true
+  }
+ ],
+ "B-Cr": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "CrB-02Cam"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrB-08Yam",
+   "members": [
+    "CrB-08Yam"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrB-91Pan-LB",
+   "members": [
+    "CrB-91Pan-LB"
+   ],
+   "ideal": false
+  }
+ ],
+ "B-Fe": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "FeB-91Pan"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeB-01Pal",
+   "members": [
+    "FeB-01Pal"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeB-02Rom",
+   "members": [
+    "FeB-02Rom"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeB-08Yos",
+   "members": [
+    "FeB-08Yos",
+    "FeB-20Tak"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeB-19Wit",
+   "members": [
+    "FeB-19Wit"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeB-94Hal-LB",
+   "members": [
+    "FeB-94Hal-LB"
+   ],
+   "ideal": false
+  }
+ ],
+ "B-Mn": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507",
+    "mc_ni_v2036"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_fe_pycalphad",
+   "members": [
+    "mc_fe_pycalphad",
+    "MnB-10Sun"
+   ],
+   "ideal": false
+  }
+ ],
+ "B-Mo": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "MoB-05Yan"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MoB-09Yam",
+   "members": [
+    "MoB-09Yam"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MoB-16Wit",
+   "members": [
+    "MoB-16Wit"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MoB-20Tak",
+   "members": [
+    "MoB-20Tak"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MoB-91Pan-LB",
+   "members": [
+    "MoB-91Pan-LB"
+   ],
+   "ideal": false
+  }
+ ],
+ "B-Nb": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "NbB-08Wit",
+    "NbB-23Pan"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NbB-07Pec",
+   "members": [
+    "NbB-07Pec"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NbB-08Yos",
+   "members": [
+    "NbB-08Yos"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NbB-09Nak",
+   "members": [
+    "NbB-09Nak"
+   ],
+   "ideal": false
+  }
+ ],
+ "B-Ni": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "NiB-09Sun"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NiB-01Tok",
+   "members": [
+    "NiB-01Tok",
+    "NiB-03Tok",
+    "NiB-99Cam"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NiB-10Kau",
+   "members": [
+    "NiB-10Kau",
+    "NiB-91Pan-LB"
+   ],
+   "ideal": false
+  }
+ ],
+ "B-Si": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "SiB-95Lim-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "SiB-03Tok"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "SiB-01Tok",
+   "members": [
+    "SiB-01Tok"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "SiB-09Che",
+   "members": [
+    "SiB-09Che"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "B-Ti": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "TiB-11Cac",
+    "TiB-94Bat-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "TiB-08Wit"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "TiB-04Ma",
+   "members": [
+    "TiB-04Ma"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "TiB-09Nak",
+   "members": [
+    "TiB-09Nak"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "TiB-16Wit",
+   "members": [
+    "TiB-16Wit"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "TiB-19Wit",
+   "members": [
+    "TiB-19Wit"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "B-W": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507",
+    "mc_fe_pycalphad"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "WB-95Dus-LB",
+   "members": [
+    "WB-95Dus-LB"
+   ],
+   "ideal": false
+  }
+ ],
+ "C-Co": [
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "CoC-87Fer-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "C-Cr": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "CrC-87And-LB",
+    "CrC-90Kaj",
+    "CrC-92Lee"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrC-04Ten",
+   "members": [
+    "CrC-04Ten"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrC-12Khv",
+   "members": [
+    "CrC-12Khv"
+   ],
+   "ideal": false
+  }
+ ],
+ "C-Cu": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CuC-04Din-LB",
+   "members": [
+    "CuC-04Din-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CuC-19Che",
+   "members": [
+    "CuC-19Che"
+   ],
+   "ideal": false
+  }
+ ],
+ "C-Fe": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "FeC-10Hal",
+    "FeC-16Goh",
+    "FeC-19Mie",
+    "FeC-20Sae",
+    "FeC-24Eno",
+    "FeC-85Gus-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeC-14Nar-3g",
+   "members": [
+    "FeC-14Nar-3g"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeC-19Che",
+   "members": [
+    "FeC-19Che"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeC-23Jac",
+   "members": [
+    "FeC-23Jac"
+   ],
+   "ideal": false
+  }
+ ],
+ "C-Mn": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "MnC-90Hua-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MnC-10Dju",
+   "members": [
+    "MnC-10Dju",
+    "MnC-18Tan",
+    "MnC-19Mie"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MnC-89Lee",
+   "members": [
+    "MnC-89Lee"
+   ],
+   "ideal": false
+  }
+ ],
+ "C-Mo": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "MoC-88And-LB"
+   ],
+   "ideal": false
+  }
+ ],
+ "C-Nb": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NbC-01Lee",
+   "members": [
+    "NbC-01Lee",
+    "NbC-13Khv"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NbC-16Pen",
+   "members": [
+    "NbC-16Pen",
+    "NbC-97Hua-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NbC-90Hua",
+   "members": [
+    "NbC-90Hua"
+   ],
+   "ideal": false
+  }
+ ],
+ "C-Ni": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "NiC-92Lee"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NiC-06Hal",
+   "members": [
+    "NiC-06Hal"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NiC-22Oik",
+   "members": [
+    "NiC-22Oik",
+    "NiC-87Gab-LB"
+   ],
+   "ideal": false
+  }
+ ],
+ "C-Si": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "SiC-96Gro-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "SiC-91Lac"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "SiC-17Lia",
+   "members": [
+    "SiC-17Lia"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "SiC-20Jia",
+   "members": [
+    "SiC-20Jia"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "C-Ti": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "TiC-95Dus",
+    "TiC-96Jon"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "TiC-03Fri",
+   "members": [
+    "TiC-03Fri"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "TiC-96Sei",
+   "members": [
+    "TiC-96Sei"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "TiC-99Dum-LB",
+   "members": [
+    "TiC-99Dum-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "C-V": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "VC-91Hua-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "VC-06Hu",
+   "members": [
+    "VC-06Hu"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "VC-20Hua",
+   "members": [
+    "VC-20Hua"
+   ],
+   "ideal": false
+  }
+ ],
+ "C-W": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "WC-86Gus"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "WC-93Jon-LB",
+   "members": [
+    "WC-93Jon-LB"
+   ],
+   "ideal": false
+  }
+ ],
+ "Co-Cr": [
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "CoCr-97Kus-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CoCr-01Oik",
+   "members": [
+    "CoCr-01Oik"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CoCr-02Oik",
+   "members": [
+    "CoCr-02Oik",
+    "CoCr-18Cac"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CoCr-20Ost",
+   "members": [
+    "CoCr-20Ost"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CoCr-20Zha",
+   "members": [
+    "CoCr-20Zha",
+    "CoCr-23Sha"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CoCr-88Jan",
+   "members": [
+    "CoCr-88Jan"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Co-Cu": [
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "CoCu-00Kub-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CoCu-06Pal",
+   "members": [
+    "CoCu-06Pal"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CoCu-80Has",
+   "members": [
+    "CoCu-80Has",
+    "CoCu-97Oht"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Co-Fe": [
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "CoFe-02Ohn"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CoFe-15Rod",
+   "members": [
+    "CoFe-15Rod"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CoFe-17Wan",
+   "members": [
+    "CoFe-17Wan"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CoFe-87Fer-LB",
+   "members": [
+    "CoFe-87Fer-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Co-Mn": [
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "CoMn-89Hua-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Co-Mo": [
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "CoMo-03Dav-LB",
+    "CoMo-03Dav-alt"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CoMo-99Dav-alt",
+   "members": [
+    "CoMo-99Dav-alt",
+    "CoMo-99Dav"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Co-Nb": [
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "CoNb-98Har-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CoNb-15He",
+   "members": [
+    "CoNb-15He"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CoNb-20Zho",
+   "members": [
+    "CoNb-20Zho",
+    "CoNb-22Wei"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Co-Ni": [
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "CoNi-87Fer-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Co-Pd": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "mc_fe_pycalphad"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "CoPd-04Fra-LB",
+   "members": [
+    "CoPd-04Fra-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CoPd-99Gho",
+   "members": [
+    "CoPd-99Gho"
+   ],
+   "ideal": false
+  }
+ ],
+ "Co-Re": [
+  {
+   "representative": "CoRe-14Liu",
+   "members": [
+    "CoRe-14Liu"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CoRe-18Guo",
+   "members": [
+    "CoRe-18Guo",
+    "CoRe-24Shi"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Co-Si": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "mc_ni_v2036",
+    "mc_fe_pycalphad"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "CoSi-06Zha",
+   "members": [
+    "CoSi-06Zha"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CoSi-92Cho-LB",
+   "members": [
+    "CoSi-92Cho-LB"
+   ],
+   "ideal": false
+  }
+ ],
+ "Co-Ta": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "mc_fe_pycalphad"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "CoTa-02Har",
+   "members": [
+    "CoTa-02Har"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CoTa-14Shi",
+   "members": [
+    "CoTa-14Shi"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CoTa-19Zho",
+   "members": [
+    "CoTa-19Zho"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CoTa-22Wan",
+   "members": [
+    "CoTa-22Wan"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CoTa-99Liu-LB",
+   "members": [
+    "CoTa-99Liu-LB"
+   ],
+   "ideal": false
+  }
+ ],
+ "Co-Ti": [
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "CoTi-01Dav-LB",
+    "CoTi-18Zho"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "mc_fe_pycalphad"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "CoTi-00Cac",
+   "members": [
+    "CoTi-00Cac"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CoTi-20Wu",
+   "members": [
+    "CoTi-20Wu"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CoTi-22Yan",
+   "members": [
+    "CoTi-22Yan"
+   ],
+   "ideal": false
+  }
+ ],
+ "Co-V": [
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "CoV-04Hua"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CoV-03Bra-LB",
+   "members": [
+    "CoV-03Bra-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CoV-15Wan",
+   "members": [
+    "CoV-15Wan"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CoV-20Wan-mod",
+   "members": [
+    "CoV-20Wan-mod"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CoV-24Sun",
+   "members": [
+    "CoV-24Sun"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Co-W": [
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "CoW-89Fer-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_fe_pycalphad",
+   "members": [
+    "mc_fe_pycalphad",
+    "CoW-05Mar",
+    "CoW-15Kap",
+    "CoW-18Cac",
+    "CoW-18Liu",
+    "CoW-19Kap"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CoW-05Sat",
+   "members": [
+    "CoW-05Sat"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CoW-17Wan",
+   "members": [
+    "CoW-17Wan"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CoW-85Gab",
+   "members": [
+    "CoW-85Gab"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Cr-Cu": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "CrCu-95Zen-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_al_v2036-utf",
+   "members": [
+    "mc_al_v2036-utf",
+    "mc_fe_pycalphad",
+    "CrCu-06Tur"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrCu-00Jac",
+   "members": [
+    "CrCu-00Jac"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrCu-17Liu",
+   "members": [
+    "CrCu-17Liu"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrCu-87Sau",
+   "members": [
+    "CrCu-87Sau"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrCu-90Ham",
+   "members": [
+    "CrCu-90Ham"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Cr-Fe": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_al_v2036-utf",
+    "mc_fe_pycalphad",
+    "CrFe-87And-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrFe-11Xio",
+   "members": [
+    "CrFe-11Xio"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrFe-18Jac",
+   "members": [
+    "CrFe-18Jac",
+    "CrFe-20Ost"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrFe-21Laf",
+   "members": [
+    "CrFe-21Laf"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrFe-23Zha",
+   "members": [
+    "CrFe-23Zha"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrFe-82Her",
+   "members": [
+    "CrFe-82Her"
+   ],
+   "ideal": false
+  }
+ ],
+ "Cr-Hf": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrHf-10Pav-3SL",
+   "members": [
+    "CrHf-10Pav-3SL",
+    "CrHf-10Pav"
+   ],
+   "ideal": false
+  }
+ ],
+ "Cr-Mn": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "mc_ni_v2036",
+    "mc_al_v2036-utf",
+    "mc_fe_pycalphad",
+    "CrMn-93Lee-LB",
+    "CrMn-93Lee-mod",
+    "CrMn-93Lee-mod2"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Cr-Mo": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "CrMo-88Fri-LB"
+   ],
+   "ideal": false
+  }
+ ],
+ "Cr-Nb": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "CrNb-09Pav",
+    "CrNb-93Cos-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrNb-14Sch",
+   "members": [
+    "CrNb-14Sch"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrNb-15Lu",
+   "members": [
+    "CrNb-15Lu"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrNb-16Pen",
+   "members": [
+    "CrNb-16Pen"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrNb-17Laf",
+   "members": [
+    "CrNb-17Laf"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrNb-18Jia",
+   "members": [
+    "CrNb-18Jia"
+   ],
+   "ideal": false
+  }
+ ],
+ "Cr-Ni": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_al_v2036-utf",
+    "mc_fe_pycalphad",
+    "CrNi-92Lee-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrNi-06Hal",
+   "members": [
+    "CrNi-06Hal"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrNi-16Tan",
+   "members": [
+    "CrNi-16Tan"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrNi-20Zha",
+   "members": [
+    "CrNi-20Zha"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrNi-21Hao-3g",
+   "members": [
+    "CrNi-21Hao-3g"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrNi-86Din",
+   "members": [
+    "CrNi-86Din"
+   ],
+   "ideal": false
+  }
+ ],
+ "Cr-Re": [
+  {
+   "representative": "CrRe-18Guo",
+   "members": [
+    "CrRe-18Guo"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrRe-98Hua-newsigma",
+   "members": [
+    "CrRe-98Hua-newsigma"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrRe-98Hua-oldsigma",
+   "members": [
+    "CrRe-98Hua-oldsigma"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Cr-Si": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "CrSi-94Cou-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_al_v2036-utf",
+   "members": [
+    "mc_al_v2036-utf",
+    "CrSi-09Che",
+    "CrSi-17Jac"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrSi-00Du",
+   "members": [
+    "CrSi-00Du"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrSi-24Ior",
+   "members": [
+    "CrSi-24Ior"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrSi-95Lee",
+   "members": [
+    "CrSi-95Lee",
+    "CrSi-99Lee"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Cr-Sn": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "CrSn-01Jer-LB",
+   "members": [
+    "CrSn-01Jer-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrSn-17Laf",
+   "members": [
+    "CrSn-17Laf"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrSn-19Laf",
+   "members": [
+    "CrSn-19Laf"
+   ],
+   "ideal": false
+  }
+ ],
+ "Cr-Ta": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_fe_pycalphad",
+   "members": [
+    "mc_fe_pycalphad",
+    "CrTa-09Pav",
+    "CrTa-93Dup-LB"
+   ],
+   "ideal": false
+  }
+ ],
+ "Cr-Ti": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "mc_ni_v2036",
+    "mc_al_v2036-utf",
+    "mc_fe_pycalphad",
+    "CrTi-98Sau-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrTi-00Zhu",
+   "members": [
+    "CrTi-00Zhu",
+    "CrTi-10Pav-3SL",
+    "CrTi-10Pav",
+    "CrTi-22Sun"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrTi-02Gho",
+   "members": [
+    "CrTi-02Gho"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrTi-24Flo",
+   "members": [
+    "CrTi-24Flo"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrTi-99Lee",
+   "members": [
+    "CrTi-99Lee"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Cr-V": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "CrV-92Lee-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrV-02Gho",
+   "members": [
+    "CrV-02Gho"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrV-24Ton",
+   "members": [
+    "CrV-24Ton"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrV-82Smi",
+   "members": [
+    "CrV-82Smi"
+   ],
+   "ideal": false
+  }
+ ],
+ "Cr-W": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "CrW-88Gus-LB"
+   ],
+   "ideal": false
+  }
+ ],
+ "Cr-Zr": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "mc_al_v2036-utf",
+    "CrZr-93Zen",
+    "CrZr-95Zen",
+    "CrZr-98Zen-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "mc_ni_v2036"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "CrZr-09Pav",
+   "members": [
+    "CrZr-09Pav"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrZr-13Yan",
+   "members": [
+    "CrZr-13Yan"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrZr-15Lu",
+   "members": [
+    "CrZr-15Lu",
+    "CrZr-17Liu"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CrZr-19Laf",
+   "members": [
+    "CrZr-19Laf"
+   ],
+   "ideal": false
+  }
+ ],
+ "Cu-Fe": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "CuFe-93Ans-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_al_v2036-utf",
+    "CuFe-03Tur"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_fe_pycalphad",
+   "members": [
+    "mc_fe_pycalphad",
+    "CuFe-15Ste"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CuFe-87Jan",
+   "members": [
+    "CuFe-87Jan"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CuFe-93Swa",
+   "members": [
+    "CuFe-93Swa"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CuFe-95Che",
+   "members": [
+    "CuFe-95Che"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Cu-Ge": [
+  {
+   "representative": "CuGe-10Wan",
+   "members": [
+    "CuGe-10Wan"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CuGe-Rand",
+   "members": [
+    "CuGe-Rand"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Cu-Mn": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_al_v2036-utf",
+    "mc_fe_pycalphad",
+    "CuMn-08He"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CuMn-03Mie-LB",
+   "members": [
+    "CuMn-03Mie-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CuMn-07Wan",
+   "members": [
+    "CuMn-07Wan"
+   ],
+   "ideal": false
+  }
+ ],
+ "Cu-Mo": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507",
+    "mc_ni_v2036",
+    "mc_fe_pycalphad"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "CuMo-00Wan",
+   "members": [
+    "CuMo-00Wan"
+   ],
+   "ideal": false
+  }
+ ],
+ "Cu-Nb": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad"
+   ],
+   "ideal": false
+  }
+ ],
+ "Cu-Ni": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "CuNi-92Mey-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_al_v2036-utf",
+    "mc_fe_pycalphad",
+    "CuNi-87Jan"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CuNi-07Tur",
+   "members": [
+    "CuNi-07Tur"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CuNi-89Sri",
+   "members": [
+    "CuNi-89Sri"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Cu-P": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "mc_fe_pycalphad"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "CuP-01Mie",
+   "members": [
+    "CuP-01Mie"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CuP-09Nod",
+   "members": [
+    "CuP-09Nod"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CuP-87Cha",
+   "members": [
+    "CuP-87Cha"
+   ],
+   "ideal": false
+  }
+ ],
+ "Cu-Pd": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "mc_fe_pycalphad"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "CuPd-07Hua",
+   "members": [
+    "CuPd-07Hua"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CuPd-08Li",
+   "members": [
+    "CuPd-08Li"
+   ],
+   "ideal": false
+  }
+ ],
+ "Cu-Si": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "mc_ni_v2036",
+    "mc_al_v2036-utf",
+    "mc_fe_pycalphad",
+    "CuSi-98Jac"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CuSi-00Yan",
+   "members": [
+    "CuSi-00Yan"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CuSi-08Shi",
+   "members": [
+    "CuSi-08Shi"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CuSi-16Hal",
+   "members": [
+    "CuSi-16Hal"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CuSi-19Sol",
+   "members": [
+    "CuSi-19Sol"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CuSi-24Kro",
+   "members": [
+    "CuSi-24Kro"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CuSi-99Fri-LB",
+   "members": [
+    "CuSi-99Fri-LB",
+    "CuSi-99Fri-alt"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Cu-Sn": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "CuSn-02Mie",
+   "members": [
+    "CuSn-02Mie"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CuSn-04Liu",
+   "members": [
+    "CuSn-04Liu"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CuSn-11Wan",
+   "members": [
+    "CuSn-11Wan",
+    "CuSn-96Shi-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CuSn-12Gie",
+   "members": [
+    "CuSn-12Gie"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CuSn-13Li",
+   "members": [
+    "CuSn-13Li",
+    "CuSn-14Don"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CuSn-96Shi-SGSOL",
+   "members": [
+    "CuSn-96Shi-SGSOL"
+   ],
+   "ideal": false
+  }
+ ],
+ "Cu-V": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "CuV-08Zha"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CuV-90Ham-LB",
+   "members": [
+    "CuV-90Ham-LB"
+   ],
+   "ideal": false
+  }
+ ],
+ "Cu-W": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507",
+    "mc_ni_v2036",
+    "mc_fe_pycalphad"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "CuW-12Hal",
+   "members": [
+    "CuW-12Hal"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CuW-88Qiu",
+   "members": [
+    "CuW-88Qiu"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CuW-88Vij",
+   "members": [
+    "CuW-88Vij"
+   ],
+   "ideal": false
+  }
+ ],
+ "Cu-Zr": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "mc_al_v2036-utf",
+    "CuZr-06He",
+    "CuZr-94Zen-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "mc_ni_v2036"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "CuZr-06Wan",
+   "members": [
+    "CuZr-06Wan"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CuZr-11Gie",
+   "members": [
+    "CuZr-11Gie"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CuZr-16Hsi",
+   "members": [
+    "CuZr-16Hsi"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CuZr-17Liu",
+   "members": [
+    "CuZr-17Liu",
+    "CuZr-22Zho"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "CuZr-85Sau",
+   "members": [
+    "CuZr-85Sau"
+   ],
+   "ideal": false
+  }
+ ],
+ "Fe-Ge": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Fe-Hf": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeHf-08Idb",
+   "members": [
+    "FeHf-08Idb"
+   ],
+   "ideal": false
+  }
+ ],
+ "Fe-Mn": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "mc_ni_v2036",
+    "mc_al_v2036-utf",
+    "mc_fe_pycalphad",
+    "FeMn-23Jac",
+    "FeMn-89Hua-LB",
+    "FeMn-89Hua-modified"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeMn-04Wit",
+   "members": [
+    "FeMn-04Wit"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeMn-19Big-3g",
+   "members": [
+    "FeMn-19Big-3g"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeMn-87Hua",
+   "members": [
+    "FeMn-87Hua"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeMn-89Lee",
+   "members": [
+    "FeMn-89Lee"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Fe-Mo": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "FeMo-20Tak",
+    "FeMo-88And-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeMo-14Raj",
+   "members": [
+    "FeMo-14Raj"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeMo-82Fer",
+   "members": [
+    "FeMo-82Fer"
+   ],
+   "ideal": false
+  }
+ ],
+ "Fe-Nb": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "FeNb-00Tof",
+    "FeNb-08Yos",
+    "FeNb-09Mat"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_fe_pycalphad",
+   "members": [
+    "mc_fe_pycalphad",
+    "FeNb-90Hua-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeNb-01Lee",
+   "members": [
+    "FeNb-01Lee"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeNb-12Khv",
+   "members": [
+    "FeNb-12Khv"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeNb-12Liu",
+   "members": [
+    "FeNb-12Liu"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeNb-13Khv",
+   "members": [
+    "FeNb-13Khv",
+    "FeNb-16Jac",
+    "FeNb-23Pan"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeNb-15Mie",
+   "members": [
+    "FeNb-15Mie"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeNb-17He",
+   "members": [
+    "FeNb-17He"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeNb-17Lu",
+   "members": [
+    "FeNb-17Lu"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeNb-21Laf",
+   "members": [
+    "FeNb-21Laf"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeNb-24Sun",
+   "members": [
+    "FeNb-24Sun"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeNb-94Coe",
+   "members": [
+    "FeNb-94Coe"
+   ],
+   "ideal": false
+  }
+ ],
+ "Fe-Ni": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "FeNi-03Dup-LB",
+    "FeNi-03Dup-mod",
+    "FeNi-11Xio"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_al_v2036-utf",
+   "members": [
+    "mc_al_v2036-utf",
+    "mc_fe_pycalphad",
+    "FeNi-00Ans-2SL",
+    "FeNi-00Ans-4SL",
+    "FeNi-23Jac",
+    "FeNi-85Xin",
+    "FeNi-95Ans"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeNi-10Cac",
+   "members": [
+    "FeNi-10Cac",
+    "FeNi-23Wit"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeNi-19Ohn",
+   "members": [
+    "FeNi-19Ohn"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeNi-23Zha",
+   "members": [
+    "FeNi-23Zha"
+   ],
+   "ideal": false
+  }
+ ],
+ "Fe-Si": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_al_v2036-utf",
+    "mc_fe_pycalphad",
+    "FeSi-91Lac-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeSi-12Ohn",
+   "members": [
+    "FeSi-12Ohn"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeSi-14Yua",
+   "members": [
+    "FeSi-14Yua"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeSi-17Cui",
+   "members": [
+    "FeSi-17Cui"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeSi-23Wit",
+   "members": [
+    "FeSi-23Wit"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Fe-Sn": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "FeSn-10Hua",
+   "members": [
+    "FeSn-10Hua"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeSn-20Laf",
+   "members": [
+    "FeSn-20Laf"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeSn-96Har-LB",
+   "members": [
+    "FeSn-96Har-LB"
+   ],
+   "ideal": false
+  }
+ ],
+ "Fe-Ti": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "FeTi-98Ran"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "FeTi-09Key",
+    "FeTi-12Guo",
+    "FeTi-98Har-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_al_v2036-utf",
+   "members": [
+    "mc_al_v2036-utf",
+    "mc_fe_pycalphad",
+    "FeTi-98Dum"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeTi-11Wan",
+   "members": [
+    "FeTi-11Wan",
+    "FeTi-94Har"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeTi-12Bo",
+   "members": [
+    "FeTi-12Bo",
+    "FeTi-19Wit"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeTi-21San",
+   "members": [
+    "FeTi-21San"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeTi-21Zha",
+   "members": [
+    "FeTi-21Zha"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeTi-22Kri",
+   "members": [
+    "FeTi-22Kri"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeTi-23Wal-3g",
+   "members": [
+    "FeTi-23Wal-3g"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeTi-24Lia",
+   "members": [
+    "FeTi-24Lia"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeTi-89Bal",
+   "members": [
+    "FeTi-89Bal"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeTi-98Jon",
+   "members": [
+    "FeTi-98Jon"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Fe-V": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "FeV-91Hua-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeV-12Guo",
+   "members": [
+    "FeV-12Guo",
+    "FeV-91Har"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeV-23Pan",
+   "members": [
+    "FeV-23Pan"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeV-83And",
+   "members": [
+    "FeV-83And"
+   ],
+   "ideal": false
+  }
+ ],
+ "Fe-W": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "FeW-87Gus-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeW-15Jac-phonon",
+   "members": [
+    "FeW-15Jac-phonon"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeW-15Jac-static",
+   "members": [
+    "FeW-15Jac-static"
+   ],
+   "ideal": false
+  }
+ ],
+ "Fe-Zr": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507",
+    "mc_ni_v2036"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_al_v2036-utf",
+   "members": [
+    "mc_al_v2036-utf"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeZr-01Jia",
+   "members": [
+    "FeZr-01Jia"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeZr-03Che-LB",
+   "members": [
+    "FeZr-03Che-LB",
+    "FeZr-09Rig"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeZr-08Guo",
+   "members": [
+    "FeZr-08Guo"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeZr-13Yan",
+   "members": [
+    "FeZr-13Yan"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeZr-17Gie",
+   "members": [
+    "FeZr-17Gie",
+    "FeZr-95Ser"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeZr-17Lu",
+   "members": [
+    "FeZr-17Lu"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeZr-19Sae",
+   "members": [
+    "FeZr-19Sae"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeZr-20Laf",
+   "members": [
+    "FeZr-20Laf"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeZr-21Du",
+   "members": [
+    "FeZr-21Du"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "FeZr-22Jia",
+   "members": [
+    "FeZr-22Jia"
+   ],
+   "ideal": false
+  }
+ ],
+ "Ge-Ni": [
+  {
+   "representative": "GeNi-10Liu",
+   "members": [
+    "GeNi-10Liu"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "GeNi-12Jin",
+   "members": [
+    "GeNi-12Jin"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Ge-Sn": [
+  {
+   "representative": "GeSn-79Ans",
+   "members": [
+    "GeSn-79Ans"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "GeSn-96Feu-LB",
+   "members": [
+    "GeSn-96Feu-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Hf-Ni": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "HfNi-01Wan-LB",
+   "members": [
+    "HfNi-01Wan-LB",
+    "HfNi-08Zha"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "HfNi-11Cac",
+   "members": [
+    "HfNi-11Cac"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "HfNi-18Ros",
+   "members": [
+    "HfNi-18Ros"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "HfNi-75Kau",
+   "members": [
+    "HfNi-75Kau"
+   ],
+   "ideal": false
+  }
+ ],
+ "Hf-Sn": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "HfSn-12Tan",
+   "members": [
+    "HfSn-12Tan"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "HfSn-16Ber",
+   "members": [
+    "HfSn-16Ber"
+   ],
+   "ideal": false
+  }
+ ],
+ "Hf-Zr": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507",
+    "mc_ni_v2036"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "HfZr-02Bit",
+   "members": [
+    "HfZr-02Bit"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "HfZr-15Hu",
+   "members": [
+    "HfZr-15Hu"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "HfZr-96Lin",
+   "members": [
+    "HfZr-96Lin"
+   ],
+   "ideal": false
+  }
+ ],
+ "Mn-Mo": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_fe_pycalphad",
+   "members": [
+    "mc_fe_pycalphad"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MnMo-95Lee-LB",
+   "members": [
+    "MnMo-95Lee-LB",
+    "MnMo-95Lee-mod"
+   ],
+   "ideal": false
+  }
+ ],
+ "Mn-Nb": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507",
+    "mc_ni_v2036",
+    "mc_fe_pycalphad"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "MnNb-12Liu-alt",
+   "members": [
+    "MnNb-12Liu-alt",
+    "MnNb-12Liu"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MnNb-21Yan",
+   "members": [
+    "MnNb-21Yan"
+   ],
+   "ideal": false
+  }
+ ],
+ "Mn-Ni": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "MnNi-08Liu",
+    "MnNi-19Wal-4sl",
+    "MnNi-19Wal"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_al_v2036-utf",
+   "members": [
+    "mc_al_v2036-utf",
+    "MnNi-01Mie"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MnNi-07Fra-2SL",
+   "members": [
+    "MnNi-07Fra-2SL",
+    "MnNi-07Fra-no-wildcards",
+    "MnNi-07Fra"
+   ],
+   "ideal": false
+  }
+ ],
+ "Mn-Si": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "mc_ni_v2036",
+    "mc_al_v2036-utf",
+    "mc_fe_pycalphad",
+    "MnSi-91Tib-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MnSi-14Ber",
+   "members": [
+    "MnSi-14Ber",
+    "MnSi-18Lon"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MnSi-15Zhe",
+   "members": [
+    "MnSi-15Zhe"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MnSi-95Che",
+   "members": [
+    "MnSi-95Che"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Mn-Ti": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "mc_ni_v2036",
+    "mc_al_v2036-utf",
+    "mc_fe_pycalphad",
+    "MnTi-09Che",
+    "MnTi-98Sau-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MnTi-16Kha",
+   "members": [
+    "MnTi-16Kha"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MnTi-22Zhe",
+   "members": [
+    "MnTi-22Zhe"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Mn-V": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "MnV-91Hua-LB"
+   ],
+   "ideal": false
+  }
+ ],
+ "Mn-W": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507",
+    "mc_ni_v2036",
+    "mc_fe_pycalphad"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "MnW-08Fra",
+   "members": [
+    "MnW-08Fra"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MnW-18Els",
+   "members": [
+    "MnW-18Els"
+   ],
+   "ideal": false
+  }
+ ],
+ "Mo-Nb": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507",
+    "mc_ni_v2036",
+    "mc_fe_pycalphad"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "MoNb-04Xio",
+   "members": [
+    "MoNb-04Xio"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MoNb-20Yen",
+   "members": [
+    "MoNb-20Yen"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MoNb-22Zha",
+   "members": [
+    "MoNb-22Zha"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MoNb-80Che-LB",
+   "members": [
+    "MoNb-80Che-LB"
+   ],
+   "ideal": false
+  }
+ ],
+ "Mo-Ni": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "MoNi-05Zho"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_fe_pycalphad",
+   "members": [
+    "mc_fe_pycalphad",
+    "MoNi-90Fri"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MoNi-01Mor",
+   "members": [
+    "MoNi-01Mor"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MoNi-18Yaq",
+   "members": [
+    "MoNi-18Yaq"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MoNi-99Cui-LB",
+   "members": [
+    "MoNi-99Cui-LB"
+   ],
+   "ideal": false
+  }
+ ],
+ "Mo-Re": [
+  {
+   "representative": "MoRe-08Mao-oldsigma",
+   "members": [
+    "MoRe-08Mao-oldsigma"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MoRe-09Far",
+   "members": [
+    "MoRe-09Far"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MoRe-10Yan",
+   "members": [
+    "MoRe-10Yan"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MoRe-20Yen",
+   "members": [
+    "MoRe-20Yen"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Mo-Si": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "MoSi-00Liu"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MoSi-03Che-LB",
+   "members": [
+    "MoSi-03Che-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MoSi-10Gen",
+   "members": [
+    "MoSi-10Gen"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MoSi-12Guo",
+   "members": [
+    "MoSi-12Guo"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MoSi-24Cze",
+   "members": [
+    "MoSi-24Cze"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MoSi-89Vah",
+   "members": [
+    "MoSi-89Vah"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MoSi-97Cos",
+   "members": [
+    "MoSi-97Cos"
+   ],
+   "ideal": false
+  }
+ ],
+ "Mo-Ta": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507",
+    "mc_fe_pycalphad"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "MoTa-04Xio",
+   "members": [
+    "MoTa-04Xio"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MoTa-05Tur",
+   "members": [
+    "MoTa-05Tur"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MoTa-20Raj",
+   "members": [
+    "MoTa-20Raj"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MoTa-22Zha",
+   "members": [
+    "MoTa-22Zha"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MoTa-91Kau-LB",
+   "members": [
+    "MoTa-91Kau-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MoTa-99Cui",
+   "members": [
+    "MoTa-99Cui"
+   ],
+   "ideal": false
+  }
+ ],
+ "Mo-Ti": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "MoTi-16Yan",
+    "MoTi-18Hu",
+    "MoTi-98Sau-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "MoTi-99Chu"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MoTi-20Jia",
+   "members": [
+    "MoTi-20Jia"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MoTi-23Dac",
+   "members": [
+    "MoTi-23Dac"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "MoTi-93Jin"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "MoTi-96Shi",
+   "members": [
+    "MoTi-96Shi"
+   ],
+   "ideal": false
+  }
+ ],
+ "Mo-V": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "MoV-02Bra-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MoV-21Yan",
+   "members": [
+    "MoV-21Yan"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "MoV-99Zhe",
+   "members": [
+    "MoV-99Zhe"
+   ],
+   "ideal": false
+  }
+ ],
+ "Mo-W": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507",
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "MoW-22Zha",
+    "MoW-88Gus-LB"
+   ],
+   "ideal": true
+  }
+ ],
+ "Nb-Ni": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NbNi-04Jou",
+   "members": [
+    "NbNi-04Jou"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NbNi-05Mat",
+   "members": [
+    "NbNi-05Mat",
+    "NbNi-96Bol-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NbNi-06Che-orig",
+   "members": [
+    "NbNi-06Che-orig",
+    "NbNi-06Che"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NbNi-20Zho",
+   "members": [
+    "NbNi-20Zho"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NbNi-23Sun",
+   "members": [
+    "NbNi-23Sun"
+   ],
+   "ideal": false
+  }
+ ],
+ "Nb-Si": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "NbSi-04Sha"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NbSi-02Fer-alt",
+   "members": [
+    "NbSi-02Fer-alt"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NbSi-02Fer",
+   "members": [
+    "NbSi-02Fer",
+    "NbSi-16Jac"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NbSi-03Yan",
+   "members": [
+    "NbSi-03Yan"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NbSi-06Dav",
+   "members": [
+    "NbSi-06Dav"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NbSi-09Gen",
+   "members": [
+    "NbSi-09Gen",
+    "NbSi-10Gen",
+    "NbSi-13Li",
+    "NbSi-17Jac"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NbSi-99Lia",
+   "members": [
+    "NbSi-99Lia"
+   ],
+   "ideal": false
+  }
+ ],
+ "Nb-Ti": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "mc_fe_pycalphad",
+    "NbTi-16Yan",
+    "NbTi-98Sau"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "NbTi-94Har"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NbTi-01Zha-LB",
+   "members": [
+    "NbTi-01Zha-LB",
+    "NbTi-18Hu"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Nb-W": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "NbW-97Hua-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NbW-22Zha",
+   "members": [
+    "NbW-22Zha"
+   ],
+   "ideal": false
+  }
+ ],
+ "Nb-Zr": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "NbZr-91Fer-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NbZr-19Laf",
+   "members": [
+    "NbZr-19Laf"
+   ],
+   "ideal": false
+  }
+ ],
+ "Ni-P": [
+  {
+   "representative": "mc_fe_pycalphad",
+   "members": [
+    "mc_fe_pycalphad",
+    "NiP-99Shi"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NiP-15Mie",
+   "members": [
+    "NiP-15Mie"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NiP-89NPL",
+   "members": [
+    "NiP-89NPL"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Ni-Pd": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "mc_fe_pycalphad"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "NiPd-99Gho-LB",
+   "members": [
+    "NiPd-99Gho-LB"
+   ],
+   "ideal": false
+  }
+ ],
+ "Ni-Re": [
+  {
+   "representative": "NiRe-12Yaq",
+   "members": [
+    "NiRe-12Yaq",
+    "NiRe-24Shi"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NiRe-99Hua",
+   "members": [
+    "NiRe-99Hua"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Ni-Si": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "NiSi-03Tok",
+    "NiSi-04Tok"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_al_v2036-utf",
+   "members": [
+    "mc_al_v2036-utf"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NiSi-01Tok",
+   "members": [
+    "NiSi-01Tok",
+    "NiSi-96Lin-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NiSi-05Mie",
+   "members": [
+    "NiSi-05Mie"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NiSi-12Yua-condensed",
+   "members": [
+    "NiSi-12Yua-condensed",
+    "NiSi-12Yua"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NiSi-19Tan",
+   "members": [
+    "NiSi-19Tan"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NiSi-23Wit",
+   "members": [
+    "NiSi-23Wit"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NiSi-99Du",
+   "members": [
+    "NiSi-99Du"
+   ],
+   "ideal": false
+  }
+ ],
+ "Ni-Sn": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "NiSn-03Mie",
+   "members": [
+    "NiSn-03Mie",
+    "NiSn-05Liu",
+    "NiSn-99Gho"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NiSn-04Liu",
+   "members": [
+    "NiSn-04Liu"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NiSn-12Zem",
+   "members": [
+    "NiSn-12Zem",
+    "NiSn-13Don"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NiSn-13Liu-fractional",
+   "members": [
+    "NiSn-13Liu-fractional",
+    "NiSn-13Liu"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NiSn-16Ber",
+   "members": [
+    "NiSn-16Ber"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NiSn-21Zha",
+   "members": [
+    "NiSn-21Zha"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NiSn-22Lia",
+   "members": [
+    "NiSn-22Lia"
+   ],
+   "ideal": false
+  }
+ ],
+ "Ni-Ta": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507",
+    "mc_fe_pycalphad"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "NiTa-09Zho",
+   "members": [
+    "NiTa-09Zho",
+    "NiTa-18Cac"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NiTa-18Zho",
+   "members": [
+    "NiTa-18Zho",
+    "NiTa-19Zho",
+    "NiTa-20Yan"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NiTa-94Ans",
+   "members": [
+    "NiTa-94Ans"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NiTa-99Cui-LB",
+   "members": [
+    "NiTa-99Cui-LB"
+   ],
+   "ideal": false
+  }
+ ],
+ "Ni-Ti": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "NiTi-15San"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_al_v2036-utf",
+   "members": [
+    "mc_al_v2036-utf"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NiTi-04Tok",
+   "members": [
+    "NiTi-04Tok",
+    "NiTi-09Key",
+    "NiTi-14Hu",
+    "NiTi-16Ber",
+    "NiTi-18Hua",
+    "NiTi-21Jin",
+    "NiTi-22Sun",
+    "NiTi-96Bel-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NiTi-13Pov",
+   "members": [
+    "NiTi-13Pov"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NiTi-92Sau",
+   "members": [
+    "NiTi-92Sau",
+    "NiTi-99Tan"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NiTi-95Oh",
+   "members": [
+    "NiTi-95Oh"
+   ],
+   "ideal": false
+  }
+ ],
+ "Ni-V": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "NiV-98Kor-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NiV-01Wat",
+   "members": [
+    "NiV-01Wat",
+    "NiV-19Zou"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NiV-10Kab",
+   "members": [
+    "NiV-10Kab"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NiV-18Pan",
+   "members": [
+    "NiV-18Pan"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NiV-19Noo-simple",
+   "members": [
+    "NiV-19Noo-simple"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Ni-W": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "NiW-08Pop",
+    "NiW-86Fer-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NiW-17Iso",
+   "members": [
+    "NiW-17Iso"
+   ],
+   "ideal": false
+  }
+ ],
+ "Ni-Zr": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507",
+    "mc_al_v2036-utf"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "NiZr-07Wan"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NiZr-07Tok",
+   "members": [
+    "NiZr-07Tok",
+    "NiZr-11Cac",
+    "NiZr-94Gho-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NiZr-20Jan",
+   "members": [
+    "NiZr-20Jan"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "NiZr-85Sau",
+   "members": [
+    "NiZr-85Sau"
+   ],
+   "ideal": false
+  }
+ ],
+ "P-Pd": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "mc_fe_pycalphad"
+   ],
+   "ideal": true
+  }
+ ],
+ "Pd-Si": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "mc_fe_pycalphad"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "PdSi-05The",
+   "members": [
+    "PdSi-05The"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "PdSi-06Du",
+   "members": [
+    "PdSi-06Du"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "PdSi-85Sau",
+   "members": [
+    "PdSi-85Sau"
+   ],
+   "ideal": false
+  }
+ ],
+ "Pt-Zr": [
+  {
+   "representative": "PtZr-10Gao",
+   "members": [
+    "PtZr-10Gao"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Re-Ta": [
+  {
+   "representative": "ReTa-00Liu-LB",
+   "members": [
+    "ReTa-00Liu-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "ReTa-18Guo",
+   "members": [
+    "ReTa-18Guo"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "ReTa-99Cui",
+   "members": [
+    "ReTa-99Cui"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Re-Ti": [
+  {
+   "representative": "ReTi-12Zac",
+   "members": [
+    "ReTi-12Zac"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Re-W": [
+  {
+   "representative": "ReW-00Liu-LB",
+   "members": [
+    "ReW-00Liu-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Si-Ti": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "SiTi-96Sei-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "SiTi-04Tok"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_al_v2036-utf",
+   "members": [
+    "mc_al_v2036-utf",
+    "SiTi-98Sei"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "SiTi-16Li",
+   "members": [
+    "SiTi-16Li"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "SiTi-89Vah",
+   "members": [
+    "SiTi-89Vah"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "SiTi-96Sei-alt",
+   "members": [
+    "SiTi-96Sei-alt"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Si-V": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "SiV-98Ran-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "mc_ni_v2036",
+   "members": [
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "SiV-08Zha",
+    "SiV-13Bro"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "SiV-18Luo",
+   "members": [
+    "SiV-18Luo"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Si-W": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507",
+    "mc_ni_v2036",
+    "mc_fe_pycalphad"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "SiW-03Che-LB",
+   "members": [
+    "SiW-03Che-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "SiW-09Guo",
+   "members": [
+    "SiW-09Guo"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "SiW-13Li",
+   "members": [
+    "SiW-13Li"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "SiW-89Vah",
+   "members": [
+    "SiW-89Vah"
+   ],
+   "ideal": false
+  }
+ ],
+ "Sn-Zr": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "SnZr-98Kor"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "SnZr-08Jer",
+   "members": [
+    "SnZr-08Jer"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "SnZr-19Laf",
+   "members": [
+    "SnZr-19Laf"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "SnZr-24Pen",
+   "members": [
+    "SnZr-24Pen"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "SnZr-98Sub-LB",
+   "members": [
+    "SnZr-98Sub-LB",
+    "SnZr-98Sub-orig"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "SnZr-99Dup",
+   "members": [
+    "SnZr-99Dup"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Ta-Ti": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "TaTi-98Sau-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "mc_fe_pycalphad"
+   ],
+   "ideal": true
+  }
+ ],
+ "Ta-W": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507",
+    "mc_fe_pycalphad"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "TaW-01Kau-LB",
+   "members": [
+    "TaW-01Kau-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "TaW-14Guo",
+   "members": [
+    "TaW-14Guo"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "TaW-22Zha",
+   "members": [
+    "TaW-22Zha"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "TaW-95Fer",
+   "members": [
+    "TaW-95Fer"
+   ],
+   "ideal": false
+  }
+ ],
+ "Ti-V": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "mc_ni_v2036",
+    "mc_fe_pycalphad",
+    "TiV-16Yan",
+    "TiV-98Sau"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "TiV-02Gho-LB",
+   "members": [
+    "TiV-02Gho-LB",
+    "TiV-18Hu"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "TiV-90Sau",
+   "members": [
+    "TiV-90Sau"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "TiV-99Lee",
+   "members": [
+    "TiV-99Lee"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL"
+   ],
+   "ideal": true
+  }
+ ],
+ "Ti-W": [
+  {
+   "representative": "COST507",
+   "members": [
+    "COST507",
+    "TiW-98Sau"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "mc_ni_v2036",
+    "mc_fe_pycalphad"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "TiW-93Jin",
+   "members": [
+    "TiW-93Jin"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "TiW-93Jon",
+   "members": [
+    "TiW-93Jon"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "TiW-96Jon-LB",
+   "members": [
+    "TiW-96Jon-LB"
+   ],
+   "ideal": false
+  }
+ ],
+ "V-W": [
+  {
+   "representative": "IDEAL",
+   "members": [
+    "IDEAL",
+    "COST507",
+    "mc_ni_v2036",
+    "mc_fe_pycalphad"
+   ],
+   "ideal": true
+  },
+  {
+   "representative": "VW-05Bra-LB",
+   "members": [
+    "VW-05Bra-LB"
+   ],
+   "ideal": false
+  },
+  {
+   "representative": "VW-05Hua",
+   "members": [
+    "VW-05Hua"
+   ],
+   "ideal": false
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+# pip install -r requirements.txt   (Python 3.9)
+# Notebooks 01-04 need only numpy, pandas, matplotlib (any recent Python).
+# Notebook 05 (Butler) needs pycalphad 0.9.2, which requires Python 3.9.
+# Versions used for the published results are given in brackets.
+pycalphad==0.9.2      # (0.9.2) newer versions break openlmpd/analytical_mu.py
+numpy<2               # (1.26.4)
+sympy                 # (1.8)
+scipy                 # (1.13.1)
+pandas                # (2.3.3)
+matplotlib            # (3.9.4)
+jsonschema            # only for data/validate.py
+jupyterlab            # to run the notebooks in examples/

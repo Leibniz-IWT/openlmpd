@@ -1,0 +1,889 @@
+{
+  "Ni_HastelloyX_Watanabe_2025": {
+    "id": "Ni_HastelloyX_Watanabe_2025",
+    "base_element": "Ni",
+    "alloy_system": "Ni-Cr-Fe-Mo-Si-Co-Al-Mn-C-Nb-W-Ti-B",
+    "composition": {
+      "label": "Hastelloy X",
+      "components": [
+        {
+          "element": "Ni",
+          "at": 45.534,
+          "wt": 46.37
+        },
+        {
+          "element": "Cr",
+          "at": 24.059,
+          "wt": 21.705
+        },
+        {
+          "element": "Fe",
+          "at": 18.328,
+          "wt": 17.759
+        },
+        {
+          "element": "Mo",
+          "at": 5.334,
+          "wt": 8.879
+        },
+        {
+          "element": "Co",
+          "at": 1.447,
+          "wt": 1.48
+        },
+        {
+          "element": "Mn",
+          "at": 1.035,
+          "wt": 0.987
+        },
+        {
+          "element": "Si",
+          "at": 2.025,
+          "wt": 0.987
+        },
+        {
+          "element": "W",
+          "at": 0.186,
+          "wt": 0.592
+        },
+        {
+          "element": "Nb",
+          "at": 0.306,
+          "wt": 0.493
+        },
+        {
+          "element": "Al",
+          "at": 1.054,
+          "wt": 0.493
+        },
+        {
+          "element": "Ti",
+          "at": 0.178,
+          "wt": 0.148
+        },
+        {
+          "element": "C",
+          "at": 0.473,
+          "wt": 0.099
+        },
+        {
+          "element": "B",
+          "at": 0.042,
+          "wt": 0.008
+        }
+      ]
+    },
+    "property": "Viscosity",
+    "unit": "mPa·s",
+    "phase": "Liquid",
+    "correlation_type": "arrhenius: eta(T) = eta_0 * exp(E_A / (R * T))",
+    "parameters": {
+      "eta_0": {
+        "value": 0.00973,
+        "unit": "mPa·s"
+      },
+      "E_A": {
+        "value": 89000,
+        "unit": "J/mol"
+      },
+      "T_L": {
+        "value": 1581,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": 1571,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": 1760,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "eta": {
+        "values": [],
+        "unit": "mPa·s"
+      },
+      "eta_std": {
+        "values": [],
+        "unit": "mPa·s"
+      }
+    },
+    "reference": {
+      "authors": "Y. Watanabe, C. Koyama, T. Ishikawa, P.-F. Paradis",
+      "title": "Thermophysical Property Measurements of Liquid Nickel-Based Alloys by an Electrostatic Levitator",
+      "journal": "International Journal of Microgravity Science and Application",
+      "year": 2025,
+      "doi": "10.15011/jasma.42.420101",
+      "ris": "TY  - JOUR\nAU  - Watanabe, Y.\nAU  - Koyama, C.\nAU  - Ishikawa, T.\nAU  - Paradis, P.-F.\nTI  - Thermophysical Property Measurements of Liquid Nickel-Based Alloys by an Electrostatic Levitator\nJO  - International Journal of Microgravity Science and Application\nPY  - 2025\nVL  - 42\nSP  - 420101\nDO  - 10.15011/jasma.42.420101\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation; data verification",
+        "corresponding": true,
+        "date_added": "2026-12-04"
+      }
+    ],
+    "verified": true,
+    "data_type": "experimental",
+    "method": {
+      "technique": "ESL, Oscillating Drop",
+      "atmosphere": "vacuum"
+    },
+    "notes": ""
+  },
+  "Ni_HastelloyC276_Watanabe_2025": {
+    "id": "Ni_HastelloyC276_Watanabe_2025",
+    "base_element": "Ni",
+    "alloy_system": "Ni-Cr-Mo-Fe-Co-W-Mn-Cu-V-Si-C",
+    "composition": {
+      "label": "Hastelloy C-276",
+      "components": [
+        {
+          "element": "Ni",
+          "at": 59.363,
+          "wt": 55.642
+        },
+        {
+          "element": "Cr",
+          "at": 18.81,
+          "wt": 15.619
+        },
+        {
+          "element": "Mo",
+          "at": 10.193,
+          "wt": 15.619
+        },
+        {
+          "element": "Fe",
+          "at": 5.473,
+          "wt": 4.881
+        },
+        {
+          "element": "W",
+          "at": 1.33,
+          "wt": 3.905
+        },
+        {
+          "element": "Co",
+          "at": 2.593,
+          "wt": 2.44
+        },
+        {
+          "element": "Mn",
+          "at": 1.113,
+          "wt": 0.976
+        },
+        {
+          "element": "Cu",
+          "at": 0.481,
+          "wt": 0.488
+        },
+        {
+          "element": "V",
+          "at": 0.42,
+          "wt": 0.342
+        },
+        {
+          "element": "Si",
+          "at": 0.174,
+          "wt": 0.078
+        },
+        {
+          "element": "C",
+          "at": 0.051,
+          "wt": 0.01
+        }
+      ]
+    },
+    "property": "Viscosity",
+    "unit": "mPa·s",
+    "phase": "Liquid",
+    "correlation_type": "arrhenius: eta(T) = eta_0 * exp(E_A / (R * T))",
+    "parameters": {
+      "eta_0": {
+        "value": 0.000135,
+        "unit": "mPa·s"
+      },
+      "E_A": {
+        "value": 154500,
+        "unit": "J/mol"
+      },
+      "T_L": {
+        "value": 1620,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": 1587,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": 1760,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "eta": {
+        "values": [],
+        "unit": "mPa·s"
+      },
+      "eta_std": {
+        "values": [],
+        "unit": "mPa·s"
+      }
+    },
+    "reference": {
+      "authors": "Y. Watanabe, C. Koyama, T. Ishikawa, P.-F. Paradis",
+      "title": "Thermophysical Property Measurements of Liquid Nickel-Based Alloys by an Electrostatic Levitator",
+      "journal": "International Journal of Microgravity Science and Application",
+      "year": 2025,
+      "doi": "10.15011/jasma.42.420101",
+      "ris": "TY  - JOUR\nAU  - Watanabe, Y.\nAU  - Koyama, C.\nAU  - Ishikawa, T.\nAU  - Paradis, P.-F.\nTI  - Thermophysical Property Measurements of Liquid Nickel-Based Alloys by an Electrostatic Levitator\nJO  - International Journal of Microgravity Science and Application\nPY  - 2025\nVL  - 42\nSP  - 420101\nDO  - 10.15011/jasma.42.420101\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation; data verification",
+        "corresponding": true,
+        "date_added": "2026-12-04"
+      }
+    ],
+    "verified": true,
+    "data_type": "experimental",
+    "method": {
+      "technique": "ESL, Oscillating Drop",
+      "atmosphere": "vacuum"
+    },
+    "notes": ""
+  },
+  "Co_Pure_Co_Watanabe_2025": {
+    "id": "Co_Pure_Co_Watanabe_2025",
+    "base_element": "Co",
+    "alloy_system": "Co",
+    "composition": {
+      "label": "Co",
+      "components": [
+        {
+          "element": "Co",
+          "at": 100.0,
+          "wt": 100.0
+        }
+      ]
+    },
+    "property": "Viscosity",
+    "unit": "mPa·s",
+    "phase": "Liquid",
+    "correlation_type": "arrhenius: eta(T) = eta_0 * exp(E_A / (R * T))",
+    "parameters": {
+      "eta_0": {
+        "value": 0.613,
+        "unit": "mPa·s"
+      },
+      "E_A": {
+        "value": 31400,
+        "unit": "J/mol"
+      },
+      "T_L": {
+        "value": 1768,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": 1716,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": 1955,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "eta": {
+        "values": [],
+        "unit": "mPa·s"
+      },
+      "eta_std": {
+        "values": [],
+        "unit": "mPa·s"
+      }
+    },
+    "reference": {
+      "authors": "M. Watanabe, Y. Watanabe, T. Ishikawa, C. Koyama",
+      "title": "Thermophysical properties of Co–Si melts measured by an electrostatic levitation technique",
+      "journal": "Thermochimica Acta",
+      "year": 2025,
+      "doi": "10.1016/j.tca.2025.179976",
+      "ris": "TY  - JOUR\nAU  - Watanabe, M.\nAU  - Watanabe, Y.\nAU  - Ishikawa, T.\nAU  - Koyama, C.\nTI  - Thermophysical properties of Co–Si melts measured by an electrostatic levitation technique\nJO  - Thermochimica Acta\nPY  - 2025\nVL  - 747\nSP  - 179976\nDO  - 10.1016/j.tca.2025.179976\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation; data verification",
+        "corresponding": true,
+        "date_added": "2026-12-04"
+      }
+    ],
+    "verified": true,
+    "data_type": "experimental",
+    "method": {
+      "technique": "ESL, Oscillating Drop",
+      "atmosphere": "Vacuum (1e-4 Pa)"
+    },
+    "notes": ""
+  },
+  "Co_Co66Si34_Watanabe_2025": {
+    "id": "Co_Co66Si34_Watanabe_2025",
+    "base_element": "Co",
+    "alloy_system": "Co-Si",
+    "composition": {
+      "label": "Co66Si34",
+      "components": [
+        {
+          "element": "Co",
+          "at": 66,
+          "wt": 80.29
+        },
+        {
+          "element": "Si",
+          "at": 34,
+          "wt": 19.71
+        }
+      ]
+    },
+    "property": "Viscosity",
+    "unit": "mPa·s",
+    "phase": "Liquid",
+    "correlation_type": "arrhenius: eta(T) = eta_0 * exp(E_A / (R * T))",
+    "parameters": {
+      "eta_0": {
+        "value": 0.048,
+        "unit": "mPa·s"
+      },
+      "E_A": {
+        "value": 66900,
+        "unit": "J/mol"
+      },
+      "T_L": {
+        "value": 1602,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": 1451,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": 1827,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "eta": {
+        "values": [],
+        "unit": "mPa·s"
+      },
+      "eta_std": {
+        "values": [],
+        "unit": "mPa·s"
+      }
+    },
+    "reference": {
+      "authors": "M. Watanabe, Y. Watanabe, T. Ishikawa, C. Koyama",
+      "title": "Thermophysical properties of Co–Si melts measured by an electrostatic levitation technique",
+      "journal": "Thermochimica Acta",
+      "year": 2025,
+      "doi": "10.1016/j.tca.2025.179976",
+      "ris": "TY  - JOUR\nAU  - Watanabe, M.\nAU  - Watanabe, Y.\nAU  - Ishikawa, T.\nAU  - Koyama, C.\nTI  - Thermophysical properties of Co–Si melts measured by an electrostatic levitation technique\nJO  - Thermochimica Acta\nPY  - 2025\nVL  - 747\nSP  - 179976\nDO  - 10.1016/j.tca.2025.179976\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation; data verification",
+        "corresponding": true,
+        "date_added": "2026-12-04"
+      }
+    ],
+    "verified": true,
+    "data_type": "experimental",
+    "method": {
+      "technique": "ESL, Oscillating Drop",
+      "atmosphere": "Vacuum (1e-4 Pa)"
+    },
+    "notes": ""
+  },
+  "Co_Co50Si50_Watanabe_2025": {
+    "id": "Co_Co50Si50_Watanabe_2025",
+    "base_element": "Co",
+    "alloy_system": "Co-Si",
+    "composition": {
+      "label": "Co50Si50",
+      "components": [
+        {
+          "element": "Co",
+          "at": 50,
+          "wt": 67.72
+        },
+        {
+          "element": "Si",
+          "at": 50,
+          "wt": 32.28
+        }
+      ]
+    },
+    "property": "Viscosity",
+    "unit": "mPa·s",
+    "phase": "Liquid",
+    "correlation_type": "arrhenius: eta(T) = eta_0 * exp(E_A / (R * T))",
+    "parameters": {
+      "eta_0": {
+        "value": 0.002,
+        "unit": "mPa·s"
+      },
+      "E_A": {
+        "value": 104000,
+        "unit": "J/mol"
+      },
+      "T_L": {
+        "value": 1731,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": 1446,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": 1921,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "eta": {
+        "values": [],
+        "unit": "mPa·s"
+      },
+      "eta_std": {
+        "values": [],
+        "unit": "mPa·s"
+      }
+    },
+    "reference": {
+      "authors": "M. Watanabe, Y. Watanabe, T. Ishikawa, C. Koyama",
+      "title": "Thermophysical properties of Co–Si melts measured by an electrostatic levitation technique",
+      "journal": "Thermochimica Acta",
+      "year": 2025,
+      "doi": "10.1016/j.tca.2025.179976",
+      "ris": "TY  - JOUR\nAU  - Watanabe, M.\nAU  - Watanabe, Y.\nAU  - Ishikawa, T.\nAU  - Koyama, C.\nTI  - Thermophysical properties of Co–Si melts measured by an electrostatic levitation technique\nJO  - Thermochimica Acta\nPY  - 2025\nVL  - 747\nSP  - 179976\nDO  - 10.1016/j.tca.2025.179976\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation; data verification",
+        "corresponding": true,
+        "date_added": "2026-12-04"
+      }
+    ],
+    "verified": true,
+    "data_type": "experimental",
+    "method": {
+      "technique": "ESL, Oscillating Drop",
+      "atmosphere": "Vacuum (1e-4 Pa)"
+    },
+    "notes": ""
+  },
+  "Si_Co33Si67_Watanabe_2025": {
+    "id": "Si_Co33Si67_Watanabe_2025",
+    "base_element": "Si",
+    "alloy_system": "Si-Co",
+    "composition": {
+      "label": "Co33Si67",
+      "components": [
+        {
+          "element": "Co",
+          "at": 33,
+          "wt": 50.82
+        },
+        {
+          "element": "Si",
+          "at": 67,
+          "wt": 49.18
+        }
+      ]
+    },
+    "property": "Viscosity",
+    "unit": "mPa·s",
+    "phase": "Liquid",
+    "correlation_type": "arrhenius: eta(T) = eta_0 * exp(E_A / (R * T))",
+    "parameters": {
+      "eta_0": {
+        "value": 0.034,
+        "unit": "mPa·s"
+      },
+      "E_A": {
+        "value": 50100,
+        "unit": "J/mol"
+      },
+      "T_L": {
+        "value": 1596,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": 1451,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": 1827,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "eta": {
+        "values": [],
+        "unit": "mPa·s"
+      },
+      "eta_std": {
+        "values": [],
+        "unit": "mPa·s"
+      }
+    },
+    "reference": {
+      "authors": "M. Watanabe, Y. Watanabe, T. Ishikawa, C. Koyama",
+      "title": "Thermophysical properties of Co–Si melts measured by an electrostatic levitation technique",
+      "journal": "Thermochimica Acta",
+      "year": 2025,
+      "doi": "10.1016/j.tca.2025.179976",
+      "ris": "TY  - JOUR\nAU  - Watanabe, M.\nAU  - Watanabe, Y.\nAU  - Ishikawa, T.\nAU  - Koyama, C.\nTI  - Thermophysical properties of Co–Si melts measured by an electrostatic levitation technique\nJO  - Thermochimica Acta\nPY  - 2025\nVL  - 747\nSP  - 179976\nDO  - 10.1016/j.tca.2025.179976\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation; data verification",
+        "corresponding": true,
+        "date_added": "2026-12-04"
+      }
+    ],
+    "verified": true,
+    "data_type": "experimental",
+    "method": {
+      "technique": "ESL, Oscillating Drop",
+      "atmosphere": "Vacuum (1e-4 Pa)"
+    },
+    "notes": ""
+  },
+  "Fe_Fe75Cu25_Seimiya_2024": {
+    "id": "Fe_Fe75Cu25_Seimiya_2024",
+    "base_element": "Fe",
+    "alloy_system": "Fe-Cu",
+    "composition": {
+      "label": "Fe–25at%Cu",
+      "components": [
+        {
+          "element": "Fe",
+          "at": 75,
+          "wt": 72.5
+        },
+        {
+          "element": "Cu",
+          "at": 25,
+          "wt": 27.5
+        }
+      ]
+    },
+    "property": "Viscosity",
+    "unit": "mPa·s",
+    "phase": "Liquid",
+    "correlation_type": "arrhenius: eta(T) = eta_0 * exp(E_A / (R * T))",
+    "parameters": {
+      "eta_0": {
+        "value": 0.1218,
+        "unit": "mPa·s"
+      },
+      "E_A": {
+        "value": 53508,
+        "unit": "J/mol"
+      },
+      "T_L": {
+        "value": 1726,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "eta": {
+        "values": [],
+        "unit": "mPa·s"
+      },
+      "eta_std": {
+        "values": [],
+        "unit": "mPa·s"
+      }
+    },
+    "reference": {
+      "authors": "Y. Seimiya, H. Kobatake, K. Tono-oka, R. Sugahara, S. Kurosawa, S. Shiratori, K. Sugioka, T. Ishikawa, C. Koyama, Y. Watanabe, R. Shimonishi, S. Ozawa",
+      "title": "Thermophysical Properties of Molten Fe–Cu Alloy Measured Using the Electrostatic Levitation Furnace Aboard the International Space Station (ISS-ELF) under Microgravity Conditions",
+      "journal": "ISIJ International",
+      "year": 2024,
+      "doi": "10.2355/isijinternational.ISIJINT-2024-277",
+      "ris": "TY  - JOUR\nAU  - Seimiya, Y.\nAU  - Kobatake, H.\nAU  - Tono-oka, K.\nAU  - Sugahara, R.\nAU  - Kurosawa, S.\nAU  - Shiratori, S.\nAU  - Sugioka, K.\nAU  - Ishikawa, T.\nAU  - Koyama, C.\nAU  - Watanabe, Y.\nAU  - Shimonishi, R.\nAU  - Ozawa, S.\nTI  - Thermophysical Properties of Molten Fe–Cu Alloy Measured Using the Electrostatic Levitation Furnace Aboard the International Space Station (ISS-ELF) under Microgravity Conditions\nJO  - ISIJ International\nPY  - 2024\nVL  - 64\nSP  - 2253\nEP  - 2261\nDO  - 10.2355/isijinternational.ISIJINT-2024-277\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation; data verification",
+        "corresponding": true,
+        "date_added": "2026-12-04"
+      }
+    ],
+    "verified": true,
+    "data_type": "experimental",
+    "method": {
+      "technique": "ESL (ISS-ELF, microgravity)",
+      "atmosphere": "Ar–H2"
+    },
+    "notes": ""
+  },
+  "Fe_Fe50Cu50_Seimiya_2024": {
+    "id": "Fe_Fe50Cu50_Seimiya_2024",
+    "base_element": "Fe",
+    "alloy_system": "Fe-Cu",
+    "composition": {
+      "label": "Fe–50at%Cu",
+      "components": [
+        {
+          "element": "Fe",
+          "at": 50,
+          "wt": 46.77
+        },
+        {
+          "element": "Cu",
+          "at": 50,
+          "wt": 53.23
+        }
+      ]
+    },
+    "property": "Viscosity",
+    "unit": "mPa·s",
+    "phase": "Liquid",
+    "correlation_type": "arrhenius: eta(T) = eta_0 * exp(E_A / (R * T))",
+    "parameters": {
+      "eta_0": {
+        "value": 0.1807,
+        "unit": "mPa·s"
+      },
+      "E_A": {
+        "value": 43673,
+        "unit": "J/mol"
+      },
+      "T_L": {
+        "value": 1714,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "eta": {
+        "values": [],
+        "unit": "mPa·s"
+      },
+      "eta_std": {
+        "values": [],
+        "unit": "mPa·s"
+      }
+    },
+    "reference": {
+      "authors": "Y. Seimiya, H. Kobatake, K. Tono-oka, R. Sugahara, S. Kurosawa, S. Shiratori, K. Sugioka, T. Ishikawa, C. Koyama, Y. Watanabe, R. Shimonishi, S. Ozawa",
+      "title": "Thermophysical Properties of Molten Fe–Cu Alloy Measured Using the Electrostatic Levitation Furnace Aboard the International Space Station (ISS-ELF) under Microgravity Conditions",
+      "journal": "ISIJ International",
+      "year": 2024,
+      "doi": "10.2355/isijinternational.ISIJINT-2024-277",
+      "ris": "TY  - JOUR\nAU  - Seimiya, Y.\nAU  - Kobatake, H.\nAU  - Tono-oka, K.\nAU  - Sugahara, R.\nAU  - Kurosawa, S.\nAU  - Shiratori, S.\nAU  - Sugioka, K.\nAU  - Ishikawa, T.\nAU  - Koyama, C.\nAU  - Watanabe, Y.\nAU  - Shimonishi, R.\nAU  - Ozawa, S.\nTI  - Thermophysical Properties of Molten Fe–Cu Alloy Measured Using the Electrostatic Levitation Furnace Aboard the International Space Station (ISS-ELF) under Microgravity Conditions\nJO  - ISIJ International\nPY  - 2024\nVL  - 64\nSP  - 2253\nEP  - 2261\nDO  - 10.2355/isijinternational.ISIJINT-2024-277\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation; data verification",
+        "corresponding": true,
+        "date_added": "2026-12-04"
+      }
+    ],
+    "verified": true,
+    "data_type": "experimental",
+    "method": {
+      "technique": "ESL (ISS-ELF, microgravity)",
+      "atmosphere": "Ar–H2"
+    },
+    "notes": ""
+  },
+  "Fe_Fe19wtSi_Hu_2025": {
+    "id": "Fe_Fe19wtSi_Hu_2025",
+    "base_element": "Fe",
+    "alloy_system": "Fe-Si",
+    "composition": {
+      "label": "Fe-19 wt% Si (eutectic)",
+      "components": [
+        {
+          "element": "Fe",
+          "at": 68.19,
+          "wt": 81
+        },
+        {
+          "element": "Si",
+          "at": 31.81,
+          "wt": 19
+        }
+      ]
+    },
+    "property": "Viscosity",
+    "unit": "mPa·s",
+    "phase": "Liquid",
+    "correlation_type": "arrhenius: eta(T) = eta_0 * exp(E_A / (R * T))",
+    "parameters": {
+      "eta_0": {
+        "value": 1.7308,
+        "unit": "mPa·s"
+      },
+      "E_A": {
+        "value": 34900,
+        "unit": "J/mol"
+      },
+      "T_L": {
+        "value": 1475,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "eta": {
+        "values": [],
+        "unit": "mPa·s"
+      },
+      "eta_std": {
+        "values": [],
+        "unit": "mPa·s"
+      }
+    },
+    "reference": {
+      "authors": "L. Hu, W.J. Xie, Z.X. Wan, Q.C. Zhong, Y.H. Jing, H.P. Wang",
+      "title": "Space station based experimental research on thermophysical properties and solidification mechanisms of Fe-19%Si alloy",
+      "journal": "Review of Materials Research",
+      "year": 2025,
+      "doi": "10.1016/j.revmat.2025.100005",
+      "ris": "TY  - JOUR\nAU  - Hu, L.\nAU  - Xie, W.J.\nAU  - Wan, Z.X.\nAU  - Zhong, Q.C.\nAU  - Jing, Y.H.\nAU  - Wang, H.P.\nTI  - Space station based experimental research on thermophysical properties and solidification mechanisms of Fe-19%Si alloy\nJO  - Review of Materials Research\nPY  - 2025\nVL  - 1\nSP  - 100005\nDO  - 10.1016/j.revmat.2025.100005\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation; data verification",
+        "corresponding": true,
+        "date_added": "2026-12-04"
+      }
+    ],
+    "verified": true,
+    "data_type": "experimental",
+    "method": {
+      "technique": "ESL (ground-based), Oscillating Drop",
+      "atmosphere": "not stated (ESL, vacuum)"
+    },
+    "notes": ""
+  }
+}

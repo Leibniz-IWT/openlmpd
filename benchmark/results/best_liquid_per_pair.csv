@@ -1,0 +1,38 @@
+pair,selected,identical_databases,basis,rmse_basis
+Ag-Al,AgAl-95Lim-LB,AgAl-95Lim-LB,binary data,0.05362
+Ag-Cu,AgCu-04Wit-LB,AgCu-04Wit-LB,binary data,0.03051
+Al-Au,AlAu-87Mur-LB,AlAu-87Mur-LB,binary data,0.02752
+Al-Cu,AlCu-04Wit,AlCu-04Wit,binary data,0.04451
+Al-Fe,AlFe-18Zie,AlFe-18Zie; AlFe-23Ila,ternary data: Al-Fe-Si,0.09919
+Al-Nb,AlNb-09Wit,AlNb-09Wit,ternary data: Al-Nb-Ti,0.06693
+Al-Ni,AlNi-04Oht,AlNi-04Oht,multicomponent alloy: Zr_Vit106a_Terebenec_2026,0.02139
+Al-Si,COST507,COST507; mc_al_v2036-utf; AlSi-14Lia; AlSi-97Feu-LB,binary data,0.03389
+Al-Ta,AlTa-90Kat,AlTa-90Kat,ternary data: Al-Ta-Ti,0.12261
+Al-Ti,AlTi-24Lia,AlTi-24Lia,binary data,0.07666
+Al-V,AlV-17Kro,AlV-17Kro; AlV-18Ber; AlV-23Wan; AlV-24Li,binary data,0.08687
+Al-Zr,AlZr-01Wan,AlZr-01Wan,multicomponent alloy: Zr_Vit106a_Terebenec_2026,0.02139
+Au-Cu,AuCu-98Sun-LB,AuCu-98Sun-LB,binary data,0.05737
+Co-Cu,CoCu-80Has,CoCu-80Has; CoCu-97Oht,binary data,0.02824
+Co-Fe,CoFe-17Wan,CoFe-17Wan,binary data,0.09272
+Co-Mo,CoMo-99Dav-alt,CoMo-99Dav-alt; CoMo-99Dav,binary data,0.04295
+Co-Ni,mc_ni_v2036,mc_ni_v2036; mc_fe_pycalphad; CoNi-87Fer-LB,binary data,0.03914
+Co-Si,CoSi-06Zha,CoSi-06Zha,binary data,0.05765
+Cu-Fe,CuFe-87Jan,CuFe-87Jan,binary data,0.06216
+Cu-Nb,mc_ni_v2036,mc_ni_v2036; mc_fe_pycalphad,multicomponent alloy: Zr_Vit106a_Terebenec_2026,0.02139
+Cu-Ni,CuNi-89Sri,CuNi-89Sri,binary data,0.02144
+Cu-Sn,CuSn-96Shi-SGSOL,CuSn-96Shi-SGSOL,binary data,0.00948
+Cu-Zr,CuZr-06Wan,CuZr-06Wan,binary data,0.02503
+Fe-Ni,FeNi-19Ohn,FeNi-19Ohn,binary data,0.15262
+Fe-Si,COST507,COST507,binary data,0.19556
+Fe-Sn,FeSn-10Hua,FeSn-10Hua,multicomponent alloy: Ni_Ni85Cu5Fe5Sn5_Chang_2012,0.07507
+Nb-Ni,NbNi-04Jou,NbNi-04Jou,multicomponent alloy: Zr_Vit106a_Terebenec_2026,0.02139
+Nb-Ti,COST507,COST507; mc_fe_pycalphad; NbTi-16Yan; NbTi-98Sau,ternary data: Al-Nb-Ti,0.06693
+Nb-Zr,mc_ni_v2036,mc_ni_v2036; NbZr-91Fer-LB,multicomponent alloy: Zr_Vit106a_Terebenec_2026,0.02139
+Ni-Si,NiSi-19Tan,NiSi-19Tan,binary data,0.04862
+Ni-Sn,NiSn-03Mie,NiSn-03Mie; NiSn-05Liu; NiSn-99Gho,multicomponent alloy: Ni_Ni85Cu5Fe5Sn5_Chang_2012,0.07507
+Ni-W,mc_ni_v2036,mc_ni_v2036; mc_fe_pycalphad; NiW-08Pop; NiW-86Fer-LB,binary data,0.03444
+Ni-Zr,mc_ni_v2036,mc_ni_v2036; NiZr-07Wan,binary data,0.28718
+Pt-Zr,PtZr-10Gao,PtZr-10Gao,binary data,0.01421
+Sn-Zr,SnZr-19Laf,SnZr-19Laf,binary data,0.01601
+Ta-Ti,COST507,COST507; TaTi-98Sau-LB,ternary data: Al-Ta-Ti,0.12261
+Ti-V,TiV-90Sau,TiV-90Sau,binary data,0.07895

@@ -1,0 +1,42 @@
+{
+  "title": "OpenLMPD: Open Liquid Metals Property Database",
+  "description": "Curated, machine-readable database of thermophysical properties of liquid metals and alloys, and a digital workflow for the surface tension of liquid alloys in process modeling. Core property is surface tension, mainly from containerless methods (electromagnetic and electrostatic levitation, free-falling droplets, microgravity experiments); liquid density, molar volume and viscosity are included as demonstrators. With a pycalphad-based implementation of the Butler equation, the complete benchmark of the Butler equation with CALPHAD descriptions of the liquid (SGTE binary datasets, COST 507, MatCalc open databases), and the OpenLMPD liquid set: one selected liquid description for each of 37 binary pairs as one TDB file.",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Souza Santiago, Carolina",
+      "affiliation": "University of Bremen",
+      "orcid": "0000-0002-5362-025X"
+    },
+    {
+      "name": "Al-Osman, Mariam",
+      "affiliation": "University of Bremen"
+    },
+    {
+      "name": "Ellendt, Nils",
+      "affiliation": "University of Bremen",
+      "orcid": "0000-0001-7242-8063"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "surface tension",
+    "density",
+    "viscosity",
+    "liquid metals",
+    "containerless processing",
+    "CALPHAD",
+    "Butler equation",
+    "pycalphad",
+    "process modeling",
+    "thermodynamic database"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://openlmpd.uni-bremen.de",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ],
+  "version": "1.0"
+}

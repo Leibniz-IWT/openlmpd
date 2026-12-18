@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+venv*/
+node_modules/
+*.log
+_to_delete/
+benchmark/results/openlmpd_liquid_selected.tdb

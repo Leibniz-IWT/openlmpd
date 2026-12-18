@@ -1,0 +1,4650 @@
+{
+  "Ag_Pure_Silver_Iida_1988": {
+    "id": "Ag_Pure_Silver_Iida_1988",
+    "base_element": "Ag",
+    "alloy_system": "Ag",
+    "composition": {
+      "label": "Ag",
+      "components": [
+        {
+          "element": "Ag",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 11.6,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 9.8e-05,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 1235,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Al_Pure_Aluminum_Iida_1988": {
+    "id": "Al_Pure_Aluminum_Iida_1988",
+    "base_element": "Al",
+    "alloy_system": "Al",
+    "composition": {
+      "label": "Al",
+      "components": [
+        {
+          "element": "Al",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 11.3,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 0.00015,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 933,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "As_Pure_Arsenic_Iida_1988": {
+    "id": "As_Pure_Arsenic_Iida_1988",
+    "base_element": "As",
+    "alloy_system": "As",
+    "composition": {
+      "label": "As",
+      "components": [
+        {
+          "element": "As",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 14.4,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 0.0001,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 1090,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Au_Pure_Gold_Iida_1988": {
+    "id": "Au_Pure_Gold_Iida_1988",
+    "base_element": "Au",
+    "alloy_system": "Au",
+    "composition": {
+      "label": "Au",
+      "components": [
+        {
+          "element": "Au",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 11.3,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 6.9e-05,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 1337,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Ba_Pure_Barium_Iida_1988": {
+    "id": "Ba_Pure_Barium_Iida_1988",
+    "base_element": "Ba",
+    "alloy_system": "Ba",
+    "composition": {
+      "label": "Ba",
+      "components": [
+        {
+          "element": "Ba",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 41.4,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 8.1e-05,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 1000,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Be_Pure_Beryllium_Iida_1988": {
+    "id": "Be_Pure_Beryllium_Iida_1988",
+    "base_element": "Be",
+    "alloy_system": "Be",
+    "composition": {
+      "label": "Be",
+      "components": [
+        {
+          "element": "Be",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 5.33,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 7.1e-05,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 1560,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Bi_Pure_Bismuth_Iida_1988": {
+    "id": "Bi_Pure_Bismuth_Iida_1988",
+    "base_element": "Bi",
+    "alloy_system": "Bi",
+    "composition": {
+      "label": "Bi",
+      "components": [
+        {
+          "element": "Bi",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 20.8,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 0.000117,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 544,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Ca_Pure_Calcium_Iida_1988": {
+    "id": "Ca_Pure_Calcium_Iida_1988",
+    "base_element": "Ca",
+    "alloy_system": "Ca",
+    "composition": {
+      "label": "Ca",
+      "components": [
+        {
+          "element": "Ca",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 29.5,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 0.00016,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 1115,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Cd_Pure_Cadmium_Iida_1988": {
+    "id": "Cd_Pure_Cadmium_Iida_1988",
+    "base_element": "Cd",
+    "alloy_system": "Cd",
+    "composition": {
+      "label": "Cd",
+      "components": [
+        {
+          "element": "Cd",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 14,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 0.00015,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 594,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Ce_Pure_Cerium_Iida_1988": {
+    "id": "Ce_Pure_Cerium_Iida_1988",
+    "base_element": "Ce",
+    "alloy_system": "Ce",
+    "composition": {
+      "label": "Ce",
+      "components": [
+        {
+          "element": "Ce",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 20.9,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 3.4e-05,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 1071,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Co_Pure_Cobalt_Iida_1988": {
+    "id": "Co_Pure_Cobalt_Iida_1988",
+    "base_element": "Co",
+    "alloy_system": "Co",
+    "composition": {
+      "label": "Co",
+      "components": [
+        {
+          "element": "Co",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 7.6,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 0.00014,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 1768,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Cr_Pure_Chromium_Iida_1988": {
+    "id": "Cr_Pure_Chromium_Iida_1988",
+    "base_element": "Cr",
+    "alloy_system": "Cr",
+    "composition": {
+      "label": "Cr",
+      "components": [
+        {
+          "element": "Cr",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 8.27,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 0.00011,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 2180,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Cs_Pure_Cesium_Iida_1988": {
+    "id": "Cs_Pure_Cesium_Iida_1988",
+    "base_element": "Cs",
+    "alloy_system": "Cs",
+    "composition": {
+      "label": "Cs",
+      "components": [
+        {
+          "element": "Cs",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 72.2,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 0.00031,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 301,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Cu_Pure_Copper_Iida_1988": {
+    "id": "Cu_Pure_Copper_Iida_1988",
+    "base_element": "Cu",
+    "alloy_system": "Cu",
+    "composition": {
+      "label": "Cu",
+      "components": [
+        {
+          "element": "Cu",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 7.94,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 0.0001,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 1358,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Fe_Pure_Iron_Iida_1988": {
+    "id": "Fe_Pure_Iron_Iida_1988",
+    "base_element": "Fe",
+    "alloy_system": "Fe",
+    "composition": {
+      "label": "Fe",
+      "components": [
+        {
+          "element": "Fe",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 7.94,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 0.00013,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 1811,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Ga_Pure_Gallium_Iida_1988": {
+    "id": "Ga_Pure_Gallium_Iida_1988",
+    "base_element": "Ga",
+    "alloy_system": "Ga",
+    "composition": {
+      "label": "Ga",
+      "components": [
+        {
+          "element": "Ga",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 11.4,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 9.2e-05,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 303,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Ge_Pure_Germanium_Iida_1988": {
+    "id": "Ge_Pure_Germanium_Iida_1988",
+    "base_element": "Ge",
+    "alloy_system": "Ge",
+    "composition": {
+      "label": "Ge",
+      "components": [
+        {
+          "element": "Ge",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 13.2,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 8.9e-05,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 1211,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Hf_Pure_Hafnium_Iida_1988": {
+    "id": "Hf_Pure_Hafnium_Iida_1988",
+    "base_element": "Hf",
+    "alloy_system": "Hf",
+    "composition": {
+      "label": "Hf",
+      "components": [
+        {
+          "element": "Hf",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 14.9,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 5.3e-05,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 2506,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Hg_Pure_Mercury_Iida_1988": {
+    "id": "Hg_Pure_Mercury_Iida_1988",
+    "base_element": "Hg",
+    "alloy_system": "Hg",
+    "composition": {
+      "label": "Hg",
+      "components": [
+        {
+          "element": "Hg",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 14.65,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 0.000177,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 234,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "In_Pure_Indium_Iida_1988": {
+    "id": "In_Pure_Indium_Iida_1988",
+    "base_element": "In",
+    "alloy_system": "In",
+    "composition": {
+      "label": "In",
+      "components": [
+        {
+          "element": "In",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 16.3,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 9.7e-05,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 430,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Ir_Pure_Iridium_Iida_1988": {
+    "id": "Ir_Pure_Iridium_Iida_1988",
+    "base_element": "Ir",
+    "alloy_system": "Ir",
+    "composition": {
+      "label": "Ir",
+      "components": [
+        {
+          "element": "Ir",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 9.61,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": null,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 2719,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "K_Pure_Potassium_Iida_1988": {
+    "id": "K_Pure_Potassium_Iida_1988",
+    "base_element": "K",
+    "alloy_system": "K",
+    "composition": {
+      "label": "K",
+      "components": [
+        {
+          "element": "K",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 47.1,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 0.00029,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 336,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "La_Pure_Lanthanum_Iida_1988": {
+    "id": "La_Pure_Lanthanum_Iida_1988",
+    "base_element": "La",
+    "alloy_system": "La",
+    "composition": {
+      "label": "La",
+      "components": [
+        {
+          "element": "La",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 23.3,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 4e-05,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 1193,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Li_Pure_Lithium_Iida_1988": {
+    "id": "Li_Pure_Lithium_Iida_1988",
+    "base_element": "Li",
+    "alloy_system": "Li",
+    "composition": {
+      "label": "Li",
+      "components": [
+        {
+          "element": "Li",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 13.4,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 0.00019,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 453,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Mg_Pure_Magnesium_Iida_1988": {
+    "id": "Mg_Pure_Magnesium_Iida_1988",
+    "base_element": "Mg",
+    "alloy_system": "Mg",
+    "composition": {
+      "label": "Mg",
+      "components": [
+        {
+          "element": "Mg",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 15.3,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 0.00016,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 923,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Mn_Pure_Manganese_Iida_1988": {
+    "id": "Mn_Pure_Manganese_Iida_1988",
+    "base_element": "Mn",
+    "alloy_system": "Mn",
+    "composition": {
+      "label": "Mn",
+      "components": [
+        {
+          "element": "Mn",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 9.54,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 0.00016,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 1519,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Mo_Pure_Molybdenum_Iida_1988": {
+    "id": "Mo_Pure_Molybdenum_Iida_1988",
+    "base_element": "Mo",
+    "alloy_system": "Mo",
+    "composition": {
+      "label": "Mo",
+      "components": [
+        {
+          "element": "Mo",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 10.3,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 5.3e-05,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 2896,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Na_Pure_Sodium_Iida_1988": {
+    "id": "Na_Pure_Sodium_Iida_1988",
+    "base_element": "Na",
+    "alloy_system": "Na",
+    "composition": {
+      "label": "Na",
+      "components": [
+        {
+          "element": "Na",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 24.8,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 0.000254,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 371,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Nb_Pure_Niobium_Iida_1988": {
+    "id": "Nb_Pure_Niobium_Iida_1988",
+    "base_element": "Nb",
+    "alloy_system": "Nb",
+    "composition": {
+      "label": "Nb",
+      "components": [
+        {
+          "element": "Nb",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 11.9,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 5.1e-05,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 2750,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Nd_Pure_Neodymium_Iida_1988": {
+    "id": "Nd_Pure_Neodymium_Iida_1988",
+    "base_element": "Nd",
+    "alloy_system": "Nd",
+    "composition": {
+      "label": "Nd",
+      "components": [
+        {
+          "element": "Nd",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 21.6,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 7.9e-05,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 1297,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Ni_Pure_Nickel_Iida_1988": {
+    "id": "Ni_Pure_Nickel_Iida_1988",
+    "base_element": "Ni",
+    "alloy_system": "Ni",
+    "composition": {
+      "label": "Ni",
+      "components": [
+        {
+          "element": "Ni",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 7.43,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 0.000151,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 1728,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Os_Pure_Osmium_Iida_1988": {
+    "id": "Os_Pure_Osmium_Iida_1988",
+    "base_element": "Os",
+    "alloy_system": "Os",
+    "composition": {
+      "label": "Os",
+      "components": [
+        {
+          "element": "Os",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 9.46,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": null,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 3306,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Pb_Pure_Lead_Iida_1988": {
+    "id": "Pb_Pure_Lead_Iida_1988",
+    "base_element": "Pb",
+    "alloy_system": "Pb",
+    "composition": {
+      "label": "Pb",
+      "components": [
+        {
+          "element": "Pb",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 19.42,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 0.000124,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 600,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Pd_Pure_Palladium_Iida_1988": {
+    "id": "Pd_Pure_Palladium_Iida_1988",
+    "base_element": "Pd",
+    "alloy_system": "Pd",
+    "composition": {
+      "label": "Pd",
+      "components": [
+        {
+          "element": "Pd",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 10.14,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 0.000117,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 1828,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Pr_Pure_Praseodymium_Iida_1988": {
+    "id": "Pr_Pure_Praseodymium_Iida_1988",
+    "base_element": "Pr",
+    "alloy_system": "Pr",
+    "composition": {
+      "label": "Pr",
+      "components": [
+        {
+          "element": "Pr",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 21.3,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 3.8e-05,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 1204,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Pt_Pure_Platinum_Iida_1988": {
+    "id": "Pt_Pure_Platinum_Iida_1988",
+    "base_element": "Pt",
+    "alloy_system": "Pt",
+    "composition": {
+      "label": "Pt",
+      "components": [
+        {
+          "element": "Pt",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 10.31,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 0.000152,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 2041,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Pu_Pure_Plutonium_Iida_1988": {
+    "id": "Pu_Pure_Plutonium_Iida_1988",
+    "base_element": "Pu",
+    "alloy_system": "Pu",
+    "composition": {
+      "label": "Pu",
+      "components": [
+        {
+          "element": "Pu",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 14.65,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 8.47e-05,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 912,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Rb_Pure_Rubidium_Iida_1988": {
+    "id": "Rb_Pure_Rubidium_Iida_1988",
+    "base_element": "Rb",
+    "alloy_system": "Rb",
+    "composition": {
+      "label": "Rb",
+      "components": [
+        {
+          "element": "Rb",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 57.7,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 0.0003,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 312,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Re_Pure_Rhenium_Iida_1988": {
+    "id": "Re_Pure_Rhenium_Iida_1988",
+    "base_element": "Re",
+    "alloy_system": "Re",
+    "composition": {
+      "label": "Re",
+      "components": [
+        {
+          "element": "Re",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 9.96,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 4.4e-05,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 3459,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Rh_Pure_Rhodium_Iida_1988": {
+    "id": "Rh_Pure_Rhodium_Iida_1988",
+    "base_element": "Rh",
+    "alloy_system": "Rh",
+    "composition": {
+      "label": "Rh",
+      "components": [
+        {
+          "element": "Rh",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 9.27,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": null,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 2237,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Ru_Pure_Ruthenium_Iida_1988": {
+    "id": "Ru_Pure_Ruthenium_Iida_1988",
+    "base_element": "Ru",
+    "alloy_system": "Ru",
+    "composition": {
+      "label": "Ru",
+      "components": [
+        {
+          "element": "Ru",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 9.27,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": null,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 2607,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Sb_Pure_Antimony_Iida_1988": {
+    "id": "Sb_Pure_Antimony_Iida_1988",
+    "base_element": "Sb",
+    "alloy_system": "Sb",
+    "composition": {
+      "label": "Sb",
+      "components": [
+        {
+          "element": "Sb",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 18.8,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 0.00013,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 903,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Se_Pure_Selenium_Iida_1988": {
+    "id": "Se_Pure_Selenium_Iida_1988",
+    "base_element": "Se",
+    "alloy_system": "Se",
+    "composition": {
+      "label": "Se",
+      "components": [
+        {
+          "element": "Se",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 19.7,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 0.000293,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 494,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Si_Pure_Silicon_Iida_1988": {
+    "id": "Si_Pure_Silicon_Iida_1988",
+    "base_element": "Si",
+    "alloy_system": "Si",
+    "composition": {
+      "label": "Si",
+      "components": [
+        {
+          "element": "Si",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 11.1,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 0.00014,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 1687,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Sn_Pure_Tin_Iida_1988": {
+    "id": "Sn_Pure_Tin_Iida_1988",
+    "base_element": "Sn",
+    "alloy_system": "Sn",
+    "composition": {
+      "label": "Sn",
+      "components": [
+        {
+          "element": "Sn",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 17,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 8.7e-05,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 505,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Sr_Pure_Strontium_Iida_1988": {
+    "id": "Sr_Pure_Strontium_Iida_1988",
+    "base_element": "Sr",
+    "alloy_system": "Sr",
+    "composition": {
+      "label": "Sr",
+      "components": [
+        {
+          "element": "Sr",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 37,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 0.00011,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 1050,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Ta_Pure_Tantalum_Iida_1988": {
+    "id": "Ta_Pure_Tantalum_Iida_1988",
+    "base_element": "Ta",
+    "alloy_system": "Ta",
+    "composition": {
+      "label": "Ta",
+      "components": [
+        {
+          "element": "Ta",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 12.1,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 4.6e-05,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 3290,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Te_Pure_Tellurium_Iida_1988": {
+    "id": "Te_Pure_Tellurium_Iida_1988",
+    "base_element": "Te",
+    "alloy_system": "Te",
+    "composition": {
+      "label": "Te",
+      "components": [
+        {
+          "element": "Te",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 22,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 0.00013,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 722,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Th_Pure_Thorium_Iida_1988": {
+    "id": "Th_Pure_Thorium_Iida_1988",
+    "base_element": "Th",
+    "alloy_system": "Th",
+    "composition": {
+      "label": "Th",
+      "components": [
+        {
+          "element": "Th",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 22.1,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 5e-05,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 2023,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Ti_Pure_Titanium_Iida_1988": {
+    "id": "Ti_Pure_Titanium_Iida_1988",
+    "base_element": "Ti",
+    "alloy_system": "Ti",
+    "composition": {
+      "label": "Ti",
+      "components": [
+        {
+          "element": "Ti",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 11.6,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 5.6e-05,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 1941,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Tl_Pure_Thallium_Iida_1988": {
+    "id": "Tl_Pure_Thallium_Iida_1988",
+    "base_element": "Tl",
+    "alloy_system": "Tl",
+    "composition": {
+      "label": "Tl",
+      "components": [
+        {
+          "element": "Tl",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 18,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 0.000115,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 577,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "U_Pure_Uranium_Iida_1988": {
+    "id": "U_Pure_Uranium_Iida_1988",
+    "base_element": "U",
+    "alloy_system": "U",
+    "composition": {
+      "label": "U",
+      "components": [
+        {
+          "element": "U",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 13.78,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 5.96e-05,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 1405,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "V_Pure_Vanadium_Iida_1988": {
+    "id": "V_Pure_Vanadium_Iida_1988",
+    "base_element": "V",
+    "alloy_system": "V",
+    "composition": {
+      "label": "V",
+      "components": [
+        {
+          "element": "V",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 9.5,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 6e-05,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 2183,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "W_Pure_Tungsten_Iida_1988": {
+    "id": "W_Pure_Tungsten_Iida_1988",
+    "base_element": "W",
+    "alloy_system": "W",
+    "composition": {
+      "label": "W",
+      "components": [
+        {
+          "element": "W",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 10.5,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 4.5e-05,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 3695,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Zn_Pure_Zinc_Iida_1988": {
+    "id": "Zn_Pure_Zinc_Iida_1988",
+    "base_element": "Zn",
+    "alloy_system": "Zn",
+    "composition": {
+      "label": "Zn",
+      "components": [
+        {
+          "element": "Zn",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 9.94,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 0.00015,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 693,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  },
+  "Zr_Pure_Zirconium_Iida_1988": {
+    "id": "Zr_Pure_Zirconium_Iida_1988",
+    "base_element": "Zr",
+    "alloy_system": "Zr",
+    "composition": {
+      "label": "Zr",
+      "components": [
+        {
+          "element": "Zr",
+          "at": 100,
+          "wt": 100
+        }
+      ]
+    },
+    "property": "Molar Volume",
+    "unit": "cm^3/mol",
+    "phase": "Liquid",
+    "correlation_type": "linear: V(T) = V_L * (1 + alpha_m * (T - T_L))",
+    "parameters": {
+      "V_L": {
+        "value": 15.4,
+        "unit": "cm^3/mol"
+      },
+      "alpha_m": {
+        "value": 5.4e-05,
+        "unit": "1/K"
+      },
+      "T_L": {
+        "value": 2128,
+        "unit": "K"
+      },
+      "T_min": {
+        "value": null,
+        "unit": "K"
+      },
+      "T_max": {
+        "value": null,
+        "unit": "K"
+      }
+    },
+    "raw_data": {
+      "available": false,
+      "source": null,
+      "T": {
+        "values": [],
+        "unit": "K"
+      },
+      "V": {
+        "values": [],
+        "unit": "cm^3/mol"
+      },
+      "V_std": {
+        "values": [],
+        "unit": "cm^3/mol"
+      }
+    },
+    "reference": {
+      "authors": "T. Iida, R. I. L. Guthrie",
+      "title": "The Physical Properties of Liquid Metals",
+      "journal": "Oxford University Press",
+      "year": 1988,
+      "doi": null,
+      "ris": "TY  - BOOK\nAU  - Iida, T.\nAU  - Guthrie, R. I. L.\nTI  - The Physical Properties of Liquid Metals\nPB  - Oxford University Press\nPY  - 1988\nER  -"
+    },
+    "curator": [
+      {
+        "name": "Nils Ellendt",
+        "affiliation": "University of Bremen, Particles & Process Engineering",
+        "email": "openlmpd@uni-bremen.de",
+        "orcid": "0000-0001-7242-8063",
+        "role": "database curation",
+        "corresponding": true,
+        "date_added": "2026-04-24"
+      }
+    ],
+    "verified": true,
+    "data_type": "compilation",
+    "method": {
+      "technique": "Literature compilation",
+      "atmosphere": "not specified"
+    },
+    "notes": ""
+  }
+}

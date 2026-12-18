@@ -1,0 +1,453 @@
+{
+ "loo": {
+  "leave_one_out": {
+   "n": 378,
+   "rmse": 0.0723,
+   "mape": 3.89
+  },
+  "in_sample_same_systems": {
+   "n": 378,
+   "rmse": 0.0705,
+   "mape": 3.77
+  },
+  "single_correlation_systems": [
+   "Ag-Al",
+   "Co-Cu",
+   "Co-Fe",
+   "Cu-Sn",
+   "Cu-Zr",
+   "Fe-Si",
+   "Pt-Zr",
+   "Sn-Zr"
+  ]
+ },
+ "strategies": {
+  "best per system": {
+   "n": 402,
+   "rmse": 0.0784,
+   "mape": 4.05,
+   "systems": 25
+  },
+  "median assessed description": {
+   "n": 402,
+   "rmse": 0.0827,
+   "mape": 4.28,
+   "systems": 25
+  },
+  "worst candidate": {
+   "n": 402,
+   "rmse": 0.1506,
+   "mape": 8.98,
+   "systems": 25
+  },
+  "ideal solution": {
+   "n": 402,
+   "rmse": 0.1446,
+   "mape": 8.37,
+   "systems": 25
+  },
+  "COST507": {
+   "n": 288,
+   "rmse": 0.1035,
+   "mape": 5.08,
+   "systems": 15,
+   "best_same_points": {
+    "n": 288,
+    "rmse": 0.0891,
+    "mape": 4.58,
+    "systems": 15
+   },
+   "ideal_same_points": {
+    "n": 288,
+    "rmse": 0.1536,
+    "mape": 9.11,
+    "systems": 15
+   },
+   "no_parameters_for": [
+    "Cu-Sn",
+    "Fe-Ni",
+    "Ni-Si",
+    "Ni-W",
+    "Ni-Zr"
+   ]
+  },
+  "mc_al_v2036-utf": {
+   "n": 222,
+   "rmse": 0.0829,
+   "mape": 4.38,
+   "systems": 10,
+   "best_same_points": {
+    "n": 222,
+    "rmse": 0.0926,
+    "mape": 4.56,
+    "systems": 10
+   },
+   "ideal_same_points": {
+    "n": 222,
+    "rmse": 0.1571,
+    "mape": 9.09,
+    "systems": 10
+   },
+   "no_parameters_for": [
+    "Ni-Zr"
+   ]
+  },
+  "mc_fe_pycalphad": {
+   "n": 312,
+   "rmse": 0.1087,
+   "mape": 5.27,
+   "systems": 16,
+   "best_same_points": {
+    "n": 312,
+    "rmse": 0.0778,
+    "mape": 4.18,
+    "systems": 16
+   },
+   "ideal_same_points": {
+    "n": 312,
+    "rmse": 0.1577,
+    "mape": 8.96,
+    "systems": 16
+   },
+   "no_parameters_for": [
+    "Co-Si"
+   ]
+  },
+  "mc_ni_v2036": {
+   "n": 321,
+   "rmse": 0.104,
+   "mape": 5.07,
+   "systems": 18,
+   "best_same_points": {
+    "n": 321,
+    "rmse": 0.0862,
+    "mape": 4.41,
+    "systems": 18
+   },
+   "ideal_same_points": {
+    "n": 321,
+    "rmse": 0.1567,
+    "mape": 8.91,
+    "systems": 18
+   },
+   "no_parameters_for": [
+    "Co-Si",
+    "Cu-Zr"
+   ]
+  }
+ },
+ "per_system": {
+  "Ag-Al": {
+   "correlations": 1,
+   "candidates": 6,
+   "descriptions": 6,
+   "best": "AgAl-95Lim-LB",
+   "rmse_best": 0.0536,
+   "rmse_median_assessed": 0.0545,
+   "rmse_ideal": 0.0555
+  },
+  "Ag-Cu": {
+   "correlations": 8,
+   "candidates": 7,
+   "descriptions": 7,
+   "best": "AgCu-04Wit-LB",
+   "rmse_best": 0.0305,
+   "rmse_median_assessed": 0.0314,
+   "rmse_ideal": 0.0737
+  },
+  "Al-Au": {
+   "correlations": 12,
+   "candidates": 4,
+   "descriptions": 4,
+   "best": "AlAu-87Mur-LB",
+   "rmse_best": 0.0275,
+   "rmse_median_assessed": 0.0424,
+   "rmse_ideal": 0.0834
+  },
+  "Al-Cu": {
+   "correlations": 17,
+   "candidates": 10,
+   "descriptions": 6,
+   "best": "AlCu-04Wit",
+   "rmse_best": 0.0445,
+   "rmse_median_assessed": 0.0446,
+   "rmse_ideal": 0.1171
+  },
+  "Al-Si": {
+   "correlations": 7,
+   "candidates": 10,
+   "descriptions": 6,
+   "best": "COST507",
+   "rmse_best": 0.0339,
+   "rmse_median_assessed": 0.0339,
+   "rmse_ideal": 0.0296
+  },
+  "Al-Ti": {
+   "correlations": 17,
+   "candidates": 9,
+   "descriptions": 6,
+   "best": "AlTi-24Lia",
+   "rmse_best": 0.0767,
+   "rmse_median_assessed": 0.0791,
+   "rmse_ideal": 0.1863
+  },
+  "Al-V": {
+   "correlations": 10,
+   "candidates": 12,
+   "descriptions": 5,
+   "best": "AlV-17Kro",
+   "rmse_best": 0.0869,
+   "rmse_median_assessed": 0.0936,
+   "rmse_ideal": 0.183
+  },
+  "Au-Cu": {
+   "correlations": 3,
+   "candidates": 2,
+   "descriptions": 2,
+   "best": "AuCu-98Sun-LB",
+   "rmse_best": 0.0574,
+   "rmse_median_assessed": 0.0574,
+   "rmse_ideal": 0.0234
+  },
+  "Co-Cu": {
+   "correlations": 1,
+   "candidates": 7,
+   "descriptions": 4,
+   "best": "CoCu-80Has",
+   "rmse_best": 0.0282,
+   "rmse_median_assessed": 0.0284,
+   "rmse_ideal": 0.2341
+  },
+  "Co-Fe": {
+   "correlations": 1,
+   "candidates": 7,
+   "descriptions": 5,
+   "best": "CoFe-17Wan",
+   "rmse_best": 0.0927,
+   "rmse_median_assessed": 0.0994,
+   "rmse_ideal": 0.0882
+  },
+  "Co-Mo": {
+   "correlations": 3,
+   "candidates": 7,
+   "descriptions": 3,
+   "best": "CoMo-99Dav-alt",
+   "rmse_best": 0.043,
+   "rmse_median_assessed": 0.051,
+   "rmse_ideal": 0.0486
+  },
+  "Co-Ni": {
+   "correlations": 5,
+   "candidates": 4,
+   "descriptions": 2,
+   "best": "mc_ni_v2036",
+   "rmse_best": 0.0391,
+   "rmse_median_assessed": 0.0391,
+   "rmse_ideal": 0.0383
+  },
+  "Co-Si": {
+   "correlations": 3,
+   "candidates": 5,
+   "descriptions": 3,
+   "best": "CoSi-06Zha",
+   "rmse_best": 0.0576,
+   "rmse_median_assessed": 0.0588,
+   "rmse_ideal": 0.3283
+  },
+  "Cu-Fe": {
+   "correlations": 6,
+   "candidates": 11,
+   "descriptions": 7,
+   "best": "CuFe-87Jan",
+   "rmse_best": 0.0622,
+   "rmse_median_assessed": 0.0669,
+   "rmse_ideal": 0.2204
+  },
+  "Cu-Ni": {
+   "correlations": 10,
+   "candidates": 9,
+   "descriptions": 5,
+   "best": "CuNi-89Sri",
+   "rmse_best": 0.0214,
+   "rmse_median_assessed": 0.022,
+   "rmse_ideal": 0.0451
+  },
+  "Cu-Sn": {
+   "correlations": 1,
+   "candidates": 10,
+   "descriptions": 7,
+   "best": "CuSn-96Shi-SGSOL",
+   "rmse_best": 0.0095,
+   "rmse_median_assessed": 0.0115,
+   "rmse_ideal": 0.1734
+  },
+  "Cu-Zr": {
+   "correlations": 1,
+   "candidates": 12,
+   "descriptions": 7,
+   "best": "CuZr-06Wan",
+   "rmse_best": 0.025,
+   "rmse_median_assessed": 0.0391,
+   "rmse_ideal": 0.1081
+  },
+  "Fe-Ni": {
+   "correlations": 11,
+   "candidates": 17,
+   "descriptions": 6,
+   "best": "FeNi-19Ohn",
+   "rmse_best": 0.1526,
+   "rmse_median_assessed": 0.1534,
+   "rmse_ideal": 0.155
+  },
+  "Fe-Si": {
+   "correlations": 1,
+   "candidates": 10,
+   "descriptions": 7,
+   "best": "COST507",
+   "rmse_best": 0.1956,
+   "rmse_median_assessed": 0.1959,
+   "rmse_ideal": 0.2318
+  },
+  "Ni-Si": {
+   "correlations": 2,
+   "candidates": 15,
+   "descriptions": 9,
+   "best": "NiSi-19Tan",
+   "rmse_best": 0.0486,
+   "rmse_median_assessed": 0.0493,
+   "rmse_ideal": 0.4036
+  },
+  "Ni-W": {
+   "correlations": 2,
+   "candidates": 7,
+   "descriptions": 3,
+   "best": "mc_ni_v2036",
+   "rmse_best": 0.0344,
+   "rmse_median_assessed": 0.0344,
+   "rmse_ideal": 0.0331
+  },
+  "Ni-Zr": {
+   "correlations": 2,
+   "candidates": 10,
+   "descriptions": 5,
+   "best": "mc_ni_v2036",
+   "rmse_best": 0.2872,
+   "rmse_median_assessed": 0.3083,
+   "rmse_ideal": 0.1204
+  },
+  "Pt-Zr": {
+   "correlations": 1,
+   "candidates": 2,
+   "descriptions": 2,
+   "best": "PtZr-10Gao",
+   "rmse_best": 0.0142,
+   "rmse_median_assessed": 0.0142,
+   "rmse_ideal": 0.0713
+  },
+  "Sn-Zr": {
+   "correlations": 1,
+   "candidates": 9,
+   "descriptions": 7,
+   "best": "SnZr-19Laf",
+   "rmse_best": 0.016,
+   "rmse_median_assessed": 0.0258,
+   "rmse_ideal": 0.0877
+  },
+  "Ti-V": {
+   "correlations": 8,
+   "candidates": 10,
+   "descriptions": 5,
+   "best": "TiV-90Sau",
+   "rmse_best": 0.0789,
+   "rmse_median_assessed": 0.0889,
+   "rmse_ideal": 0.09
+  }
+ },
+ "pure_rule_control": {
+  "same study": {
+   "rule": {
+    "n": 165,
+    "rmse": 0.0712,
+    "mape": 3.07
+   },
+   "median": {
+    "n": 165,
+    "rmse": 0.0794,
+    "mape": 3.87
+   },
+   "reference": {
+    "n": 165,
+    "rmse": 0.0682,
+    "mape": 3.51
+   }
+  },
+  "same group": {
+   "rule": {
+    "n": 168,
+    "rmse": 0.0733,
+    "mape": 4.77
+   },
+   "median": {
+    "n": 168,
+    "rmse": 0.0577,
+    "mape": 3.78
+   },
+   "reference": {
+    "n": 168,
+    "rmse": 0.0702,
+    "mape": 4.64
+   }
+  },
+  "reference group": {
+   "rule": {
+    "n": 36,
+    "rmse": 0.0766,
+    "mape": 4.76
+   },
+   "median": {
+    "n": 36,
+    "rmse": 0.0619,
+    "mape": 4.0
+   },
+   "reference": {
+    "n": 36,
+    "rmse": 0.0792,
+    "mape": 4.91
+   }
+  },
+  "fallback": {
+   "rule": {
+    "n": 33,
+    "rmse": 0.1258,
+    "mape": 4.54
+   },
+   "median": {
+    "n": 33,
+    "rmse": 0.1206,
+    "mape": 4.22
+   },
+   "reference": {
+    "n": 33,
+    "rmse": 0.1273,
+    "mape": 4.77
+   }
+  },
+  "all": {
+   "rule": {
+    "n": 402,
+    "rmse": 0.0784,
+    "mape": 4.05
+   },
+   "median": {
+    "n": 402,
+    "rmse": 0.0743,
+    "mape": 3.87
+   },
+   "reference": {
+    "n": 402,
+    "rmse": 0.0765,
+    "mape": 4.21
+   }
+  }
+ }
+}

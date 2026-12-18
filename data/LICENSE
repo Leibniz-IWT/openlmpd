@@ -1,0 +1,25 @@
+OpenLMPD - Open Liquid Metals Property Database
+Copyright (c) 2026 University of Bremen, Particles and Process Engineering (Nils Ellendt)
+Data extraction and verification: see the curator field of each entry
+Contact: openlmpd@uni-bremen.de
+
+The OpenLMPD databases in this folder (the property files listed in manifest.json, i.e.
+surface tension, molar volume, density and viscosity) are made available under the
+Open Database License (ODbL) 1.0:
+http://opendatacommons.org/licenses/odbl/1.0/
+
+Any rights in individual contents of the databases are licensed under the
+Database Contents License (DbCL) 1.0:
+http://opendatacommons.org/licenses/dbcl/1.0/
+
+In short: you may use, share and adapt the databases, also commercially, as long as you
+attribute OpenLMPD, keep derived databases that you share open under the ODbL, and do not
+restrict access with technical measures. The full license texts at the links above apply.
+
+Please cite the OpenLMPD paper and the archived version (Zenodo DOI) of the property file you
+used, see CITATION.cff in the repository root. The values were taken from the publications
+cited in each entry ("reference" field); please also cite the original measurements.
+
+The JSON schema, the validation script and the documentation in this folder (schema.json,
+validate.py, SCHEMA.md, CHANGELOG.md) are part of the code and are licensed under the MIT
+license (LICENSE in the repository root).

@@ -1,0 +1,112 @@
+db_name,system,entry_id,pure_source,dT,T,sigma_calc,sigma_exp
+mc_ni_v2036,Al-Fe-Si,Al_AlSi2095Fe5_Tisha_2024,reference group,0,984.0,0.917653,0.819000
+mc_ni_v2036,Al-Fe-Si,Al_AlSi2095Fe5_Tisha_2024,reference group,100,1084.0,0.900521,0.798290
+mc_ni_v2036,Al-Fe-Si,Al_AlSi2095Fe5_Tisha_2024,reference group,200,1184.0,0.881739,0.777580
+mc_al_v2036-utf,Al-Fe-Si,Al_AlSi2095Fe5_Tisha_2024,reference group,0,984.0,0.915450,0.819000
+mc_al_v2036-utf,Al-Fe-Si,Al_AlSi2095Fe5_Tisha_2024,reference group,100,1084.0,0.898550,0.798290
+mc_al_v2036-utf,Al-Fe-Si,Al_AlSi2095Fe5_Tisha_2024,reference group,200,1184.0,0.880224,0.777580
+mc_fe_pycalphad,Al-Fe-Si,Al_AlSi2095Fe5_Tisha_2024,reference group,0,984.0,0.917653,0.819000
+mc_fe_pycalphad,Al-Fe-Si,Al_AlSi2095Fe5_Tisha_2024,reference group,100,1084.0,0.900521,0.798290
+mc_fe_pycalphad,Al-Fe-Si,Al_AlSi2095Fe5_Tisha_2024,reference group,200,1184.0,0.881739,0.777580
+mc_ni_v2036,Al-Nb-Ti,Al_Al46Ti46Nb8_Egry_2010,fallback,0,1843.0,1.088682,1.110000
+mc_ni_v2036,Al-Nb-Ti,Al_Al46Ti46Nb8_Egry_2010,fallback,100,1943.0,1.060236,1.088000
+mc_ni_v2036,Al-Nb-Ti,Al_Al46Ti46Nb8_Egry_2010,fallback,200,2043.0,1.031024,1.066000
+mc_ni_v2036,Al-Nb-Ti,Ti_Ti50Al45Nb5_Zhou_2011,fallback,0,1837.0,1.075311,1.138000
+mc_ni_v2036,Al-Nb-Ti,Ti_Ti50Al45Nb5_Zhou_2011,fallback,100,1937.0,1.050616,1.117820
+mc_ni_v2036,Al-Nb-Ti,Ti_Ti50Al45Nb5_Zhou_2011,fallback,200,2037.0,1.025964,1.097640
+mc_ni_v2036,Al-Nb-Ti,Ti_Ti45Al45Nb10_Zhou_2011,fallback,0,1865.0,1.051980,1.171000
+mc_ni_v2036,Al-Nb-Ti,Ti_Ti45Al45Nb10_Zhou_2011,fallback,100,1965.0,1.028575,1.148670
+mc_ni_v2036,Al-Nb-Ti,Ti_Ti45Al45Nb10_Zhou_2011,fallback,200,2065.0,1.005241,1.126340
+COST507,Al-Ti-V,Ti_Ti90Al6V4_Egry_2010,same group,0,1933.0,1.416062,1.330000
+COST507,Al-Ti-V,Ti_Ti90Al6V4_Egry_2010,same group,100,2033.0,1.396452,1.294000
+COST507,Al-Ti-V,Ti_Ti90Al6V4_Egry_2010,same group,200,2133.0,1.376812,1.258000
+COST507,Al-Ti-V,Ti_Ti90Al6V4_at_Schneider_2002,same group,0,1933.0,1.416062,1.389000
+COST507,Al-Ti-V,Ti_Ti90Al6V4_at_Schneider_2002,same group,100,2033.0,1.396452,1.298830
+COST507,Al-Ti-V,Ti_Ti90Al6V4_at_Schneider_2002,same group,200,2133.0,1.376812,1.208660
+COST507,Al-Ti-V,Ti_Ti6Al4V_May_2026,reference group,0,1933.0,1.355500,1.512000
+COST507,Al-Ti-V,Ti_Ti6Al4V_May_2026,reference group,100,2033.0,1.333671,1.497320
+COST507,Al-Ti-V,Ti_Ti6Al4V_May_2026,reference group,200,2133.0,1.311785,1.482640
+mc_fe_pycalphad,Co-Cu-Fe,Cu_Cu20Co40Fe40_at_Brillo_2007,same group,0,1696.0,1.310325,1.300000
+mc_fe_pycalphad,Co-Cu-Fe,Cu_Cu20Co40Fe40_at_Brillo_2007,same group,100,1796.0,1.327074,1.277500
+mc_fe_pycalphad,Co-Cu-Fe,Cu_Cu20Co40Fe40_at_Brillo_2007,same group,200,1896.0,1.340246,1.255000
+mc_fe_pycalphad,Co-Cu-Fe,Cu_Cu40Co30Fe30_at_Brillo_2007,same group,0,1675.0,1.284754,1.170000
+mc_fe_pycalphad,Co-Cu-Fe,Cu_Cu40Co30Fe30_at_Brillo_2007,same group,100,1775.0,1.284584,1.177500
+mc_fe_pycalphad,Co-Cu-Fe,Cu_Cu40Co30Fe30_at_Brillo_2007,same group,200,1875.0,1.282421,1.185000
+mc_fe_pycalphad,Co-Cu-Fe,Cu_Cu60Co20Fe20_at_Brillo_2007,same group,0,1662.0,1.279296,1.210000
+mc_fe_pycalphad,Co-Cu-Fe,Cu_Cu60Co20Fe20_at_Brillo_2007,same group,100,1762.0,1.267158,1.181500
+mc_fe_pycalphad,Co-Cu-Fe,Cu_Cu60Co20Fe20_at_Brillo_2007,same group,200,1862.0,1.253989,1.153000
+mc_fe_pycalphad,Co-Cu-Fe,Cu_Cu80Co10Fe10_at_Brillo_2007,same group,0,1639.0,1.271251,1.220000
+mc_fe_pycalphad,Co-Cu-Fe,Cu_Cu80Co10Fe10_at_Brillo_2007,same group,100,1739.0,1.250736,1.200000
+mc_fe_pycalphad,Co-Cu-Fe,Cu_Cu80Co10Fe10_at_Brillo_2007,same group,200,1839.0,1.229865,1.180000
+mc_fe_pycalphad,Co-Cu-Fe,Cu_Cu20Co20Fe60_at_Brillo_2007,same group,0,1711.0,1.312169,1.300000
+mc_fe_pycalphad,Co-Cu-Fe,Cu_Cu20Co20Fe60_at_Brillo_2007,same group,100,1811.0,1.329259,1.277500
+mc_fe_pycalphad,Co-Cu-Fe,Cu_Cu20Co20Fe60_at_Brillo_2007,same group,200,1911.0,1.342186,1.255000
+mc_fe_pycalphad,Co-Cu-Fe,Cu_Cu20Co60Fe20_at_Brillo_2007,same group,0,1693.0,1.325945,1.350000
+mc_fe_pycalphad,Co-Cu-Fe,Cu_Cu20Co60Fe20_at_Brillo_2007,same group,100,1793.0,1.340271,1.302000
+mc_fe_pycalphad,Co-Cu-Fe,Cu_Cu20Co60Fe20_at_Brillo_2007,same group,200,1893.0,1.351464,1.254000
+mc_ni_v2036,Cu-Fe-Ni,Ni_Ni90Cu5Fe5_Chang_2012,reference group,0,1719.0,1.681411,1.799000
+mc_ni_v2036,Cu-Fe-Ni,Ni_Ni90Cu5Fe5_Chang_2012,reference group,100,1819.0,1.656895,1.749280
+mc_ni_v2036,Cu-Fe-Ni,Ni_Ni90Cu5Fe5_Chang_2012,reference group,200,1919.0,1.630487,1.699560
+mc_ni_v2036,Cu-Fe-Ni,Ni_Ni33Cu13Fe54_Egry_2005,same group,0,1692.0,1.487672,1.450000
+mc_ni_v2036,Cu-Fe-Ni,Ni_Ni33Cu13Fe54_Egry_2005,same group,100,1792.0,1.491612,1.431200
+mc_ni_v2036,Cu-Fe-Ni,Ni_Ni33Cu13Fe54_Egry_2005,same group,200,1892.0,1.490787,1.412400
+mc_ni_v2036,Cu-Fe-Ni,Ni_Ni28Cu30Fe42_Egry_2005,same group,0,1638.0,1.348255,1.290000
+mc_ni_v2036,Cu-Fe-Ni,Ni_Ni28Cu30Fe42_Egry_2005,same group,100,1738.0,1.348383,1.279100
+mc_ni_v2036,Cu-Fe-Ni,Ni_Ni28Cu30Fe42_Egry_2005,same group,200,1838.0,1.345768,1.268200
+mc_ni_v2036,Cu-Fe-Ni,Ni_Ni25Cu40Fe35_Egry_2005,same group,0,1610.0,1.322733,1.280000
+mc_ni_v2036,Cu-Fe-Ni,Ni_Ni25Cu40Fe35_Egry_2005,same group,100,1710.0,1.319175,1.250500
+mc_ni_v2036,Cu-Fe-Ni,Ni_Ni25Cu40Fe35_Egry_2005,same group,200,1810.0,1.313504,1.221000
+mc_ni_v2036,Cu-Fe-Ni,Ni_Ni20Cu50Fe30_Egry_2005,same group,0,1591.0,1.308458,1.260000
+mc_ni_v2036,Cu-Fe-Ni,Ni_Ni20Cu50Fe30_Egry_2005,same group,100,1691.0,1.301046,1.236400
+mc_ni_v2036,Cu-Fe-Ni,Ni_Ni20Cu50Fe30_Egry_2005,same group,200,1791.0,1.292001,1.212800
+mc_ni_v2036,Cu-Fe-Ni,Ni_Ni16Cu60Fe24_Egry_2005,same group,0,1580.0,1.302654,1.240000
+mc_ni_v2036,Cu-Fe-Ni,Ni_Ni16Cu60Fe24_Egry_2005,same group,100,1680.0,1.290734,1.190700
+mc_ni_v2036,Cu-Fe-Ni,Ni_Ni16Cu60Fe24_Egry_2005,same group,200,1780.0,1.277630,1.141400
+mc_ni_v2036,Cu-Fe-Ni,Ni_Ni17Cu70Fe13_Egry_2005,same group,0,1546.0,1.309395,1.300000
+mc_ni_v2036,Cu-Fe-Ni,Ni_Ni17Cu70Fe13_Egry_2005,same group,100,1646.0,1.292144,1.247000
+mc_ni_v2036,Cu-Fe-Ni,Ni_Ni17Cu70Fe13_Egry_2005,same group,200,1746.0,1.274216,1.194000
+mc_ni_v2036,Cu-Fe-Ni,Fe_Fe65Cu20Ni15_Egry_2005,same group,0,1701.0,1.359329,1.340000
+mc_ni_v2036,Cu-Fe-Ni,Fe_Fe65Cu20Ni15_Egry_2005,same group,100,1801.0,1.367468,1.311000
+mc_ni_v2036,Cu-Fe-Ni,Fe_Fe65Cu20Ni15_Egry_2005,same group,200,1901.0,1.371552,1.282000
+mc_ni_v2036,Cu-Fe-Ni,Ni_Ni32Cu20Fe48_Egry_2005,same group,0,1669.0,1.408106,1.380000
+mc_ni_v2036,Cu-Fe-Ni,Ni_Ni32Cu20Fe48_Egry_2005,same group,100,1769.0,1.410726,1.358900
+mc_ni_v2036,Cu-Fe-Ni,Ni_Ni32Cu20Fe48_Egry_2005,same group,200,1869.0,1.409736,1.337800
+mc_ni_v2036,Cu-Fe-Ni,Ni_Ni45Cu20Fe35_Egry_2005,same group,0,1663.0,1.437317,1.420000
+mc_ni_v2036,Cu-Fe-Ni,Ni_Ni45Cu20Fe35_Egry_2005,same group,100,1763.0,1.436304,1.402200
+mc_ni_v2036,Cu-Fe-Ni,Ni_Ni45Cu20Fe35_Egry_2005,same group,200,1863.0,1.432073,1.384400
+mc_ni_v2036,Cu-Fe-Ni,Ni_Ni60Cu20Fe20_Egry_2005,same group,0,1668.0,1.465394,1.440000
+mc_ni_v2036,Cu-Fe-Ni,Ni_Ni60Cu20Fe20_Egry_2005,same group,100,1768.0,1.460399,1.421000
+mc_ni_v2036,Cu-Fe-Ni,Ni_Ni60Cu20Fe20_Egry_2005,same group,200,1868.0,1.452749,1.402000
+mc_fe_pycalphad,Cu-Fe-Ni,Ni_Ni90Cu5Fe5_Chang_2012,reference group,0,1719.0,1.681394,1.799000
+mc_fe_pycalphad,Cu-Fe-Ni,Ni_Ni90Cu5Fe5_Chang_2012,reference group,100,1819.0,1.656890,1.749280
+mc_fe_pycalphad,Cu-Fe-Ni,Ni_Ni90Cu5Fe5_Chang_2012,reference group,200,1919.0,1.630487,1.699560
+mc_fe_pycalphad,Cu-Fe-Ni,Ni_Ni33Cu13Fe54_Egry_2005,same group,0,1692.0,1.486352,1.450000
+mc_fe_pycalphad,Cu-Fe-Ni,Ni_Ni33Cu13Fe54_Egry_2005,same group,100,1792.0,1.491287,1.431200
+mc_fe_pycalphad,Cu-Fe-Ni,Ni_Ni33Cu13Fe54_Egry_2005,same group,200,1892.0,1.491220,1.412400
+mc_fe_pycalphad,Cu-Fe-Ni,Ni_Ni28Cu30Fe42_Egry_2005,same group,0,1638.0,1.350280,1.290000
+mc_fe_pycalphad,Cu-Fe-Ni,Ni_Ni28Cu30Fe42_Egry_2005,same group,100,1738.0,1.351076,1.279100
+mc_fe_pycalphad,Cu-Fe-Ni,Ni_Ni28Cu30Fe42_Egry_2005,same group,200,1838.0,1.349017,1.268200
+mc_fe_pycalphad,Cu-Fe-Ni,Ni_Ni25Cu40Fe35_Egry_2005,same group,0,1610.0,1.324714,1.280000
+mc_fe_pycalphad,Cu-Fe-Ni,Ni_Ni25Cu40Fe35_Egry_2005,same group,100,1710.0,1.321646,1.250500
+mc_fe_pycalphad,Cu-Fe-Ni,Ni_Ni25Cu40Fe35_Egry_2005,same group,200,1810.0,1.316391,1.221000
+mc_fe_pycalphad,Cu-Fe-Ni,Ni_Ni20Cu50Fe30_Egry_2005,same group,0,1591.0,1.310002,1.260000
+mc_fe_pycalphad,Cu-Fe-Ni,Ni_Ni20Cu50Fe30_Egry_2005,same group,100,1691.0,1.302945,1.236400
+mc_fe_pycalphad,Cu-Fe-Ni,Ni_Ni20Cu50Fe30_Egry_2005,same group,200,1791.0,1.294204,1.212800
+mc_fe_pycalphad,Cu-Fe-Ni,Ni_Ni16Cu60Fe24_Egry_2005,same group,0,1580.0,1.303515,1.240000
+mc_fe_pycalphad,Cu-Fe-Ni,Ni_Ni16Cu60Fe24_Egry_2005,same group,100,1680.0,1.291829,1.190700
+mc_fe_pycalphad,Cu-Fe-Ni,Ni_Ni16Cu60Fe24_Egry_2005,same group,200,1780.0,1.278929,1.141400
+mc_fe_pycalphad,Cu-Fe-Ni,Ni_Ni17Cu70Fe13_Egry_2005,same group,0,1546.0,1.309508,1.300000
+mc_fe_pycalphad,Cu-Fe-Ni,Ni_Ni17Cu70Fe13_Egry_2005,same group,100,1646.0,1.292367,1.247000
+mc_fe_pycalphad,Cu-Fe-Ni,Ni_Ni17Cu70Fe13_Egry_2005,same group,200,1746.0,1.274537,1.194000
+mc_fe_pycalphad,Cu-Fe-Ni,Fe_Fe65Cu20Ni15_Egry_2005,same group,0,1701.0,1.359808,1.340000
+mc_fe_pycalphad,Cu-Fe-Ni,Fe_Fe65Cu20Ni15_Egry_2005,same group,100,1801.0,1.368965,1.311000
+mc_fe_pycalphad,Cu-Fe-Ni,Fe_Fe65Cu20Ni15_Egry_2005,same group,200,1901.0,1.373873,1.282000
+mc_fe_pycalphad,Cu-Fe-Ni,Ni_Ni32Cu20Fe48_Egry_2005,same group,0,1669.0,1.408890,1.380000
+mc_fe_pycalphad,Cu-Fe-Ni,Ni_Ni32Cu20Fe48_Egry_2005,same group,100,1769.0,1.412360,1.358900
+mc_fe_pycalphad,Cu-Fe-Ni,Ni_Ni32Cu20Fe48_Egry_2005,same group,200,1869.0,1.412052,1.337800
+mc_fe_pycalphad,Cu-Fe-Ni,Ni_Ni45Cu20Fe35_Egry_2005,same group,0,1663.0,1.438073,1.420000
+mc_fe_pycalphad,Cu-Fe-Ni,Ni_Ni45Cu20Fe35_Egry_2005,same group,100,1763.0,1.437646,1.402200
+mc_fe_pycalphad,Cu-Fe-Ni,Ni_Ni45Cu20Fe35_Egry_2005,same group,200,1863.0,1.433877,1.384400
+mc_fe_pycalphad,Cu-Fe-Ni,Ni_Ni60Cu20Fe20_Egry_2005,same group,0,1668.0,1.465886,1.440000
+mc_fe_pycalphad,Cu-Fe-Ni,Ni_Ni60Cu20Fe20_Egry_2005,same group,100,1768.0,1.461158,1.421000
+mc_fe_pycalphad,Cu-Fe-Ni,Ni_Ni60Cu20Fe20_Egry_2005,same group,200,1868.0,1.453714,1.402000

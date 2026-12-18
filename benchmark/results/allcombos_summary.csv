@@ -1,0 +1,9 @@
+system,entries,combinations,rmse_best,rmse_median,rmse_worst,best_combination
+Ag-Al-Cu,7,252,0.04503,0.05066,0.06832,Ag-Al=AgAl-04Wit + Ag-Cu=IDEAL + Al-Cu=IDEAL
+Al-Fe-Si,1,294,0.07955,0.10003,0.11121,Al-Fe=IDEAL + Al-Si=IDEAL + Fe-Si=FeSi-17Cui
+Al-Nb-Ti,3,168,0.05906,0.12003,0.19774,Al-Nb=AlNb-09Wit + Al-Ti=COST507 + Nb-Ti=COST507
+Al-Ta-Ti,1,60,0.11554,0.18286,0.25688,Al-Ta=AlTa-90Kat + Al-Ti=COST507 + Ta-Ti=COST507
+Al-Ti-V,3,150,0.12893,0.13921,0.16008,Al-Ti=COST507 + Al-V=IDEAL + Ti-V=IDEAL
+Co-Cu-Fe,6,140,0.04384,0.06073,0.27617,Co-Cu=CoCu-06Pal + Co-Fe=mc_ni_v2036 + Cu-Fe=CuFe-95Che
+Cu-Fe-Mo,3,56,0.12065,0.19263,0.25255,Cu-Fe=IDEAL + Cu-Mo=CuMo-00Wan + Fe-Mo=mc_ni_v2036
+Cu-Fe-Ni,11,210,0.05003,0.05785,0.21036,Cu-Fe=CuFe-95Che + Cu-Ni=CuNi-07Tur + Fe-Ni=FeNi-23Zha

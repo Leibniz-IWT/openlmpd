@@ -1,0 +1,698 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Leibniz-IWT/openlmpd/blob/main/data/schema.json",
+  "title": "OpenLMPD property file",
+  "description": "Schema of the OpenLMPD property files listed in data/manifest.json (surface tension, density, molar volume, viscosity). Each file is one object; each key is the id of an entry and each value is one entry (one measurement series or one compiled value set of one composition from one publication). Field descriptions: data/SCHEMA.md.",
+  "type": "object",
+  "propertyNames": {
+    "$ref": "#/$defs/id"
+  },
+  "additionalProperties": {
+    "$ref": "#/$defs/entry"
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z][a-z]?_[^\\s]+$",
+      "description": "<element>_<composition>_<first author>_<year>[_suffix]. Never changed once published."
+    },
+    "element": {
+      "type": "string",
+      "pattern": "^[A-Z][a-z]?$",
+      "description": "Chemical element symbol."
+    },
+    "quantity": {
+      "type": "object",
+      "description": "A parameter value with unit and optional uncertainty (same unit as the value).",
+      "required": [
+        "value",
+        "unit"
+      ],
+      "properties": {
+        "value": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "unit": {
+          "type": "string"
+        },
+        "uncertainty": {
+          "type": "number",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "quantityRequired": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/quantity"
+        },
+        {
+          "properties": {
+            "value": {
+              "type": "number"
+            }
+          }
+        }
+      ]
+    },
+    "vector": {
+      "type": "object",
+      "required": [
+        "values",
+        "unit"
+      ],
+      "properties": {
+        "values": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        },
+        "unit": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "component": {
+      "type": "object",
+      "required": [
+        "element",
+        "at",
+        "wt"
+      ],
+      "properties": {
+        "element": {
+          "$ref": "#/$defs/element"
+        },
+        "at": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Content in at.%"
+        },
+        "wt": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Content in wt.%"
+        }
+      },
+      "additionalProperties": false
+    },
+    "curator": {
+      "type": "object",
+      "required": [
+        "name",
+        "affiliation",
+        "email",
+        "orcid",
+        "role",
+        "corresponding",
+        "date_added"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "affiliation": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "email": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "email"
+        },
+        "orcid": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{4}-\\d{4}-\\d{3}[\\dX]$"
+        },
+        "role": {
+          "type": "string",
+          "description": "data extraction, data verification, database curation; AI-assisted extraction is stated here."
+        },
+        "corresponding": {
+          "type": "boolean"
+        },
+        "date_added": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        }
+      },
+      "additionalProperties": false
+    },
+    "entry": {
+      "type": "object",
+      "required": [
+        "id",
+        "base_element",
+        "alloy_system",
+        "composition",
+        "property",
+        "unit",
+        "phase",
+        "correlation_type",
+        "parameters",
+        "raw_data",
+        "reference",
+        "curator",
+        "verified",
+        "data_type",
+        "method",
+        "notes"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "base_element": {
+          "$ref": "#/$defs/element",
+          "description": "Element with the highest at.% (for 50:50 binaries the stored element is kept)."
+        },
+        "alloy_system": {
+          "type": "string",
+          "pattern": "^[A-Z][a-z]?(-[A-Z][a-z]?)*$",
+          "description": "Elements joined by '-', e.g. Al-Cu; the element for pure elements."
+        },
+        "composition": {
+          "type": "object",
+          "required": [
+            "label",
+            "components"
+          ],
+          "properties": {
+            "label": {
+              "type": "string",
+              "description": "Composition as written by the authors."
+            },
+            "components": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/$defs/component"
+              }
+            }
+          },
+          "additionalProperties": false
+        },
+        "property": {
+          "enum": [
+            "Surface Tension",
+            "Density",
+            "Molar Volume",
+            "Viscosity"
+          ]
+        },
+        "unit": {
+          "type": "string"
+        },
+        "phase": {
+          "const": "Liquid"
+        },
+        "correlation_type": {
+          "type": "string",
+          "pattern": "^(linear|szyszkowski|arrhenius):",
+          "description": "Form of the correlation, e.g. 'linear: sigma(T) = sigma_L + sigma_T * (T - T_L)'."
+        },
+        "parameters": {
+          "type": "object",
+          "required": [
+            "T_L",
+            "T_min",
+            "T_max"
+          ],
+          "additionalProperties": {
+            "$ref": "#/$defs/quantity"
+          },
+          "description": "Correlation parameters; the parameters required for each property are set in allOf."
+        },
+        "duplicate_of": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Id of the entry with the original publication of this correlation, if the entry repeats a correlation published before by the same group. Such entries are not counted twice in statistics or in the Butler benchmark."
+        },
+        "raw_data": {
+          "type": "object",
+          "required": [
+            "available",
+            "source",
+            "T"
+          ],
+          "properties": {
+            "available": {
+              "type": "boolean"
+            },
+            "source": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "T": {
+              "$ref": "#/$defs/vector"
+            }
+          },
+          "additionalProperties": {
+            "$ref": "#/$defs/vector"
+          },
+          "description": "Individual measurement points, only if given as numbers by the authors (never digitised)."
+        },
+        "reference": {
+          "type": "object",
+          "required": [
+            "authors",
+            "title",
+            "journal",
+            "year",
+            "doi",
+            "ris"
+          ],
+          "properties": {
+            "authors": {
+              "type": "string",
+              "minLength": 1
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "journal": {
+              "type": "string"
+            },
+            "year": {
+              "type": "integer",
+              "minimum": 1900,
+              "maximum": 2100
+            },
+            "doi": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "pattern": "^10\\.\\d{4,9}/\\S+$"
+            },
+            "ris": {
+              "type": "string",
+              "pattern": "^TY  - "
+            }
+          },
+          "additionalProperties": false
+        },
+        "curator": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/curator"
+          }
+        },
+        "verified": {
+          "type": "boolean",
+          "description": "true once a second person has checked every value against the publication."
+        },
+        "data_type": {
+          "enum": [
+            "experimental",
+            "compilation"
+          ],
+          "description": "experimental: measured values from one publication; compilation: recommended values from a data compilation."
+        },
+        "method": {
+          "type": "object",
+          "required": [
+            "technique",
+            "atmosphere"
+          ],
+          "properties": {
+            "technique": {
+              "type": "string",
+              "description": "e.g. 'EML, Oscillating Drop', 'ESL, Oscillating Drop', 'EML, Oscillating Drop (Microgravity)'."
+            },
+            "atmosphere": {
+              "type": "string",
+              "description": "Atmosphere as described by the authors (free text)."
+            }
+          },
+          "additionalProperties": false
+        },
+        "notes": {
+          "type": "string",
+          "description": "Further experimental details from the publication and corrections made after the first release; empty string if there is nothing to note."
+        }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "property": {
+                "const": "Surface Tension"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "unit": {
+                "const": "N/m"
+              },
+              "parameters": {
+                "$ref": "#/$defs/stParameters"
+              },
+              "raw_data": {
+                "$ref": "#/$defs/stRawData"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "property": {
+                "const": "Density"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "unit": {
+                "const": "kg/m^3"
+              },
+              "parameters": {
+                "required": [
+                  "rho_L",
+                  "rho_T"
+                ],
+                "properties": {
+                  "rho_L": {
+                    "allOf": [
+                      {
+                        "$ref": "#/$defs/quantityRequired"
+                      },
+                      {
+                        "properties": {
+                          "unit": {
+                            "const": "kg/m^3"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "rho_T": {
+                    "allOf": [
+                      {
+                        "$ref": "#/$defs/quantity"
+                      },
+                      {
+                        "properties": {
+                          "unit": {
+                            "const": "kg/(m^3·K)"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              },
+              "raw_data": {
+                "required": [
+                  "rho",
+                  "rho_std"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "property": {
+                "const": "Molar Volume"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "unit": {
+                "const": "cm^3/mol"
+              },
+              "parameters": {
+                "required": [
+                  "V_L",
+                  "alpha_m"
+                ],
+                "properties": {
+                  "V_L": {
+                    "allOf": [
+                      {
+                        "$ref": "#/$defs/quantityRequired"
+                      },
+                      {
+                        "properties": {
+                          "unit": {
+                            "const": "cm^3/mol"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "alpha_m": {
+                    "allOf": [
+                      {
+                        "$ref": "#/$defs/quantity"
+                      },
+                      {
+                        "properties": {
+                          "unit": {
+                            "const": "1/K"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              },
+              "raw_data": {
+                "required": [
+                  "V",
+                  "V_std"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "property": {
+                "const": "Viscosity"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "unit": {
+                "const": "mPa·s"
+              },
+              "parameters": {
+                "required": [
+                  "eta_0",
+                  "E_A"
+                ],
+                "properties": {
+                  "eta_0": {
+                    "allOf": [
+                      {
+                        "$ref": "#/$defs/quantityRequired"
+                      },
+                      {
+                        "properties": {
+                          "unit": {
+                            "const": "mPa·s"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "E_A": {
+                    "allOf": [
+                      {
+                        "$ref": "#/$defs/quantityRequired"
+                      },
+                      {
+                        "properties": {
+                          "unit": {
+                            "const": "J/mol"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              },
+              "raw_data": {
+                "required": [
+                  "eta",
+                  "eta_std"
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    "stParameters": {
+      "type": "object",
+      "required": [
+        "sigma_L",
+        "sigma_T",
+        "T_L",
+        "T_min",
+        "T_max"
+      ],
+      "properties": {
+        "sigma_L": {
+          "allOf": [
+            {
+              "$ref": "#/$defs/quantityRequired"
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "N/m"
+                }
+              }
+            }
+          ],
+          "description": "Surface tension at T_L."
+        },
+        "sigma_T": {
+          "allOf": [
+            {
+              "$ref": "#/$defs/quantity"
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "N/(m·K)"
+                }
+              }
+            }
+          ],
+          "description": "Temperature coefficient dsigma/dT; value null if not reported."
+        },
+        "T_L": {
+          "allOf": [
+            {
+              "$ref": "#/$defs/quantityRequired"
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "K"
+                }
+              }
+            }
+          ],
+          "description": "Reference temperature of the correlation (usually liquidus or melting temperature)."
+        },
+        "T_min": {
+          "allOf": [
+            {
+              "$ref": "#/$defs/quantity"
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "K"
+                }
+              }
+            }
+          ]
+        },
+        "T_max": {
+          "allOf": [
+            {
+              "$ref": "#/$defs/quantity"
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "K"
+                }
+              }
+            }
+          ]
+        },
+        "Gamma_sat": {
+          "$ref": "#/$defs/quantity"
+        },
+        "lnk_A": {
+          "$ref": "#/$defs/quantity"
+        },
+        "lnk_B": {
+          "$ref": "#/$defs/quantity"
+        },
+        "dH_ad": {
+          "$ref": "#/$defs/quantity"
+        },
+        "dS_ad": {
+          "$ref": "#/$defs/quantity"
+        }
+      },
+      "additionalProperties": false
+    },
+    "stRawData": {
+      "type": "object",
+      "required": [
+        "available",
+        "source",
+        "T",
+        "sigma",
+        "sigma_std"
+      ],
+      "properties": {
+        "available": {
+          "type": "boolean"
+        },
+        "source": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "T": {
+          "$ref": "#/$defs/vector"
+        },
+        "sigma": {
+          "$ref": "#/$defs/vector"
+        },
+        "sigma_std": {
+          "$ref": "#/$defs/vector"
+        }
+      },
+      "additionalProperties": false,
+      "description": "Individual measurement points, only if given as numbers by the authors (never digitised)."
+    }
+  }
+}

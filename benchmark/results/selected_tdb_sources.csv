@@ -1,0 +1,38 @@
+pair,source,identical_databases,basis,n_parameters
+Ag-Al,AgAl-95Lim-LB,AgAl-95Lim-LB,binary data,4
+Ag-Cu,AgCu-04Wit-LB,AgCu-04Wit-LB,binary data,2
+Al-Au,AlAu-87Mur-LB,AlAu-87Mur-LB,binary data,2
+Al-Cu,AlCu-04Wit,AlCu-04Wit,binary data,4
+Al-Fe,AlFe-18Zie,AlFe-18Zie; AlFe-23Ila,ternary data: Al-Fe-Si,3
+Al-Nb,AlNb-09Wit,AlNb-09Wit,ternary data: Al-Nb-Ti,2
+Al-Ni,AlNi-04Oht,AlNi-04Oht,multicomponent alloy: Zr_Vit106a_Terebenec_2026,3
+Al-Si,COST507,COST507; mc_al_v2036-utf; AlSi-14Lia; AlSi-97Feu-LB,binary data,3
+Al-Ta,AlTa-90Kat,AlTa-90Kat,ternary data: Al-Ta-Ti,3
+Al-Ti,AlTi-24Lia,AlTi-24Lia,binary data,3
+Al-V,AlV-17Kro,AlV-17Kro; AlV-18Ber; AlV-23Wan; AlV-24Li,binary data,3
+Al-Zr,AlZr-01Wan,AlZr-01Wan,multicomponent alloy: Zr_Vit106a_Terebenec_2026,3
+Au-Cu,AuCu-98Sun-LB,AuCu-98Sun-LB,binary data,3
+Co-Cu,CoCu-80Has,CoCu-80Has; CoCu-97Oht,binary data,3
+Co-Fe,CoFe-17Wan,CoFe-17Wan,binary data,3
+Co-Mo,CoMo-99Dav-alt,CoMo-99Dav-alt; CoMo-99Dav,binary data,2
+Co-Ni,mc_ni_v2036,mc_ni_v2036; mc_fe_pycalphad; CoNi-87Fer-LB,binary data,1
+Co-Si,CoSi-06Zha,CoSi-06Zha,binary data,4
+Cu-Fe,CuFe-87Jan,CuFe-87Jan,binary data,3
+Cu-Nb,mc_ni_v2036,mc_ni_v2036; mc_fe_pycalphad,multicomponent alloy: Zr_Vit106a_Terebenec_2026,2
+Cu-Ni,CuNi-89Sri,CuNi-89Sri,binary data,3
+Cu-Sn,CuSn-96Shi-SGSOL,CuSn-96Shi-SGSOL,binary data,3
+Cu-Zr,CuZr-06Wan,CuZr-06Wan,binary data,3
+Fe-Ni,FeNi-19Ohn,FeNi-19Ohn,binary data,3
+Fe-Si,COST507,COST507,binary data,4
+Fe-Sn,FeSn-10Hua,FeSn-10Hua,multicomponent alloy: Ni_Ni85Cu5Fe5Sn5_Chang_2012,4
+Nb-Ni,NbNi-04Jou,NbNi-04Jou,multicomponent alloy: Zr_Vit106a_Terebenec_2026,2
+Nb-Ti,COST507,COST507; mc_fe_pycalphad; NbTi-16Yan; NbTi-98Sau,ternary data: Al-Nb-Ti,1
+Nb-Zr,mc_ni_v2036,mc_ni_v2036; NbZr-91Fer-LB,multicomponent alloy: Zr_Vit106a_Terebenec_2026,2
+Ni-Si,NiSi-19Tan,NiSi-19Tan,binary data,4
+Ni-Sn,NiSn-03Mie,NiSn-03Mie; NiSn-05Liu; NiSn-99Gho,multicomponent alloy: Ni_Ni85Cu5Fe5Sn5_Chang_2012,2
+Ni-W,mc_ni_v2036,mc_ni_v2036; mc_fe_pycalphad; NiW-08Pop; NiW-86Fer-LB,binary data,2
+Ni-Zr,mc_ni_v2036,mc_ni_v2036; NiZr-07Wan,binary data,3
+Pt-Zr,PtZr-10Gao,PtZr-10Gao,binary data,3
+Sn-Zr,SnZr-19Laf,SnZr-19Laf,binary data,2
+Ta-Ti,COST507,COST507; TaTi-98Sau-LB,ternary data: Al-Ta-Ti,2
+Ti-V,TiV-90Sau,TiV-90Sau,binary data,2

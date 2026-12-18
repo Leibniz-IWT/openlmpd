@@ -1,0 +1,62 @@
+== Table: accuracy (binary: best-of per system; ternary/higher: best-of set, Cu-Fe-Mo: mc_fe)
+Binary                      402  RMSE 0.078  MAPE 4.05  R2 0.95
+Ternary                     105  RMSE 0.084  MAPE 5.39  R2 0.84
+  without Cu-Fe-Mo           96  RMSE 0.071  MAPE 4.91  R2 0.87
+Four components               3  RMSE 0.075  MAPE 4.63  R2 -2.31
+Five components               3  RMSE 0.021  MAPE 1.33  R2 -35.10
+Overall                     513  RMSE 0.079  MAPE 4.31  R2 0.94
+Overall without Cu-Fe-Mo    504  RMSE 0.077  MAPE 4.20  R2 0.94
+4-component Ni_Ni85Cu5Fe5Sn5_Chang_2012 RMSE 0.075 MAPE 4.63
+5-component Zr_Vit106a_Terebenec_2026 RMSE 0.021 MAPE 1.33
+
+== Table: binary strategies (MAPE / RMSE / n)
+best per system                n=402 RMSE 0.078 MAPE 4.05 systems 25
+median assessed description    n=402 RMSE 0.083 MAPE 4.28 systems 25
+worst candidate                n=402 RMSE 0.151 MAPE 8.98 systems 25
+ideal solution                 n=402 RMSE 0.145 MAPE 8.37 systems 25
+COST507                        n=288 RMSE 0.103 MAPE 5.08 systems 15  | best-of same points 4.58, ideal same points 9.11, no parameters for ['Cu-Sn', 'Fe-Ni', 'Ni-Si', 'Ni-W', 'Ni-Zr']
+mc_al_v2036-utf                n=222 RMSE 0.083 MAPE 4.38 systems 10  | best-of same points 4.56, ideal same points 9.09, no parameters for ['Ni-Zr']
+mc_fe_pycalphad                n=312 RMSE 0.109 MAPE 5.27 systems 16  | best-of same points 4.18, ideal same points 8.96, no parameters for ['Co-Si']
+mc_ni_v2036                    n=321 RMSE 0.104 MAPE 5.07 systems 18  | best-of same points 4.41, ideal same points 8.91, no parameters for ['Co-Si', 'Cu-Zr']
+
+== Table: binary systems (correlations, distinct descriptions, best-of, RMSE best-of, RMSE ideal)
+Ag-Al  n= 1 desc= 6  AgAl-95Lim-LB      best 0.054  median 0.0545  ideal 0.056
+Ag-Cu  n= 8 desc= 7  AgCu-04Wit-LB      best 0.030  median 0.0314  ideal 0.074
+Al-Au  n=12 desc= 4  AlAu-87Mur-LB      best 0.028  median 0.0424  ideal 0.083
+Al-Cu  n=17 desc= 6  AlCu-04Wit         best 0.044  median 0.0446  ideal 0.117
+Al-Si  n= 7 desc= 6  AlSi-14Lia         best 0.034  median 0.0339  ideal 0.030
+Al-Ti  n=17 desc= 6  AlTi-24Lia         best 0.077  median 0.0791  ideal 0.186
+Al-V   n=10 desc= 5  AlV-17Kro          best 0.087  median 0.0936  ideal 0.183
+Au-Cu  n= 3 desc= 2  AuCu-98Sun-LB      best 0.057  median 0.0574  ideal 0.023
+Co-Cu  n= 1 desc= 4  CoCu-80Has         best 0.028  median 0.0284  ideal 0.234
+Co-Fe  n= 1 desc= 5  CoFe-17Wan         best 0.093  median 0.0994  ideal 0.088
+Co-Mo  n= 3 desc= 3  CoMo-99Dav         best 0.043  median 0.051  ideal 0.049
+Co-Ni  n= 5 desc= 2  CoNi-87Fer-LB      best 0.039  median 0.0391  ideal 0.038
+Co-Si  n= 3 desc= 3  CoSi-06Zha         best 0.058  median 0.0588  ideal 0.328
+Cu-Fe  n= 6 desc= 7  CuFe-87Jan         best 0.062  median 0.0669  ideal 0.220
+Cu-Ni  n=10 desc= 5  CuNi-89Sri         best 0.021  median 0.022  ideal 0.045
+Cu-Sn  n= 1 desc= 7  CuSn-96Shi-SGSOL   best 0.009  median 0.0115  ideal 0.173
+Cu-Zr  n= 1 desc= 7  CuZr-06Wan         best 0.025  median 0.0391  ideal 0.108
+Fe-Ni  n=11 desc= 6  FeNi-19Ohn         best 0.153  median 0.1534  ideal 0.155
+Fe-Si  n= 1 desc= 7  COST507            best 0.196  median 0.1959  ideal 0.232
+Ni-Si  n= 2 desc= 9  NiSi-19Tan         best 0.049  median 0.0493  ideal 0.404
+Ni-W   n= 2 desc= 3  NiW-08Pop          best 0.034  median 0.0344  ideal 0.033
+Ni-Zr  n= 2 desc= 5  NiZr-07Wan         best 0.287  median 0.3083  ideal 0.120
+Pt-Zr  n= 1 desc= 2  PtZr-10Gao         best 0.014  median 0.0142  ideal 0.071
+Sn-Zr  n= 1 desc= 7  SnZr-19Laf         best 0.016  median 0.0258  ideal 0.088
+Ti-V   n= 8 desc= 5  TiV-90Sau          best 0.079  median 0.0889  ideal 0.090
+
+== pure-element rule control (MAPE):  {'same study': {'rule': 3.07, 'median': 3.87, 'reference': 3.51}, 'same group': {'rule': 4.77, 'median': 3.78, 'reference': 4.64}, 'reference group': {'rule': 4.76, 'median': 4.0, 'reference': 4.91}, 'fallback': {'rule': 4.54, 'median': 4.22, 'reference': 4.77}, 'all': {'rule': 4.05, 'median': 3.87, 'reference': 4.21}}
+   n points same study: 165
+
+== Missing interactions in the multicomponent alloys (from bestof_multi_combinations.csv + direct calc)
+  Ni_Ni85Cu5Fe5Sn5_Chang_2012 best-of: sigma(T_L) 1.443 (exp 1.546), surface {'Ni': 0.56, 'Cu': 0.16, 'Fe': 0.0, 'Sn': 0.28}
+     RMSE 0.075  MAPE 4.63
+  Ni_Ni85Cu5Fe5Sn5_Chang_2012 missing pairs ideal: sigma(T_L) 1.016 (exp 1.546), surface {'Ni': 0.1, 'Cu': 0.13, 'Fe': 0.0, 'Sn': 0.78}
+     RMSE 0.470  MAPE 31.15
+  Zr_Vit106a_Terebenec_2026 best-of: sigma(T_L) 1.543 (exp 1.557), surface {'Zr': 0.5, 'Cu': 0.38, 'Ni': 0.0, 'Al': 0.12, 'Nb': 0.0}
+     RMSE 0.021  MAPE 1.33
+  Zr_Vit106a_Terebenec_2026 missing pairs ideal: sigma(T_L) 1.166 (exp 1.557), surface {'Zr': 0.02, 'Cu': 0.1, 'Ni': 0.0, 'Al': 0.84, 'Nb': 0.04}
+     RMSE 0.382  MAPE 24.58
+  Ni_Ni85Cu5Fe5Sn5_Chang_2012: 21 combinations of assessed descriptions, MAPE best 4.63 median 5.78 worst 6.12
+  Zr_Vit106a_Terebenec_2026: 672 combinations of assessed descriptions, MAPE best 1.33 median 2.24 worst 3.32

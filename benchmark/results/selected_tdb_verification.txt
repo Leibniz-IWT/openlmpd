@@ -1,0 +1,2 @@
+(1) pairs: max |G_ex(merged) - G_ex(source)| = 0 J/mol
+(2) alloys: 102 points, max |sigma(merged) - sigma(results_bestset)| = 4.95e-07 N/m

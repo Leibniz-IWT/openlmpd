@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use OpenLMPD or this code, please cite the paper and the original publications of the data."
+title: "OpenLMPD: Open Liquid Metals Property Database"
+type: software
+authors:
+  - family-names: Souza Santiago
+    given-names: Carolina
+    orcid: "https://orcid.org/0000-0002-5362-025X"
+    affiliation: "University of Bremen"
+  - family-names: Al-Osman
+    given-names: Mariam
+    affiliation: "University of Bremen"
+  - family-names: Ellendt
+    given-names: Nils
+    orcid: "https://orcid.org/0000-0001-7242-8063"
+    affiliation: "University of Bremen"
+repository-code: "https://github.com/Leibniz-IWT/openlmpd"
+url: "https://openlmpd.uni-bremen.de"
+license:
+  - MIT
+  - ODbL-1.0
+  - DbCL-1.0
+contact:
+  - name: "OpenLMPD, University of Bremen"
+    email: openlmpd@uni-bremen.de
+version: "1.0.0"
+date-released: "2026-12-21"
+# doi: 10.5281/zenodo.XXXXXXX   # add the Zenodo concept DOI after the first release
+keywords:
+  - surface tension
+  - density
+  - viscosity
+  - liquid metals
+  - containerless processing
+  - electromagnetic levitation
+  - CALPHAD
+  - Butler equation
+  - pycalphad
+  - additive manufacturing
+  - atomization
+preferred-citation:
+  type: article
+  title: "From Open Data to Predictive Surface Tension of Liquid Alloys: Benchmarking CALPHAD Descriptions with the Butler Equation"
+  authors:
+    - family-names: Ellendt
+      given-names: Nils
+      orcid: "https://orcid.org/0000-0001-7242-8063"
+  journal: "Integrating Materials and Manufacturing Innovation"
+  year: 2027
+  status: submitted
