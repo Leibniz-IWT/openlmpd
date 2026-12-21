@@ -14,8 +14,7 @@
   <a href="https://openlmpd.uni-bremen.de"><img src="https://img.shields.io/badge/Web%20Interface-openlmpd.uni--bremen.de-0063AF?style=flat-square" alt="Web Interface"></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/Code-MIT-green?style=flat-square" alt="Code license: MIT"></a>
   <a href="./data/LICENSE"><img src="https://img.shields.io/badge/Data-ODbL%201.0-lightgrey?style=flat-square" alt="Data license: Open Database License 1.0"></a>
-  <!-- Replace XXXXXXX with the Zenodo concept DOI after the first release -->
-  <a href="https://doi.org/10.5281/zenodo.XXXXXXX"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.XXXXXXX-blue?style=flat-square" alt="DOI"></a>
+  <a href="https://doi.org/10.5281/zenodo.25478673"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25478673-blue?style=flat-square" alt="DOI"></a>
 </p>
 
 ---
@@ -201,7 +200,7 @@ Zenodo and the original publications of the data and of the thermodynamic assess
 >
 > C. Souza Santiago, M. Al-Osman, N. Ellendt, *OpenLMPD: Open Liquid Metals Property Database*,
 > version 1.0, Zenodo (2026),
-> https://doi.org/10.5281/zenodo.XXXXXXX.
+> https://doi.org/10.5281/zenodo.25478674.
 
 Citation metadata is in [`CITATION.cff`](./CITATION.cff); GitHub shows it under **"Cite this repository"**.
 
